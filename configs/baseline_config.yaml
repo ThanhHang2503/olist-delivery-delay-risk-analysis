@@ -1,0 +1,40 @@
+baseline:
+  model_id: "dummy_prior"
+  model_name: "Dummy Classifier (Prior)"
+  algorithm: "sklearn.dummy.DummyClassifier"
+  strategy: "prior"
+  random_seed: 42
+  dec_references: ["DEC-029", "DEC-030", "DEC-031", "DEC-032", "DEC-033"]
+  feature_set: "A"
+  shared_invariant_with_feature_set_b: true
+  dataset_version: "Olist_v2_FE_v1"
+  split_version: "SPLIT_T1_V1"
+  cv_version: "EXPANDING_5FOLD_V1"
+  training_population: "Effective Train (Eligible_For_Train_Fit == True)"
+  validation_population: "Effective Validation (Eligible_For_Validation_Selection == True)"
+  positive_class: 1
+  negative_class: 0
+  class_weighting: null
+  resampling: null
+  threshold:
+    decision_rule: "y_score >= threshold"
+    reference_threshold: 0.50
+    selection_criterion: "max_f1_positive_on_effective_validation"
+    tie_break_order: ["f1_positive", "recall_positive", "precision_positive", "threshold"]
+    baseline_threshold_status: "BASELINE_THRESHOLD_ONLY"
+  metrics:
+    primary: "average_precision"
+    supporting: ["recall_positive", "f1_positive", "precision_positive"]
+    secondary: ["accuracy", "balanced_accuracy", "macro_f1", "weighted_f1", "roc_auc", "brier_score", "log_loss", "specificity", "false_positive_rate", "false_negative_rate", "npv", "mcc"]
+    undefined_policy: "nan_with_explicit_undefined_flag"
+  resource_settings:
+    device: "cpu"
+    n_jobs: 4
+  paths:
+    model_dir: "models/baseline"
+    metrics_dir: "artifacts/metrics/baseline"
+    predictions_dir: "artifacts/predictions/baseline"
+    tables_dir: "artifacts/tables/baseline"
+    figures_dir: "artifacts/figures/baseline"
+    comparison_registry: "artifacts/metrics/model_comparison_registry.csv"
+    contract_path: "data/metadata/baseline_reference_contract.yaml"

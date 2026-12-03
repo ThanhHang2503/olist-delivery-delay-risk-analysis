@@ -1,0 +1,83 @@
+File_Path,Action,Purpose,Size_Bytes,SHA256_If_Applicable,Status,Notes
+artifacts/tables/data_integration/audit_reproducibility_comparison.csv,CREATED,Integration audit / reconciliation table,1184,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/cleaning_log.csv,CREATED,Integration audit / reconciliation table,3818,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/data_quality_before_after.csv,CREATED,Integration audit / reconciliation table,773,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/datetime_anomaly_summary.csv,CREATED,Integration audit / reconciliation table,625,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/delivery_calendar_day_validation.csv,CREATED,Integration audit / reconciliation table,651,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/geolocation_cleaning_summary.csv,CREATED,Integration audit / reconciliation table,624,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/geolocation_excluded_coordinates.csv,CREATED,Integration audit / reconciliation table,1779,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/geolocation_unmatched_keys.csv,CREATED,Integration audit / reconciliation table,7572,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/integrated_dataset_profile.csv,CREATED,Integration audit / reconciliation table,6068,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/join_audit.csv,CREATED,Integration audit / reconciliation table,1131,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/leakage_risk_registry.csv,CREATED,Integration audit / reconciliation table,39045,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/monthly_data_coverage.csv,CREATED,Integration audit / reconciliation table,1956,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/numerical_reconciliation.csv,CREATED,Integration audit / reconciliation table,481,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/order_item_aggregation_summary.csv,CREATED,Integration audit / reconciliation table,511,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/order_population_reconciliation.csv,CREATED,Integration audit / reconciliation table,337,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/payment_aggregation_summary.csv,CREATED,Integration audit / reconciliation table,298,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/product_cleaning_summary.csv,CREATED,Integration audit / reconciliation table,304,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/raw_data_revalidation.csv,CREATED,Integration audit / reconciliation table,2401,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/review_conflict_summary.csv,CREATED,Integration audit / reconciliation table,418,N/A,ACTIVE,TASK 02
+artifacts/tables/data_integration/review_selection_summary.csv,CREATED,Integration audit / reconciliation table,274,N/A,ACTIVE,TASK 02
+configs/data_integration_config.yaml,CREATED,Metadata / Config / Log / Test,2329,N/A,ACTIVE,TASK 02
+configs/project_config.yaml,MODIFIED,Metadata / Config / Log / Test,2881,N/A,ACTIVE,TASK 02
+data/interim/clean_orders.csv,CREATED,Interim dataset / bridge table,108738056,17d4e0ddacae083d6fd1595386b2439000191da0d18a282bc72e9c2d114f6841,ACTIVE,TASK 02
+data/interim/clean_orders.parquet,CREATED,Interim dataset / bridge table,32880569,4736cc5f164d8ed159795b3ef7ce36a511cfb48b2361e9229510bf62d2a7cb36,ACTIVE,TASK 02
+data/interim/customers_enriched.parquet,CREATED,Interim dataset / bridge table,7867466,eedca7e572ab1fc27134573b12efc4215053d82b769cf9b7b8ce8b17b8d2536d,ACTIVE,TASK 02
+data/interim/geolocation_by_zip.parquet,CREATED,Interim dataset / bridge table,1000840,a776eaaec2f3662ddd07f7e013cc98d2e13cfe5b8c3fda14d32e6f1e03f3e943,ACTIVE,TASK 02
+data/interim/order_category_bridge.parquet,CREATED,Interim dataset / bridge table,3665944,e6f33f07a2eeff69d3c244f6112fa318f4b368b255b3d124a5ae25ada374ebdf,ACTIVE,TASK 02
+data/interim/order_items_aggregated.parquet,CREATED,Interim dataset / bridge table,13611846,2af762709ca420f935836da2c2e03c97086d32732cdf41ccc7d0bb0fd35cd318,ACTIVE,TASK 02
+data/interim/order_items_enriched.parquet,CREATED,Interim dataset / bridge table,13892316,07b51a3b8754b99e180c1af2ef2c9a32460193ec2d093f6b262ba7b02bff7d5d,ACTIVE,TASK 02
+data/interim/order_payments_aggregated.parquet,CREATED,Interim dataset / bridge table,3533191,ef3fc4920a9633a05e5272f7317b7fb74cc50039d5dd8e6941129c21cc30cd3f,ACTIVE,TASK 02
+data/interim/order_reviews_selected.parquet,CREATED,Interim dataset / bridge table,7454420,66151305018705aa3b70cf5b7a577ee06641c7dabffc832490714609ca0e0922,ACTIVE,TASK 02
+data/interim/order_seller_bridge.parquet,CREATED,Interim dataset / bridge table,4870822,f2feaa410ed83219f915ac0faba6e0ced332b6447f8fdf3338e101bd6cb00f40,ACTIVE,TASK 02
+data/interim/products_enriched.parquet,CREATED,Interim dataset / bridge table,1581717,f297a39f4d52c53047993e7248bff7f52b8d622cbbacd226b4a7468afef39d30,ACTIVE,TASK 02
+data/interim/sellers_enriched.parquet,CREATED,Interim dataset / bridge table,197495,95ecee935c07143a056f55aaf06936d32ed4845ae177f93a46c78039ac22dcc2,ACTIVE,TASK 02
+data/metadata/business_question_coverage_v2.csv,CREATED,Metadata / Config / Log / Test,11794,N/A,ACTIVE,TASK 02
+data/metadata/feature_availability_registry.csv,CREATED,Metadata / Config / Log / Test,39045,N/A,ACTIVE,TASK 02
+data/metadata/integrated_data_contract.yaml,CREATED,Metadata / Config / Log / Test,6879,N/A,ACTIVE,TASK 02
+data/metadata/integrated_data_dictionary.csv,CREATED,Metadata / Config / Log / Test,27729,N/A,ACTIVE,TASK 02
+data/metadata/integrated_data_dictionary.md,CREATED,Metadata / Config / Log / Test,25677,N/A,ACTIVE,TASK 02
+data/metadata/integrated_data_lineage.csv,CREATED,Metadata / Config / Log / Test,28630,N/A,ACTIVE,TASK 02
+data/metadata/integrated_dataset_schema.json,CREATED,Metadata / Config / Log / Test,20332,N/A,ACTIVE,TASK 02
+data/metadata/interim_data_manifest.csv,CREATED,Metadata / Config / Log / Test,2150,N/A,ACTIVE,TASK 02
+doc/logs/AI_USE_LOG.csv,MODIFIED,Metadata / Config / Log / Test,2096,N/A,ACTIVE,TASK 02
+doc/logs/CONTRIBUTION_LOG.csv,MODIFIED,Metadata / Config / Log / Test,2638,N/A,ACTIVE,TASK 02
+doc/logs/DECISION_LOG.md,MODIFIED,Metadata / Config / Log / Test,5584,N/A,ACTIVE,TASK 02
+doc/requirements/PROJECT_REQUIREMENTS_V1.3.md,CREATED,Metadata / Config / Log / Test,3397,N/A,ACTIVE,TASK 02
+doc/requirements/PROJECT_STATUS.csv,MODIFIED,Metadata / Config / Log / Test,3976,N/A,ACTIVE,TASK 02
+doc/requirements/REQUIREMENTS_TRACEABILITY_MATRIX.csv,MODIFIED,Metadata / Config / Log / Test,6781,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/00_TASK_01_APPROVAL_AND_DECISIONS.md,CREATED,TASK 02 report,3296,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/01_RAW_DATA_REVALIDATION_REPORT.md,CREATED,TASK 02 report,2156,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/02_DATA_INTEGRATION_ARCHITECTURE.md,CREATED,TASK 02 report,2517,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/03_SCHEMA_NORMALIZATION_REPORT.md,CREATED,TASK 02 report,1945,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/04_GEOLOCATION_CLEANING_REPORT.md,CREATED,TASK 02 report,2460,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/05_CUSTOMER_SELLER_PRODUCT_REPORT.md,CREATED,TASK 02 report,2386,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/06_ORDER_ITEMS_INTEGRATION_REPORT.md,CREATED,TASK 02 report,2998,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/07_PAYMENT_AGGREGATION_REPORT.md,CREATED,TASK 02 report,1721,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/08_REVIEW_SELECTION_REPORT.md,CREATED,TASK 02 report,2142,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/09_JOIN_VALIDATION_AND_ROW_RECONCILIATION.md,CREATED,TASK 02 report,2019,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/10_DELIVERY_METRIC_DEFINITION_REPORT.md,CREATED,TASK 02 report,2696,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/11_DATA_CLEANING_AND_QUALITY_REPORT.md,CREATED,TASK 02 report,1987,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/12_TIME_COVERAGE_AND_POPULATION_REPORT.md,CREATED,TASK 02 report,1578,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/13_DATA_LEAKAGE_AND_FEATURE_AVAILABILITY_REPORT.md,CREATED,TASK 02 report,2220,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/14_BUSINESS_QUESTION_COVERAGE_REPORT.md,CREATED,TASK 02 report,1726,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/15_INTEGRATED_DATASET_REPORT.md,CREATED,TASK 02 report,2123,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/16_TEST_RESULTS.md,CREATED,TASK 02 report,3253,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/18_REQUIREMENTS_COVERAGE.csv,CREATED,TASK 02 report,3366,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/19_TASK_02_FINAL_REPORT.md,CREATED,TASK 02 report,3751,N/A,ACTIVE,TASK 02
+README.md,MODIFIED,Metadata / Config / Log / Test,7912,N/A,ACTIVE,TASK 02
+src/data_ingestion/inventory.py,MODIFIED,Metadata / Config / Log / Test,9132,N/A,ACTIVE,TASK 02
+src/data_ingestion/keys_and_relationships.py,MODIFIED,Metadata / Config / Log / Test,21083,N/A,ACTIVE,TASK 02
+src/data_ingestion/schema_and_quality.py,MODIFIED,Metadata / Config / Log / Test,23134,N/A,ACTIVE,TASK 02
+src/data_ingestion/target_and_delivery.py,MODIFIED,Metadata / Config / Log / Test,15404,N/A,ACTIVE,TASK 02
+src/preprocessing/__init__.py,CREATED,TASK 02 preprocessing module,75,N/A,ACTIVE,TASK 02
+src/preprocessing/aggregators.py,CREATED,TASK 02 preprocessing module,23073,N/A,ACTIVE,TASK 02
+src/preprocessing/metadata_builder.py,CREATED,TASK 02 preprocessing module,30293,N/A,ACTIVE,TASK 02
+src/preprocessing/normalizers.py,CREATED,TASK 02 preprocessing module,21079,N/A,ACTIVE,TASK 02
+src/preprocessing/order_integrator.py,CREATED,TASK 02 preprocessing module,29330,N/A,ACTIVE,TASK 02
+src/preprocessing/revalidation.py,CREATED,TASK 02 preprocessing module,7841,N/A,ACTIVE,TASK 02
+src/preprocessing/run_integration.py,CREATED,TASK 02 preprocessing module,4018,N/A,ACTIVE,TASK 02
+tests/test_task01_data_audit.py,MODIFIED,Metadata / Config / Log / Test,5768,N/A,ACTIVE,TASK 02
+tests/test_task02_integration.py,CREATED,Metadata / Config / Log / Test,15460,N/A,ACTIVE,TASK 02
+doc/task_reports/TASK_02/17_FILE_MANIFEST.csv,CREATED,TASK 02 file manifest,N/A,N/A,ACTIVE,TASK 02

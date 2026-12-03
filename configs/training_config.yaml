@@ -1,0 +1,48 @@
+training:
+  version: "1.0"
+  task_id: "TASK_07"
+  dec_references: ["DEC-034", "DEC-035", "DEC-036", "DEC-037"]
+  random_seed: 42
+  device: "cpu"
+  max_n_jobs: 4
+  anti_oversubscription:
+    policy: "sequential_trials_estimator_njobs_le_4"
+    thread_caps:
+      OMP_NUM_THREADS: "4"
+      OPENBLAS_NUM_THREADS: "4"
+      MKL_NUM_THREADS: "4"
+  populations:
+    train_role: "Eligible_For_Train_Fit"
+    validation_role: "Eligible_For_Validation_Selection"
+    final_refit_option: "option_a_effective_train_only"
+    disallow_train_val_refit: true
+    test_lock: "TEST_LOCKED_FOR_MODEL_SELECTION"
+  feature_sets: ["A", "B"]
+  model_families:
+    - "logistic_regression"
+    - "decision_tree"
+    - "random_forest"
+    - "lightgbm"
+  preprocessing_contract:
+    logistic_regression: "LINEAR_PREPROCESSOR"
+    decision_tree: "TREE_PREPROCESSOR"
+    random_forest: "TREE_PREPROCESSOR"
+    lightgbm: "TREE_PREPROCESSOR"
+    fit_scope: "strict_fold_train_or_effective_train_only"
+    cache_enabled: true
+  before_tuning:
+    enabled: true
+    stage_label: "BEFORE_TUNING"
+    evaluate_5fold_cv: true
+    evaluate_outer_train_val: true
+  after_tuning:
+    enabled: true
+    stage_label: "AFTER_TUNING"
+    keep_selected_main_model_null: true
+    keep_selected_threshold_null: true
+  serialization:
+    output_dir: "models/trained"
+    predictions_dir: "artifacts/predictions/trained"
+    metrics_dir: "artifacts/metrics/trained"
+    figures_dir: "artifacts/figures/training"
+    comparison_registry: "artifacts/metrics/model_comparison_registry.csv"

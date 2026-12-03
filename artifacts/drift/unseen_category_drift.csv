@@ -1,0 +1,16 @@
+Pair,Feature,Unseen_Category_Count,Unseen_Category_Order_Rate,Unseen_Categories_Sample
+Train_to_Val,customer_state_clean,0,0.0,
+Train_to_Val,primary_seller_state,0,0.0,
+Train_to_Val,route_pair,14,0.0014705882352941176,CE -> MA; GO -> AC; MA -> CE; MA -> MS; MA -> PA; MA -> SE; PB -> ES; PB -> RN; PE -> AP; PE -> MT
+Train_to_Val,primary_category_english,1,0.00017301038062283736,portateis_cozinha_e_preparadores_de_alimentos
+Train_to_Val,primary_payment_type,0,0.0,
+Train_to_Test,customer_state_clean,0,0.0,
+Train_to_Test,primary_seller_state,0,0.0,
+Train_to_Test,route_pair,21,0.0023992661068379085,CE -> AL; CE -> DF; CE -> RN; CE -> SE; ES -> MA; MA -> AL; MA -> AM; MA -> AP; MA -> CE; MA -> MS
+Train_to_Test,primary_category_english,1,0.0007762331522122645,portateis_cozinha_e_preparadores_de_alimentos
+Train_to_Test,primary_payment_type,0,0.0,
+Val_to_Test,customer_state_clean,0,0.0,
+Val_to_Test,primary_seller_state,1,0.0001411333004022299,SE
+Val_to_Test,route_pair,80,0.010302730929362782,BA -> ES; BA -> GO; BA -> MA; BA -> MT; BA -> PB; BA -> SC; BA -> SE; BA -> TO; CE -> AL; CE -> DF
+Val_to_Test,primary_category_english,2,0.00021169995060334485,fashion_sport; pc_gamer
+Val_to_Test,primary_payment_type,0,0.0,

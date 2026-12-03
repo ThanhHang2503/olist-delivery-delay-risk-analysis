@@ -1,0 +1,26 @@
+version: '2.0'
+prediction_cutoff: T1 = order_approved_at
+no_fabrication_rules:
+- Do NOT default n_distinct_products to n_items when unknown
+- Do NOT default n_distinct_sellers to 1 when items table unavailable
+- Do NOT fill min_item_price/max_item_price with mean_item_price
+- Do NOT invent payment installments or dataset-mean seller rates
+- Do NOT replace missing geo coordinates with 0 km distance
+forbidden_inputs:
+- delivery_delay_days
+- early_days
+- is_late
+- late_days
+- order_delivered_carrier_date
+- order_delivered_customer_date
+- order_status
+- order_status_raw
+- processing_time_hours
+- review_score
+- selected_review_answer_timestamp
+- selected_review_score
+- target_low_review
+- total_delivery_time_hours
+- transit_time_hours
+data_freshness_notice: Olist historical store spans 2016-2018 only; predictions after
+  2018-10 require cold-start or explicit historical limitation banner.

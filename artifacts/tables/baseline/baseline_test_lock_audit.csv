@@ -1,0 +1,5 @@
+Check_Item,Expected_Rule,Observed_Value,Status
+Nominal_Test_Count_Locked,"Test isolated from training, CV, metrics, predictions, threshold optimization",14171,PASS
+Temporal_Boundary_Train_lt_Val,max(Train.prediction_timestamp) < min(Validation.prediction_timestamp),2018-04-12 15:35:24 < 2018-04-12 15:35:25,PASS
+Temporal_Boundary_Val_lt_Test,max(Validation.prediction_timestamp) < min(Test.prediction_timestamp),2018-06-19 08:36:58 < 2018-06-19 08:56:46,PASS
+Test_Targets_And_Features_Loaded,False (allow_test=False enforced in load_experimental_data),False (0 Test feature/target rows read),PASS

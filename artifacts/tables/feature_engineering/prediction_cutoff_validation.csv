@@ -1,0 +1,10 @@
+Check_Item,Order_Count,Policy_Note
+Total Orders in clean_orders,99441,Primary grain order_id
+Missing order_purchase_timestamp (T0),0,Required
+Missing order_approved_at (T1),160,Excluded if delivered (14 orders); non-delivered mostly canceled
+approval_before_purchase (T1 < T0),0,Zero violations
+carrier_before_or_at_T1 (T2 <= T1),1359,Excluded under strict pre-handoff T1 definition
+delivered_before_or_at_T1 (T3 <= T1),61,Already delivered at T1 — strictly excluded
+review_answer_before_or_at_T1 (T4 <= T1),17,Target already occurred before/at T1 — strictly excluded
+review_creation_before_or_at_T1,30,Creation date truncated to 00:00:00 in Olist; answer timestamp verifies response
+estimated_before_T1,12,Retained if eligible; negative remaining promised time captured

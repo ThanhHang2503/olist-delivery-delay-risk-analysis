@@ -1,0 +1,4 @@
+Audit_Timestamp,Protocol_Hash,Existing_Rows,Valid_Reused_Rows,Incompatible_Dropped_Rows,Note
+2026-12-03T21:47:50,d8d6bd40f623cbe9,0,0,0,Fresh tuning run started (no prior tuning_fold_results.parquet)
+2026-12-03T22:06:15,d8d6bd40f623cbe9,480,480,0,Resumed compatible COMPLETED fold evaluations
+2026-12-03T22:51:58,d8d6bd40f623cbe9,640,640,0,Resumed compatible COMPLETED fold evaluations

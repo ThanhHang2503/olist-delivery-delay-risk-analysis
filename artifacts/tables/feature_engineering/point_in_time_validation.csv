@@ -1,0 +1,6 @@
+PIT_Check,Orders_Checked,Violation_Count,Status
+Seller Approval Events Max(Available_At) < T1,94472,0,PASS
+Seller Delivery Events Max(Available_At) < T1,94472,0,PASS
+Route Approval Events Max(Available_At) < T1,94472,0,PASS
+Route Delivery Events Max(Available_At) < T1,94472,0,PASS
+Self-Inclusion Count (Source_Order_ID == Current_Order_ID),94472,0,PASS

@@ -1,0 +1,2 @@
+Bin_Index,Bin_Range,Sample_Count,Positive_Count,Mean_Predicted_Prob,Observed_Positive_Fraction,Abs_Gap
+1,"[0.1, 0.2)",11560,1260,0.135745523031251,0.10899653979238755,0.02674898323886346

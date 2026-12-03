@@ -1,0 +1,166 @@
+Entity,zip_code_prefix,city_clean,state_clean,reason,Affected_Rows
+Customer,70686,brasilia,DF,UNMATCHED_ZIP,15
+Customer,72005,brasilia,DF,UNMATCHED_ZIP,13
+Customer,71919,brasilia,DF,UNMATCHED_ZIP,10
+Customer,73255,brasilia,DF,UNMATCHED_ZIP,7
+Customer,72300,brasilia,DF,UNMATCHED_ZIP,6
+Customer,71884,brasilia,DF,UNMATCHED_ZIP,5
+Customer,72002,brasilia,DF,UNMATCHED_ZIP,5
+Customer,73369,brasilia,DF,UNMATCHED_ZIP,5
+Customer,73401,brasilia,DF,UNMATCHED_ZIP,5
+Customer,71676,brasilia,DF,UNMATCHED_ZIP,4
+Customer,72280,brasilia,DF,UNMATCHED_ZIP,4
+Customer,72583,brasilia,DF,UNMATCHED_ZIP,4
+Customer,72595,brasilia,DF,UNMATCHED_ZIP,4
+Customer,72596,brasilia,DF,UNMATCHED_ZIP,4
+Customer,29949,sao mateus,ES,UNMATCHED_ZIP,3
+Customer,41098,salvador,BA,UNMATCHED_ZIP,3
+Customer,65137,maioba,MA,UNMATCHED_ZIP,3
+Customer,71551,brasilia,DF,UNMATCHED_ZIP,3
+Customer,71574,brasilia,DF,UNMATCHED_ZIP,3
+Customer,71810,brasilia,DF,UNMATCHED_ZIP,3
+Customer,71995,brasilia,DF,UNMATCHED_ZIP,3
+Customer,72017,brasilia,DF,UNMATCHED_ZIP,3
+Customer,72465,brasilia,DF,UNMATCHED_ZIP,3
+Customer,72536,brasilia,DF,UNMATCHED_ZIP,3
+Customer,72821,luziania,GO,UNMATCHED_ZIP,3
+Customer,08980,nossa senhora do remedio,SP,UNMATCHED_ZIP,2
+Customer,25919,mage,RJ,UNMATCHED_ZIP,2
+Customer,28160,santo eduardo,RJ,UNMATCHED_ZIP,2
+Customer,28655,monnerat,RJ,UNMATCHED_ZIP,2
+Customer,29196,aracruz,ES,UNMATCHED_ZIP,2
+Customer,61906,maracanau,CE,UNMATCHED_ZIP,2
+Customer,70324,brasilia,DF,UNMATCHED_ZIP,2
+Customer,70701,brasilia,DF,UNMATCHED_ZIP,2
+Customer,70716,brasilia,DF,UNMATCHED_ZIP,2
+Customer,71591,brasilia,DF,UNMATCHED_ZIP,2
+Customer,71996,brasilia,DF,UNMATCHED_ZIP,2
+Customer,72023,brasilia,DF,UNMATCHED_ZIP,2
+Customer,72238,brasilia,DF,UNMATCHED_ZIP,2
+Customer,72242,brasilia,DF,UNMATCHED_ZIP,2
+Customer,72268,brasilia,DF,UNMATCHED_ZIP,2
+Customer,72587,brasilia,DF,UNMATCHED_ZIP,2
+Customer,73081,brasilia,DF,UNMATCHED_ZIP,2
+Customer,73082,brasilia,DF,UNMATCHED_ZIP,2
+Customer,73402,brasilia,DF,UNMATCHED_ZIP,2
+Customer,75784,domiciano ribeiro,GO,UNMATCHED_ZIP,2
+Customer,78554,sinop,MT,UNMATCHED_ZIP,2
+Customer,85118,palmeirinha,PR,UNMATCHED_ZIP,2
+Customer,02140,sao paulo,SP,UNMATCHED_ZIP,1
+Customer,06930,cipo-guacu,SP,UNMATCHED_ZIP,1
+Customer,07412,aruja,SP,UNMATCHED_ZIP,1
+Customer,07430,aruja,SP,UNMATCHED_ZIP,1
+Customer,07729,caieiras,SP,UNMATCHED_ZIP,1
+Customer,07784,cajamar,SP,UNMATCHED_ZIP,1
+Customer,08342,sao paulo,SP,UNMATCHED_ZIP,1
+Customer,11547,cubatao,SP,UNMATCHED_ZIP,1
+Customer,12332,jacarei,SP,UNMATCHED_ZIP,1
+Customer,12770,pinheiros,SP,UNMATCHED_ZIP,1
+Customer,13307,itu,SP,UNMATCHED_ZIP,1
+Customer,17390,sao sebastiao da serra,SP,UNMATCHED_ZIP,1
+Customer,19740,bora,SP,UNMATCHED_ZIP,1
+Customer,25840,bemposta,RJ,UNMATCHED_ZIP,1
+Customer,27980,corrego do ouro,RJ,UNMATCHED_ZIP,1
+Customer,28120,ibitioca,RJ,UNMATCHED_ZIP,1
+Customer,28388,bom jesus do querendo,RJ,UNMATCHED_ZIP,1
+Customer,28530,sao sebastiao do paraiba,RJ,UNMATCHED_ZIP,1
+Customer,28575,jaguarembe,RJ,UNMATCHED_ZIP,1
+Customer,28617,nova friburgo,RJ,UNMATCHED_ZIP,1
+Customer,29718,angelo frechiani,ES,UNMATCHED_ZIP,1
+Customer,35104,sao vitor,MG,UNMATCHED_ZIP,1
+Customer,35242,cuite velho,MG,UNMATCHED_ZIP,1
+Customer,35408,glaura,MG,UNMATCHED_ZIP,1
+Customer,36248,conceicao do formoso,MG,UNMATCHED_ZIP,1
+Customer,36596,estevao de araujo,MG,UNMATCHED_ZIP,1
+Customer,36857,pinhotiba,MG,UNMATCHED_ZIP,1
+Customer,36956,sao francisco do humaita,MG,UNMATCHED_ZIP,1
+Customer,37005,varginha,MG,UNMATCHED_ZIP,1
+Customer,38627,palmital de minas,MG,UNMATCHED_ZIP,1
+Customer,38710,major porto,MG,UNMATCHED_ZIP,1
+Customer,39103,guinda,MG,UNMATCHED_ZIP,1
+Customer,41347,salvador,BA,UNMATCHED_ZIP,1
+Customer,42716,lauro de freitas,BA,UNMATCHED_ZIP,1
+Customer,42843,jaua,BA,UNMATCHED_ZIP,1
+Customer,43870,jacuipe,BA,UNMATCHED_ZIP,1
+Customer,44135,humildes,BA,UNMATCHED_ZIP,1
+Customer,48504,aribice,BA,UNMATCHED_ZIP,1
+Customer,49870,itabi,SE,UNMATCHED_ZIP,1
+Customer,55027,caruaru,PE,UNMATCHED_ZIP,1
+Customer,55863,siriji,PE,UNMATCHED_ZIP,1
+Customer,56327,petrolina,PE,UNMATCHED_ZIP,1
+Customer,56485,tacaratu,PE,UNMATCHED_ZIP,1
+Customer,57254,luziapolis,AL,UNMATCHED_ZIP,1
+Customer,58286,pitanga de estrada,PB,UNMATCHED_ZIP,1
+Customer,58734,passagem,PB,UNMATCHED_ZIP,1
+Customer,59299,poco de pedra,RN,UNMATCHED_ZIP,1
+Customer,59547,pedra preta,RN,UNMATCHED_ZIP,1
+Customer,62625,missi,CE,UNMATCHED_ZIP,1
+Customer,62898,dourado,CE,UNMATCHED_ZIP,1
+Customer,64047,teresina,PI,UNMATCHED_ZIP,1
+Customer,64095,teresina,PI,UNMATCHED_ZIP,1
+Customer,64605,picos,PI,UNMATCHED_ZIP,1
+Customer,65830,sambaiba,MA,UNMATCHED_ZIP,1
+Customer,67105,ananindeua,PA,UNMATCHED_ZIP,1
+Customer,68511,maraba,PA,UNMATCHED_ZIP,1
+Customer,68629,paragominas,PA,UNMATCHED_ZIP,1
+Customer,70316,brasilia,DF,UNMATCHED_ZIP,1
+Customer,70333,brasilia,DF,UNMATCHED_ZIP,1
+Customer,70702,brasilia,DF,UNMATCHED_ZIP,1
+Customer,71208,brasilia,DF,UNMATCHED_ZIP,1
+Customer,71261,brasilia,DF,UNMATCHED_ZIP,1
+Customer,71539,brasilia,DF,UNMATCHED_ZIP,1
+Customer,71590,brasilia,DF,UNMATCHED_ZIP,1
+Customer,71593,brasilia,DF,UNMATCHED_ZIP,1
+Customer,71698,brasilia,DF,UNMATCHED_ZIP,1
+Customer,71905,brasilia,DF,UNMATCHED_ZIP,1
+Customer,71953,brasilia,DF,UNMATCHED_ZIP,1
+Customer,71971,brasilia,DF,UNMATCHED_ZIP,1
+Customer,71975,brasilia,DF,UNMATCHED_ZIP,1
+Customer,71976,brasilia,DF,UNMATCHED_ZIP,1
+Customer,71993,brasilia,DF,UNMATCHED_ZIP,1
+Customer,72237,brasilia,DF,UNMATCHED_ZIP,1
+Customer,72243,brasilia,DF,UNMATCHED_ZIP,1
+Customer,72338,brasilia,DF,UNMATCHED_ZIP,1
+Customer,72341,brasilia,DF,UNMATCHED_ZIP,1
+Customer,72427,brasilia,DF,UNMATCHED_ZIP,1
+Customer,72440,brasilia,DF,UNMATCHED_ZIP,1
+Customer,72455,brasilia,DF,UNMATCHED_ZIP,1
+Customer,72457,brasilia,DF,UNMATCHED_ZIP,1
+Customer,72535,brasilia,DF,UNMATCHED_ZIP,1
+Customer,72549,brasilia,DF,UNMATCHED_ZIP,1
+Customer,72760,brasilia,DF,UNMATCHED_ZIP,1
+Customer,72863,novo gama,GO,UNMATCHED_ZIP,1
+Customer,72867,novo gama,GO,UNMATCHED_ZIP,1
+Customer,72904,santo antonio do descoberto,GO,UNMATCHED_ZIP,1
+Customer,73088,brasilia,DF,UNMATCHED_ZIP,1
+Customer,73090,brasilia,DF,UNMATCHED_ZIP,1
+Customer,73091,brasilia,DF,UNMATCHED_ZIP,1
+Customer,73093,brasilia,DF,UNMATCHED_ZIP,1
+Customer,73272,brasilia,DF,UNMATCHED_ZIP,1
+Customer,73310,brasilia,DF,UNMATCHED_ZIP,1
+Customer,73391,brasilia,DF,UNMATCHED_ZIP,1
+Customer,75257,senador canedo,GO,UNMATCHED_ZIP,1
+Customer,76897,jaru,RO,UNMATCHED_ZIP,1
+Customer,76968,cacoal,RO,UNMATCHED_ZIP,1
+Customer,77404,gurupi,TO,UNMATCHED_ZIP,1
+Customer,83210,paranagua,PR,UNMATCHED_ZIP,1
+Customer,83252,ilha dos valadares,PR,NO_VALID_COORDINATES,1
+Customer,83843,doce grande,PR,UNMATCHED_ZIP,1
+Customer,84623,santana,PR,UNMATCHED_ZIP,1
+Customer,85894,sao clemente,PR,UNMATCHED_ZIP,1
+Customer,85958,perola independente,PR,UNMATCHED_ZIP,1
+Customer,86135,santa margarida,PR,UNMATCHED_ZIP,1
+Customer,86996,sao miguel do cambui,PR,UNMATCHED_ZIP,1
+Customer,87323,alto sao joao,PR,UNMATCHED_ZIP,1
+Customer,87511,umuarama,PR,UNMATCHED_ZIP,1
+Customer,93602,estancia velha,RS,UNMATCHED_ZIP,1
+Customer,94370,ipiranga,RS,UNMATCHED_ZIP,1
+Customer,95572,mampituba,RS,UNMATCHED_ZIP,1
+Customer,95853,polo petroquimico de triunfo,RS,UNMATCHED_ZIP,1
+Seller,02285,sao paulo,SP,UNMATCHED_ZIP,1
+Seller,07412,aruja,SP,UNMATCHED_ZIP,1
+Seller,37708,pocos de caldas,MG,UNMATCHED_ZIP,1
+Seller,71551,brasilia,DF,UNMATCHED_ZIP,1
+Seller,72580,brasilia,DF,UNMATCHED_ZIP,1
+Seller,82040,curitiba,PR,UNMATCHED_ZIP,1
+Seller,91901,porto alegre,RS,UNMATCHED_ZIP,1

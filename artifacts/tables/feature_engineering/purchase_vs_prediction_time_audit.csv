@@ -1,0 +1,8 @@
+Metric,Value,Notes
+Total Model-Eligible Orders,94472.0,All have T1 >= T0
+Approval Delay Median (hours),0.3378,Fast card approvals (~0.34h)
+Approval Delay P90 (hours),33.3431,Boleto/bank delays
+Approval Delay P99 (hours),85.3617,Multi-day approval lag
+Approval Delay > 24 hours (orders),15809.0,Shifts relative rank between T0 and T1
+Approval Delay > 72 hours (orders),1770.0,Risk of crossing 70%/85% split cutoffs
+Orders changing rank order between T0 and T1,93833.0,Reordering due to heterogeneous boleto vs card lag

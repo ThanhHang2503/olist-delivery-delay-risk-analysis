@@ -1,0 +1,6 @@
+Model_ID,Display_Name,Role,Library,Class_Name,Preprocessor_Family,Target_Task,Instantiated_Unfitted_Verified,Random_Seed,Status
+dummy_classifier,Dummy Classifier,baseline,scikit-learn,DummyClassifier,DUMMY_PREPROCESSOR,TASK_06,True,42,READY_UNFITTED
+logistic_regression,Logistic Regression,candidate,scikit-learn,LogisticRegression,LINEAR_PREPROCESSOR,TASK_07,True,42,READY_UNFITTED
+decision_tree,Decision Tree,candidate,scikit-learn,DecisionTreeClassifier,TREE_PREPROCESSOR,TASK_07,True,42,READY_UNFITTED
+random_forest,Random Forest,candidate,scikit-learn,RandomForestClassifier,TREE_PREPROCESSOR,TASK_07,True,42,READY_UNFITTED
+lightgbm,LightGBM,candidate,lightgbm,LGBMClassifier,TREE_PREPROCESSOR,TASK_07,True,42,READY_UNFITTED

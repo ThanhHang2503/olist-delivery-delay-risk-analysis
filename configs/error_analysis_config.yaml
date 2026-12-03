@@ -1,0 +1,21 @@
+error_analysis:
+  population_path: "artifacts/error_analysis/main_model_test_error_population.parquet"
+  minimum_sample_size: 30
+  sensitivity_sample_sizes: [30, 50, 100]
+  alpha: 0.05
+  confidence_level: 0.95
+  multiple_comparison_method: "holm"
+  distance_bins:
+    edges: [0, 50, 200, 500, 1000, .inf]
+    labels: ["0-50 km", "50-200 km", "200-500 km", "500-1000 km", ">1000 km"]
+  delay_severity_order:
+    - "Giao sớm >7 ngày"
+    - "Giao sớm 1-7 ngày"
+    - "Giao đúng ngày (0d)"
+    - "Giao trễ 1-3 ngày"
+    - "Giao trễ 4-7 ngày"
+    - "Giao trễ 8-14 ngày"
+    - "Giao trễ >14 ngày"
+  margin_bands_post_hoc:
+    near_threshold_abs: 0.02
+    high_gap_abs: 0.08

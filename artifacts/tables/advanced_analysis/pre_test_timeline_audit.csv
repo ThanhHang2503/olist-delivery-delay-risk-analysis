@@ -1,0 +1,6 @@
+Sequence_Order,Event,Recorded_Timestamp,Filesystem_MTime,Evidence_Source,Order_Verified
+1,Main Model Selected & Locked,2026-12-04T01:58:18,2026-12-04T01:58:18,models/main_model/main_model_lock.json (locked_at),True
+2,Controlled Ablation B1/B2 Fitted & Locked,2026-12-04T02:02:54,2026-12-04T02:02:54,models/experiments/exp_prop_02/controlled_ablation_lock.json,True
+3,Pre-Test Lock Manifest Sealed (.sha256),2026-12-04T02:06:11,2026-12-04T02:06:11,doc/experiments/PRE_TEST_LOCK_MANIFEST.json,True
+4,Stage A Test Features Read & Predictions Frozen,2018-N/A -> 2026-12-04T02:06:20,2026-12-04T02:06:32,doc/logs/TEST_ACCESS_LOG.csv (row 11),True
+5,Stage B Test Target Joined onto Frozen Predictions,2026-12-04T02:06:31,2026-12-04T02:06:32,doc/logs/TEST_ACCESS_LOG.csv (row 12),True

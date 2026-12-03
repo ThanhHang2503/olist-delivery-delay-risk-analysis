@@ -1,0 +1,10 @@
+Fixture_Name,Optimizer_Threshold,BruteForce_Threshold,F1_Positive,In_Domain_0_1,Matches_BruteForce,Order_Invariant,JSON_YAML_Reload_Exact,Status
+Constant_Score,0.135745523031251,0.135745523031251,0.2608695652173913,True,True,True,True,PASS
+Random_Continuous,0.007362,0.007362,0.6776859504132231,True,True,True,True,PASS
+Tied_And_Duplicate_Scores,0.3,0.3,0.7272727272727273,True,True,True,True,PASS
+Boundary_Zeros_And_Ones,0.4,0.4,0.8571428571428571,True,True,True,True,PASS
+Equal_F1_Tie_Break_Highest_Thr,0.6,0.6,1.0,True,True,True,True,PASS
+All_Positive_Target,0.2,0.2,1.0,True,True,True,True,PASS
+All_Negative_Target,0.9,0.9,0.0,True,True,True,True,PASS
+NaN_Rejected,,,,True,True,True,True,PASS
+Inf_Rejected,,,,True,True,True,True,PASS

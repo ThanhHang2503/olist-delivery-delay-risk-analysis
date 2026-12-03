@@ -1,0 +1,16 @@
+Table_Name,Key_Columns,Key_Role_Audited,Total_Rows,Null_Key_Rows,Unique_Key_Count,Duplicate_Key_Rows,Is_Unique_NonNull
+olist_orders_dataset.csv,order_id,Primary Key (cấp đơn hàng),99441,0,99441,0,True
+olist_order_items_dataset.csv,order_id + order_item_id,Composite Primary Key,112650,0,112650,0,True
+olist_order_items_dataset.csv,order_id,Foreign Key (1-N theo đơn hàng),112650,0,98666,13984,False
+olist_order_payments_dataset.csv,order_id + payment_sequential,Composite Primary Key,103886,0,103886,0,True
+olist_order_payments_dataset.csv,order_id,Foreign Key (1-N theo đơn hàng),103886,0,99440,4446,False
+olist_order_reviews_dataset.csv,review_id,Candidate PK (cần kiểm tra trùng review_id),99224,0,98410,814,False
+olist_order_reviews_dataset.csv,order_id,Foreign Key (1-N theo đơn hàng),99224,0,98673,551,False
+olist_order_reviews_dataset.csv,review_id + order_id,Composite Key (review_id + order_id),99224,0,99224,0,True
+olist_customers_dataset.csv,customer_id,Primary Key (khóa theo đơn hàng),99441,0,99441,0,True
+olist_customers_dataset.csv,customer_unique_id,Business Key (khách hàng thực tế quay lại),99441,0,96096,3345,False
+olist_sellers_dataset.csv,seller_id,Primary Key,3095,0,3095,0,True
+olist_products_dataset.csv,product_id,Primary Key,32951,0,32951,0,True
+olist_geolocation_dataset.csv,geolocation_zip_code_prefix,ZIP prefix (KHÔNG duy nhất),1000163,0,19015,981148,False
+olist_geolocation_dataset.csv,geolocation_zip_code_prefix + geolocation_lat + geolocation_lng,Composite Coordinate Tuple,1000163,0,720154,280009,False
+product_category_name_translation.csv,product_category_name,Primary Key,71,0,71,0,True

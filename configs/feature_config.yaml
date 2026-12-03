@@ -1,0 +1,41 @@
+feature_engineering:
+  version: "1.0"
+  random_seed: 42
+  input_clean_orders_parquet: "data/interim/clean_orders.parquet"
+  prediction_cutoff:
+    cutoff_name: "T1"
+    timestamp_column: "order_approved_at"
+    business_event: "Order payment/confirmation approved by platform"
+    strict_eligibility_rules:
+      require_delivered: true
+      require_valid_review_1_to_5: true
+      require_valid_purchase_and_approval: true
+      require_label_after_t1: true
+      require_delivered_after_t1: true
+      require_carrier_after_t1: true
+  target:
+    column_name: "target_low_review"
+    positive_scores: [1, 2]
+    negative_scores: [3, 4, 5]
+    label_timestamp_column: "selected_review_answer_timestamp"
+    keep_binary_conflict_cases: true
+  historical_features:
+    windows_days: [30, 90]
+    strict_asof_operator: "<"
+    low_history_threshold: 5
+    cold_start_policy: "retain_with_na_rate_and_flags"
+    include_review_history: false
+  forbidden_categories:
+    - "EXCLUDED_TARGET_LEAKAGE"
+    - "EXCLUDED_POST_EVENT"
+    - "EXCLUDED_IDENTIFIER"
+    - "EXCLUDED_REDUNDANT"
+    - "REQUIRES_VERIFICATION"
+    - "BUSINESS_ANALYSIS_ONLY"
+  experiment:
+    experiment_id: "EXP-02-HISTORICAL-FEATURES"
+    proposal_id: "EXP-PROP-02"
+    control_group: "Feature Set A"
+    experimental_group: "Feature Set B"
+    primary_metric: "PR-AUC"
+    status: "DESIGN_DIRECTION_APPROVED_PENDING_STUDENT_CONFIRMATION"

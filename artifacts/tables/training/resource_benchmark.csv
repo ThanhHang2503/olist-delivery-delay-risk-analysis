@@ -1,0 +1,17 @@
+Model_Family,Feature_Set,Benchmark_Tier,Fold_Benchmark,Train_Rows,Val_Rows,Transformed_Cols,Sparse_Matrix_MB,Dense_Estimate_MB,Prep_Time_Sec,Fit_Time_Sec,Predict_Time_Sec,Process_RSS_MB
+logistic_regression,A,Low_C0.01_lbfgs,3,35472,8571,513,22.96,138.83,0.3522,3.1159,0.0014,516.65
+logistic_regression,A,High_C10_saga_balanced,3,35472,8571,513,22.96,138.83,0.3522,20.7495,0.0019,516.83
+decision_tree,A,Low_depth4,3,35472,8571,513,22.96,138.83,0.2818,0.3454,0.0027,546.03
+decision_tree,A,High_depthNone_balanced,3,35472,8571,513,22.96,138.83,0.2818,6.9169,0.0041,546.81
+random_forest,A,Low_n150_depth8,3,35472,8571,513,22.96,138.83,0.2818,1.6468,0.0569,546.39
+random_forest,A,High_n300_depthNone_balanced,3,35472,8571,513,22.96,138.83,0.2818,102.3642,0.1928,645.57
+lightgbm,A,Low_n200_leaves31,3,35472,8571,513,22.96,138.83,0.2818,0.7431,0.0348,550.07
+lightgbm,A,High_n400_leaves127_balanced,3,35472,8571,513,22.96,138.83,0.2818,3.745,0.1619,551.51
+logistic_regression,B,Low_C0.01_lbfgs,3,35472,8571,540,30.78,146.14,0.401,4.2464,0.0014,605.47
+logistic_regression,B,High_C10_saga_balanced,3,35472,8571,540,30.78,146.14,0.401,23.2416,0.0017,605.47
+decision_tree,B,Low_depth4,3,35472,8571,540,30.78,146.14,0.3622,0.4892,0.0031,643.9
+decision_tree,B,High_depthNone_balanced,3,35472,8571,540,30.78,146.14,0.3622,9.7933,0.0043,644.0
+random_forest,B,Low_n150_depth8,3,35472,8571,540,30.78,146.14,0.3622,2.2766,0.0906,636.02
+random_forest,B,High_n300_depthNone_balanced,3,35472,8571,540,30.78,146.14,0.3622,150.8646,0.2036,733.75
+lightgbm,B,Low_n200_leaves31,3,35472,8571,540,30.78,146.14,0.3622,1.4555,0.0459,639.8
+lightgbm,B,High_n400_leaves127_balanced,3,35472,8571,540,30.78,146.14,0.3622,5.9667,0.1803,645.15

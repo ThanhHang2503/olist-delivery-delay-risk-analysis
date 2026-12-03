@@ -1,0 +1,13 @@
+Candidate_ID,Feature_Or_Group,Description,Available_Timestamp_Stage,Leakage_Risk_Status,EDA_Evidence_Note,Approval_Status
+FC-01,estimated_delivery_window_days,Thời gian hứa giao (estimated - purchase),Order Creation (T0),SAFE_AT_T0,Hứa ngắn hạn làm giảm quỹ đệm chống trễ.,CANDIDATE
+FC-02,primary_seller_distance_km,Khoảng cách Haversine seller -> buyer (km),Order Creation (T0),SAFE_AT_T0,Cliffs delta dương có ý nghĩa cho giao trễ (H04).,CANDIDATE
+FC-03,is_interstate_route,Cờ đơn liên bang (customer_state != seller_state),Order Creation (T0),SAFE_AT_T0,Tỷ lệ trễ liên bang cao hơn rõ rệt nội bang (H04).,CANDIDATE
+FC-04,customer_state_clean / route_pair,Bang khách hàng & cặp tuyến seller->customer,Order Creation (T0),SAFE_AT_T0_NEEDS_ENCODING,Cần encoding chống leakage trong CV/Temporal split.,CANDIDATE
+FC-05,n_items / is_multi_seller / n_distinct_sellers,Độ phức tạp đơn hàng,Order Creation (T0),SAFE_AT_T0,Đơn multi-seller/multi-item có tỷ lệ trễ và low_review cao hơn (H05).,CANDIDATE
+FC-06,total_price / total_freight / freight_ratio,"Giá trị đơn, phí vận chuyển, tỷ lệ phí/giá",Order Creation (T0),SAFE_AT_T0,Liên hệ với khoảng cách và kích cỡ hàng hóa.,CANDIDATE
+FC-07,total_product_weight_g / total_product_volume_cm3,Tổng khối lượng và thể tích sản phẩm,Order Creation (T0),SAFE_AT_T0,Hàng nặng hơn có xác suất trễ cao hơn nhẹ (H06); cần xử lý missing/0 weight.,CANDIDATE
+FC-08,purchase_month / purchase_day_of_week / is_black_friday_week,Đặc trưng lịch thời điểm đặt hàng,Order Creation (T0),REQUIRES_VERIFICATION,Cần kiểm chứng trên Temporal Split để tránh overfit vào 1 tháng bất thường như 2018-03.,REQUIRES_VERIFICATION
+FC-09,seller_historical_late_rate_expanding,Tỷ lệ trễ quá khứ của seller (chỉ tính trước ngày đặt hàng),Order Creation (T0),SAFE_ONLY_WITH_TIME_CUTOFF,Cực dễ rò rỉ nếu tính trên toàn bộ dữ liệu thay vì expanding window quá khứ!,REQUIRES_VERIFICATION
+FC-10,approval_time_hours,Thời gian duyệt thanh toán,Order Approval (T1),SAFE_ONLY_AT_T1_CUTOFF,Chỉ dùng được nếu chọn cutoff sau khi duyệt thanh toán.,REQUIRES_VERIFICATION
+FC-11,processing_time_hours,Thời gian từ duyệt đơn đến bàn giao hãng vận chuyển,Carrier Handover (T2),LEAKAGE_AT_T0_T1,CHỈ DÙNG TRONG EDA MÔ TẢ hoặc kịch bản dự đoán sau bàn giao (T2). Tuyệt đối cấm ở T0/T1!,CANDIDATE_T2_ONLY_LEAKAGE_AT_T0
+FC-12,transit_time_hours / total_delivery_time_hours / delivery_delay_days / is_late,Các biến sau khi đã giao hàng thành công,Post-Delivery (T3),SEVERE_TARGET_LEAKAGE,CHỈ DÙNG ĐỂ PHÂN TÍCH MÔ TẢ / KIỂM ĐỊNH EDA. Cấm đưa vào bất kỳ mô hình dự đoán sớm nào!,EXCLUDED_SEVERE_LEAKAGE

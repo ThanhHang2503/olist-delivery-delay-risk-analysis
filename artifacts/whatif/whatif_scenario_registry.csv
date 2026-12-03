@@ -1,0 +1,10 @@
+Scenario_ID,Scenario_Kind,Description,Epistemic_Status
+FREIGHT_MINUS_20,One-at-a-time,"Freight -20% (recomputes total_freight, freight_ratio, value/payment sync)",POST_HOC_EXPLORATORY
+FREIGHT_PLUS_20,One-at-a-time,"Freight +20% (recomputes total_freight, freight_ratio, value/payment sync)",POST_HOC_EXPLORATORY
+PRICE_MINUS_20,One-at-a-time,"Item Price -20% (recomputes total_price, value_per_item, payment sync)",POST_HOC_EXPLORATORY
+PRICE_PLUS_20,One-at-a-time,"Item Price +20% (recomputes total_price, value_per_item, payment sync)",POST_HOC_EXPLORATORY
+LEAD_TIME_MINUS_5D,One-at-a-time,Promised Lead Time -5 days (clamped >= T1),POST_HOC_EXPLORATORY
+LEAD_TIME_PLUS_5D,One-at-a-time,Promised Lead Time +5 days,POST_HOC_EXPLORATORY
+INSTALLMENTS_SET_10,One-at-a-time,Max payment installments = 10,POST_HOC_EXPLORATORY
+COMBINED_HIGHER_FREIGHT_SHORTER_LEAD,Multi-variable,Freight +20% AND Lead Time -5 days,POST_HOC_EXPLORATORY
+INVALID_NEGATIVE_FREIGHT_GUARD,Invalid_Guard,Intentional invalid negative freight test,POST_HOC_EXPLORATORY

@@ -1,0 +1,90 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Testing & linting caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials.json
+kaggle.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temporary logs & caches
+*.log
+*.tmp
+*.bak
+.cache/
+
+# Large datasets (raw, interim, processed)
+data/raw_data/.complete/
+data/raw_data/*.csv
+data/raw_data/*.parquet
+data/raw_data/*.zip
+data/interim/*.csv
+data/interim/*.parquet
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/**/*.parquet
+data/processed/**/*.csv
+data/metadata/split_registry.parquet
+
+# Large model binaries & serialized pipelines
+models/baseline/*.pkl
+models/baseline/*.joblib
+models/trained/*.pkl
+models/trained/*.joblib
+models/main_model/*.pkl
+models/main_model/*.joblib
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# Large prediction outputs
+artifacts/predictions/*.csv
+artifacts/predictions/*.parquet
+artifacts/predictions/**/*.parquet
+artifacts/sensitivity/frozen_history_predictions/*.parquet
+
+# Large media & submission archives
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+*.rar
+*.7z
+submission/*.zip
+submission/*.mp4

@@ -1,0 +1,175 @@
+models:
+  baseline:
+  - id: dummy_classifier
+    display_name: Dummy Classifier (Prior)
+    role: baseline
+    library: scikit-learn
+    class_name: DummyClassifier
+    enabled: true
+    tuned_hyperparameters: null
+    default_params:
+      strategy: prior
+      random_state: 42
+    search_space:
+      strategy:
+      - prior
+    dec_reference: DEC-031 — Official single baseline strategy='prior' only
+  candidates:
+  - id: logistic_regression
+    display_name: Logistic Regression
+    role: candidate
+    library: scikit-learn
+    class_name: LogisticRegression
+    enabled: true
+    tuned_hyperparameters: null
+    preprocessor_family: LINEAR_PREPROCESSOR
+    default_params:
+      solver: lbfgs
+      max_iter: 1000
+      random_state: 42
+    search_space:
+      C:
+      - 0.01
+      - 0.1
+      - 1.0
+      - 10.0
+      solver:
+      - lbfgs
+      - saga
+      class_weight:
+      - null
+      - balanced
+  - id: decision_tree
+    display_name: Decision Tree
+    role: candidate
+    library: scikit-learn
+    class_name: DecisionTreeClassifier
+    enabled: true
+    tuned_hyperparameters: null
+    preprocessor_family: TREE_PREPROCESSOR
+    default_params:
+      random_state: 42
+    search_space:
+      criterion:
+      - gini
+      - entropy
+      max_depth:
+      - 4
+      - 6
+      - 8
+      - 12
+      - null
+      min_samples_split:
+      - 10
+      - 50
+      - 100
+      min_samples_leaf:
+      - 5
+      - 20
+      - 50
+      ccp_alpha:
+      - 0.0
+      - 0.0005
+      - 0.001
+      class_weight:
+      - null
+      - balanced
+  - id: random_forest
+    display_name: Random Forest
+    role: candidate
+    library: scikit-learn
+    class_name: RandomForestClassifier
+    enabled: true
+    tuned_hyperparameters: null
+    preprocessor_family: TREE_PREPROCESSOR
+    default_params:
+      n_estimators: 200
+      n_jobs: 4
+      random_state: 42
+    search_space:
+      n_estimators:
+      - 150
+      - 300
+      max_depth:
+      - 8
+      - 12
+      - 16
+      - null
+      min_samples_split:
+      - 10
+      - 30
+      min_samples_leaf:
+      - 5
+      - 20
+      max_features:
+      - sqrt
+      - 0.2
+      class_weight:
+      - null
+      - balanced
+      - balanced_subsample
+  - id: lightgbm
+    display_name: LightGBM
+    role: candidate
+    library: lightgbm
+    class_name: LGBMClassifier
+    enabled: true
+    tuned_hyperparameters: null
+    preprocessor_family: TREE_PREPROCESSOR
+    default_params:
+      n_estimators: 300
+      n_jobs: 4
+      random_state: 42
+      verbose: -1
+    search_space:
+      n_estimators:
+      - 200
+      - 400
+      learning_rate:
+      - 0.03
+      - 0.05
+      - 0.1
+      num_leaves:
+      - 31
+      - 63
+      - 127
+      max_depth:
+      - -1
+      - 6
+      - 10
+      min_child_samples:
+      - 20
+      - 50
+      - 100
+      subsample:
+      - 0.8
+      - 1.0
+      colsample_bytree:
+      - 0.8
+      - 1.0
+      reg_alpha:
+      - 0.0
+      - 0.1
+      - 1.0
+      reg_lambda:
+      - 0.0
+      - 1.0
+      - 5.0
+      class_weight:
+      - null
+      - balanced
+resource_budget:
+  device: cpu
+  cpu_physical_cores: 4
+  cpu_logical_threads: 8
+  total_ram_gb: 23.69
+  max_recommended_n_jobs: 4
+  anti_oversubscription_rule: Sequential search over configs with estimator n_jobs=4
+    (or search n_jobs=4 with estimator n_jobs=1); never stack nested n_jobs=4.
+  search_strategy_note: GridSearch for small spaces (LogReg), Bounded RandomizedSearch
+    / custom time-aware loop for larger spaces (DT/RF/LGBM) with n_iter <= 24 across
+    5 expanding CV folds.
+selection:
+  selected_main_model: random_forest_a_after_tuning
+  selection_criteria_reference: configs/experiment_config.yaml#evaluation.primary_metrics
+  selection_task: TASK_08

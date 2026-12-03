@@ -1,0 +1,10 @@
+Table_Name,Total_Rows,Exact_Duplicate_Rows,Candidate_Key,Candidate_Key_Nulls,Candidate_Key_Unique_Count,Candidate_Key_Duplicate_Rows,Classification,Notes
+olist_orders_dataset.csv,99441,0,order_id,0,99441,0,UNIQUE_KEY,Khóa duy nhất hoàn toàn.
+olist_order_items_dataset.csv,112650,0,order_id + order_item_id,0,112650,0,UNIQUE_KEY,Khóa duy nhất hoàn toàn.
+olist_order_payments_dataset.csv,103886,0,order_id + payment_sequential,0,103886,0,UNIQUE_KEY,Khóa duy nhất hoàn toàn.
+olist_order_reviews_dataset.csv,99224,0,review_id,0,98410,814,CONTAINS_DUPLICATE_KEY,Một review_id có thể gắn với nhiều order_id (hoặc ngược lại); xem chi tiết ở review_multiplicity.csv và primary_key_audit.csv.
+olist_customers_dataset.csv,99441,0,customer_id,0,99441,0,UNIQUE_KEY,Khóa duy nhất hoàn toàn.
+olist_sellers_dataset.csv,3095,0,seller_id,0,3095,0,UNIQUE_KEY,Khóa duy nhất hoàn toàn.
+olist_products_dataset.csv,32951,0,product_id,0,32951,0,UNIQUE_KEY,Khóa duy nhất hoàn toàn.
+olist_geolocation_dataset.csv,1000163,261831,geolocation_zip_code_prefix + geolocation_lat + geolocation_lng,0,720154,280009,CONTAINS_DUPLICATE_KEY,"Có 261,831 dòng trùng hoàn toàn cặp (zip, lat, lng, city, state) và nhiều tọa độ trên cùng 1 ZIP prefix (quan hệ 1-N hợp lệ nhưng cần tổng hợp trước khi JOIN)."
+product_category_name_translation.csv,71,0,product_category_name,0,71,0,UNIQUE_KEY,Khóa duy nhất hoàn toàn.

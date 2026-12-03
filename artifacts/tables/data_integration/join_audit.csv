@@ -1,0 +1,5 @@
+Step_ID,Left_Table,Right_Table,Join_Key,Join_Type,Expected_Cardinality,Left_Rows,Right_Rows,Output_Rows,Left_Unique_Orders,Output_Unique_Orders,Matched_Orders,Unmatched_Orders,Duplicate_Order_IDs,Validation_Status,Runtime_Seconds,Notes
+JOIN_01,olist_orders_dataset,customers_enriched,customer_id,left,1:1,99441,99441,99441,99441,99441,99441,0,0,PASS,0.1789,Gắn thông tin khách hàng và tọa độ đại diện từ ZIP
+JOIN_02,orders_customers,order_items_aggregated,order_id,left,1:1 (sau tổng hợp),99441,98666,99441,99441,99441,98666,775,0,PASS,0.1585,775 đơn không có mặt hàng (chủ yếu canceled/unavailable) giữ has_items=False
+JOIN_03,orders_cust_items,order_payments_aggregated,order_id,left,1:1 (sau tổng hợp),99441,99440,99441,99441,99441,99440,1,0,PASS,0.1392,1 đơn không có bản ghi thanh toán giữ has_payment_record=False và total_payment_value=NaN
+JOIN_04,orders_cust_items_pay,order_reviews_selected,order_id,left,1:1 (sau chọn review mới nhất),99441,98673,99441,99441,99441,98673,768,0,PASS,0.1385,768 đơn không có review giữ has_review=False và review_score=NaN

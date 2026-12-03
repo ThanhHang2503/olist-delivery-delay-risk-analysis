@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-03T19:52:25.647870",
+  "total_runtime_sec": 524.5464,
+  "peak_rss_mb": 1002.7,
+  "tracemalloc_peak_mb": 609.3,
+  "environment": {
+    "python": "3.12.0rc3",
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu_physical": 4,
+    "cpu_logical": 8,
+    "ram_gb": 23.69
+  },
+  "revalidation": {
+    "raw_files": 9,
+    "raw_ok": true,
+    "interim_files": 12,
+    "interim_ok": true,
+    "processed_files": 6,
+    "processed_ok": true,
+    "total_orders": 99441,
+    "eligible_orders": 94472,
+    "excluded_orders": 4969,
+    "target_positive": 12140,
+    "target_negative": 82332,
+    "target_positive_rate": 0.1285036836311288,
+    "set_a_features": 66,
+    "set_b_features": 93,
+    "seller_hist_features": 16,
+    "route_hist_features": 11,
+    "seller_cold_start_orders": 5008,
+    "route_cold_start_orders": 726,
+    "conflict_orders_in_model": 86,
+    "whitelist_count": 49,
+    "blacklist_count": 77
+  },
+  "pit_27_pass": true,
+  "parity_pass": true,
+  "split_hashes": {
+    "train_nominal": "77b5e65095966a612ff850ffca8a13f73b520e6e33795809baf947a83ad5db1f",
+    "train_effective": "4c0e66803a1bd8ee16fb53de61d6b56cbcccb32f011d4829e894b0f8af3da10a",
+    "val_nominal": "bcbddf623a321cbe98070d554a68bfc3b3fd881dddb453959798cbca8606bd84",
+    "val_effective": "bbf6458fb07171ef1f787ed2131bf986fce3a53d7adb22e5770be0a710d236c6",
+    "test_nominal": "987e135134bd475a840510c517fce17c9d140723e2d095f8408e69c4c7d97e54",
+    "refit_effective": "37019901f3b6f3f1f14a1ec1b94dfa8eab4aba82e3b7e7219867a68d9a7953cb"
+  },
+  "cv_hashes": {
+    "fold_1_train": "46a24f5c28b98ea79f5fe2e44f35923cff353a6d57adc80ec8ad3bae6570d7ec",
+    "fold_1_val": "12de456f268f7acd74d8190721ec4cdd9a311eea4d360238dcb83ee8517176df",
+    "fold_2_train": "f250563caaa1b0e9b6430db7ff3133c10e70d9c2cd1c7dd3e19b941c622c9d3f",
+    "fold_2_val": "2b53dfaeb490fbbab258cbeff1b22511a2abff7c3f96f227fb4c6162dfc70af1",
+    "fold_3_train": "b50ed06ae048b0c9c57f211ea2940a685334bd6d7e5545a8ae2f84c54db49ae6",
+    "fold_3_val": "8425fc0e8b2269bd376fed5935ef26661adee94b7aa16beabe6c38c2e1b7c5ea",
+    "fold_4_train": "3df2cfba1c9f6c5510fe4f552a1d64f9e05999c612dc029ee8e3316cb8dfe93c",
+    "fold_4_val": "653db4e9b6abc5216715e94c92f7ac9600008d9aacd37f8aeb376fe911e551ee",
+    "fold_5_train": "09f547a44a5a4b3620b66fc17be2368549d27cb1c32dbbc63929e42d3934923e",
+    "fold_5_val": "09aac482bb471b166c352b03bb0a837d91912a4bea7a3fee5c592b1e9bf5d2d7"
+  },
+  "transformed_cols_a": 563,
+  "transformed_cols_b": 590,
+  "figures_count": 14
+}

@@ -1,0 +1,12 @@
+{
+  "target_column": "target_low_review",
+  "positive_rule": "review_score in [1, 2] -> 1",
+  "negative_rule": "review_score in [3, 4, 5] -> 0",
+  "missing_or_invalid_rule": "NA (excluded from supervised training/eval, never coerced)",
+  "review_selection_rule": "Latest review per DEC-006 (review_creation_date, review_answer_timestamp, review_id)",
+  "label_available_at": "selected_review_answer_timestamp",
+  "proxy_disclaimer": "review_score <= 2 is an observed negative experience signal, NOT verified physical return/refund.",
+  "model_eligible_count": 94472,
+  "model_eligible_positive_count": 12140,
+  "model_eligible_positive_rate": 0.128504
+}

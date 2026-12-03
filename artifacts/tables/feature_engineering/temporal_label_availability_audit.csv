@@ -1,0 +1,3 @@
+Sort_Axis,Train_70_Count,Train_Labels_Available_After_Val_Start,Val_15_Count,Val_Labels_Available_After_Test_Start
+order_purchase_timestamp (Registered Original),66130,3661,14171,2661
+order_approved_at (Official T1 Cutoff),66130,3476,14171,2611

@@ -1,0 +1,6 @@
+Model_ID,Total_Grid_Combinations,Planned_Evaluated_Configs,CV_Folds,Total_Planned_Fits_Per_Set,Search_Strategy,Estimator_n_jobs,Search_Outer_n_jobs,Oversubscription_Risk
+dummy_classifier,2,2,0,1,Single Baseline Fit (prior/most_frequent),1,4,NONE (max effective threads <= 4)
+logistic_regression,16,16,5,81,GridSearch (Exhaustive),1,4,NONE (max effective threads <= 4)
+decision_tree,540,24,5,121,Bounded RandomizedSearch (n_iter=24),1,4,NONE (max effective threads <= 4)
+random_forest,192,24,5,121,Bounded RandomizedSearch (n_iter=24),4,1,NONE (max effective threads <= 4)
+lightgbm,11664,24,5,121,Bounded RandomizedSearch (n_iter=24),4,1,NONE (max effective threads <= 4)

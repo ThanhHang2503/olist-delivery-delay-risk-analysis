@@ -1,0 +1,12 @@
+Audit_ID,Expected,Observed,Status,Notes
+LOCK_01_MAIN_MODEL_SHA256,8130bbb59c1e856ed11362e2e469301ddf7a312647f0f8adbc803c812e6cdf0c,8130bbb59c1e856ed11362e2e469301ddf7a312647f0f8adbc803c812e6cdf0c,PASS,Verified at TASK TASK_09
+LOCK_02_MAIN_MODEL_BYTES,21739115,21739115,PASS,Verified at TASK TASK_09
+LOCK_03_LOCKED_THRESHOLD,0.1547673640213468,0.1547673640213468,PASS,Verified at TASK TASK_09
+LOCK_04_CONFIG_MODEL_ID,random_forest_a_after_tuning,random_forest_a_after_tuning,PASS,Verified at TASK TASK_09
+LOCK_05_CONFIG_THRESHOLD,0.1547673640213468,0.1547673640213468,PASS,Verified at TASK TASK_09
+LOCK_06_FEATURE_COUNT_SET_A,66,66,PASS,Verified at TASK TASK_09
+LOCK_07_NO_CALIBRATION,False,False,PASS,Verified at TASK TASK_09
+LOCK_08_RF_HYPERPARAMETERS,"n_estimators=300,max_depth=16,min_samples_leaf=20,min_samples_split=10,max_features=sqrt,class_weight=None,random_state=42","n_estimators=300,max_depth=16,min_samples_leaf=20,min_samples_split=10,max_features=sqrt,class_weight=None,random_state=42",PASS,Verified at TASK TASK_09
+LOCK_09_PRE_TEST_MANIFEST_SHA,61f94164b755b5d169e153e573ead15c14bafa853a5d0fba80dcc1f61142554c,61f94164b755b5d169e153e573ead15c14bafa853a5d0fba80dcc1f61142554c,PASS,Verified at TASK TASK_09
+LOCK_10_ABLATION_SHAS_MATCH,4/4 exact match,True,PASS,Verified at TASK TASK_09
+LOCK_11_ABLATION_HP_EQUALITY,A=B1=B2=B3 exact match,True,PASS,Verified at TASK TASK_09

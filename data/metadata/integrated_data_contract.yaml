@@ -1,0 +1,227 @@
+dataset_name: clean_orders
+version: '1.0'
+grain: order_id
+primary_key:
+- order_id
+expected_row_count: 99441
+required_columns:
+- order_id
+- customer_id
+- order_status
+- order_purchase_timestamp
+- order_estimated_delivery_date
+optional_or_nullable_columns:
+- order_approved_at
+- order_delivered_carrier_date
+- order_delivered_customer_date
+- customer_lat
+- customer_lng
+- total_price
+- total_freight
+- mean_item_price
+- min_item_price
+- max_item_price
+- total_product_weight_g
+- max_product_weight_g
+- total_product_volume_cm3
+- max_product_volume_cm3
+- min_seller_customer_distance_km
+- max_seller_customer_distance_km
+- mean_seller_customer_distance_km
+- min_shipping_limit_date
+- max_shipping_limit_date
+- mean_unique_seller_distance_km
+- weight_coverage_rate
+- volume_coverage_rate
+- primary_order_item_id
+- primary_product_id
+- primary_seller_id
+- primary_category_original
+- primary_category_english
+- primary_seller_state
+- primary_seller_city
+- primary_seller_distance_km
+- primary_item_price
+- total_payment_value
+- max_payment_installments
+- primary_payment_type
+- selected_review_id
+- selected_review_score
+- selected_review_creation_date
+- selected_review_answer_timestamp
+- review_score
+- order_items_total_amount
+- payment_vs_order_value_diff
+- delivery_delay_days
+- is_late
+- late_days
+- early_days
+- approval_time_hours
+- processing_time_hours
+- transit_time_hours
+- total_delivery_time_hours
+expected_data_types:
+  order_id: str
+  customer_id: str
+  order_status: string
+  order_purchase_timestamp: datetime64[us]
+  order_approved_at: datetime64[us]
+  order_delivered_carrier_date: datetime64[us]
+  order_delivered_customer_date: datetime64[us]
+  order_estimated_delivery_date: datetime64[us]
+  order_status_raw: string
+  customer_unique_id: str
+  customer_zip_code_prefix: string
+  customer_city: str
+  customer_state: str
+  customer_city_clean: string
+  customer_state_clean: string
+  customer_lat: float64
+  customer_lng: float64
+  customer_has_valid_geo: bool
+  customer_geo_high_dispersion: bool
+  customer_geo_quality_flag: str
+  n_items: int64
+  n_distinct_products: int64
+  n_distinct_sellers: int64
+  n_distinct_categories: int64
+  n_distinct_raw_categories: int64
+  total_price: float64
+  total_freight: float64
+  mean_item_price: float64
+  min_item_price: float64
+  max_item_price: float64
+  total_product_weight_g: float64
+  max_product_weight_g: float64
+  total_product_volume_cm3: float64
+  max_product_volume_cm3: float64
+  valid_weight_item_count: int64
+  missing_weight_item_count: int64
+  zero_weight_item_count: int64
+  valid_volume_item_count: int64
+  missing_volume_item_count: int64
+  min_seller_customer_distance_km: float64
+  max_seller_customer_distance_km: float64
+  mean_seller_customer_distance_km: float64
+  valid_distance_item_count: int64
+  missing_distance_item_count: int64
+  min_shipping_limit_date: datetime64[us]
+  max_shipping_limit_date: datetime64[us]
+  mean_unique_seller_distance_km: float64
+  weight_coverage_rate: float64
+  volume_coverage_rate: float64
+  has_complete_weight: bool
+  has_complete_volume: bool
+  is_multi_seller: bool
+  is_multi_category: bool
+  is_multi_raw_category: bool
+  primary_order_item_id: float64
+  primary_product_id: str
+  primary_seller_id: str
+  primary_category_original: string
+  primary_category_english: string
+  primary_seller_state: string
+  primary_seller_city: string
+  primary_seller_distance_km: float64
+  primary_item_price: float64
+  total_payment_value: float64
+  payment_count: int64
+  n_distinct_payment_types: int64
+  max_payment_installments: float64
+  has_voucher: bool
+  zero_payment_value_count: int64
+  zero_installment_count: int64
+  is_multi_payment_type: bool
+  primary_payment_type: string
+  review_count: int64
+  has_multi_review: bool
+  has_review_score_conflict: bool
+  has_review_binary_conflict: bool
+  review_time_tie_or_missing_flag: bool
+  selected_review_id: str
+  selected_review_score: float64
+  selected_review_creation_date: datetime64[us]
+  selected_review_answer_timestamp: datetime64[us]
+  has_review_comment: bool
+  review_score: float64
+  has_items: bool
+  has_payment_record: bool
+  has_review: bool
+  order_items_total_amount: float64
+  payment_vs_order_value_diff: float64
+  is_delivered: bool[pyarrow]
+  is_canceled: bool[pyarrow]
+  has_actual_delivery_date: bool
+  has_estimated_delivery_date: bool
+  has_delivery_date_pair: bool
+  delivery_delay_days: Int64
+  is_late: Int64
+  late_days: Int64
+  early_days: Int64
+  approval_before_purchase: bool
+  carrier_before_approval: bool
+  carrier_before_purchase: bool
+  delivery_before_carrier: bool
+  delivery_before_purchase: bool
+  estimated_before_purchase: bool
+  shipping_limit_anomaly: bool
+  invalid_approval_duration: bool
+  invalid_processing_duration: bool
+  invalid_transit_duration: bool
+  invalid_total_delivery_duration: bool
+  approval_time_hours: float64
+  processing_time_hours: float64
+  transit_time_hours: float64
+  total_delivery_time_hours: float64
+  estimated_delivery_window_days: Int64
+  eligible_for_delivery_kpi: bool
+  eligible_for_processing_kpi: bool
+  eligible_for_transit_kpi: bool
+  eligible_for_post_delivery_review_analysis: bool
+  purchase_year: int64
+  purchase_month: int64
+  purchase_year_month: string
+  purchase_quarter: string
+  purchase_day_of_week: int64
+  purchase_hour: int64
+  is_stable_analysis_period: bool
+  boundary_period_flag: bool
+  low_sample_period_flag: bool
+allowed_values:
+  order_status:
+  - approved
+  - canceled
+  - created
+  - delivered
+  - invoiced
+  - processing
+  - shipped
+  - unavailable
+  is_late:
+  - 0
+  - 1
+  - null
+  review_score:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - null
+data_quality_rules:
+- order_id must be non-null and 100% unique (no row multiplication)
+- is_late must remain missing (NA) when delivery date pair is incomplete (W03)
+- Negative durations must be flagged and set to null in valid analysis duration columns
+  (W02)
+- Review columns and post-delivery flags must never be used in early-prediction feature
+  sets (W07)
+foreign_key_relationships:
+- order_items_enriched.order_id -> clean_orders.order_id
+- order_seller_bridge.order_id -> clean_orders.order_id
+- order_category_bridge.order_id -> clean_orders.order_id
+- customers_enriched.customer_zip_code_prefix -> geolocation_by_zip.zip_code_prefix
+- sellers_enriched.seller_zip_code_prefix -> geolocation_by_zip.zip_code_prefix
+row_count_rule: len(clean_orders) == len(olist_orders_dataset) == 99441
+missing_rule: Preserve domain-meaningful NaN/NaT; do not impute medians/zeros globally
+invalid_value_rule: Flag anomalies without silently deleting orders
+leakage_control_reference: data/metadata/feature_availability_registry.csv

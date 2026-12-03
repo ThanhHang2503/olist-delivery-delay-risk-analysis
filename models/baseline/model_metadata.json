@@ -1,0 +1,24 @@
+{
+  "model_id": "dummy_prior",
+  "display_name": "Dummy Classifier (Prior)",
+  "algorithm": "sklearn.dummy.DummyClassifier",
+  "strategy": "prior",
+  "random_state": 42,
+  "trained_on": "Effective Train (Eligible_For_Train_Fit == True)",
+  "train_rows": 62654,
+  "train_positives": 8505,
+  "train_prior_class_1": 0.135745523031251,
+  "feature_set_canonical": "A (66 features; prediction-invariant with Feature Set B 93 features)",
+  "decision_threshold_ref": 0.5,
+  "decision_threshold_opt_f1_baseline_only": 0.135745523031251,
+  "dec_references": [
+    "DEC-029",
+    "DEC-030",
+    "DEC-031",
+    "DEC-032",
+    "DEC-033"
+  ],
+  "artifact_sha256": "e248bd347c17382b4b0b3164a951bde43092544cb6bc0a67ba220262d187f14c",
+  "artifact_size_bytes": 4985,
+  "created_at": "2026-12-03T20:44:30"
+}

@@ -1,0 +1,4 @@
+Audit_Item,Scope,Status,SHA256,Notes
+fig05_groupC_confusion_matrices_setA.png,TASK_07 Supplement (W48),CREATED_FROM_FROZEN_PREDICTIONS,5c7257de1463ce7b939e758d56a94a66cc2f0bdf2ac0d1c450b56f9202d26854,Rendered 300 DPI 2x4 grid across 4 model families (Set A @0.50 & @Opt F1+) without retraining
+fig05_groupC_confusion_matrices_setB.png,TASK_07 Existing,EXISTS,5b96e8c9c0b07adb7806683788e8091d73ec65654fcbf74120d2baf915f680da,Existing Set B Group C figure verified
+TASK_08_Full_Set_AB_Coverage_Rule,TASK_08 Mandatory,ENFORCED_IN_CONFIG,,All TASK 08 Test tables & figures must cover both Feature Set A and Feature Set B plus 0.50 & opt_f1

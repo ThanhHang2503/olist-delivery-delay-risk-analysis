@@ -1,0 +1,142 @@
+{
+  "schema_version": "2.0",
+  "grain": "structured_order_payload (Order + Items + Payments)",
+  "order_info": {
+    "required": [
+      {
+        "name": "order_purchase_timestamp",
+        "dtype": "datetime64[us]",
+        "format": "ISO-8601"
+      },
+      {
+        "name": "order_approved_at",
+        "dtype": "datetime64[us]",
+        "format": "ISO-8601"
+      },
+      {
+        "name": "order_estimated_delivery_date",
+        "dtype": "datetime64[us]",
+        "format": "ISO-8601"
+      },
+      {
+        "name": "customer_state_clean",
+        "dtype": "string",
+        "example": "SP"
+      }
+    ],
+    "optional": [
+      {
+        "name": "order_id",
+        "dtype": "string",
+        "default": "NEW_INFERENCE_ORDER"
+      },
+      {
+        "name": "customer_lat",
+        "dtype": "float64",
+        "nullable": true
+      },
+      {
+        "name": "customer_lng",
+        "dtype": "float64",
+        "nullable": true
+      },
+      {
+        "name": "customer_has_valid_geo",
+        "dtype": "bool",
+        "nullable": true
+      },
+      {
+        "name": "customer_geo_high_dispersion",
+        "dtype": "bool",
+        "nullable": true
+      }
+    ]
+  },
+  "items": {
+    "required_per_item": [
+      {
+        "name": "order_item_id",
+        "dtype": "int64"
+      },
+      {
+        "name": "product_id",
+        "dtype": "string"
+      },
+      {
+        "name": "seller_id",
+        "dtype": "string"
+      },
+      {
+        "name": "price",
+        "dtype": "float64"
+      },
+      {
+        "name": "freight_value",
+        "dtype": "float64"
+      }
+    ],
+    "optional_per_item": [
+      {
+        "name": "product_category_clean_en",
+        "dtype": "string",
+        "fallback": "unknown"
+      },
+      {
+        "name": "seller_state_clean",
+        "dtype": "string",
+        "fallback": "UNKNOWN"
+      },
+      {
+        "name": "product_weight_g",
+        "dtype": "float64",
+        "nullable": true
+      },
+      {
+        "name": "product_volume_cm3",
+        "dtype": "float64",
+        "nullable": true
+      },
+      {
+        "name": "zero_weight",
+        "dtype": "bool",
+        "nullable": true
+      },
+      {
+        "name": "seller_lat",
+        "dtype": "float64",
+        "nullable": true
+      },
+      {
+        "name": "seller_lng",
+        "dtype": "float64",
+        "nullable": true
+      },
+      {
+        "name": "seller_customer_distance_km",
+        "dtype": "float64",
+        "nullable": true
+      }
+    ]
+  },
+  "payments": {
+    "optional_per_payment": [
+      {
+        "name": "payment_sequential",
+        "dtype": "int64"
+      },
+      {
+        "name": "payment_type",
+        "dtype": "string"
+      },
+      {
+        "name": "payment_value",
+        "dtype": "float64"
+      },
+      {
+        "name": "payment_installments",
+        "dtype": "int64"
+      }
+    ],
+    "note": "Empty payment list preserves payment_count=0 and NaN total_payment_value/max_payment_installments."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "TASK_06",
+  "status": "SUCCESS",
+  "model_id": "dummy_prior",
+  "train_rows": 62654,
+  "val_rows": 11560,
+  "train_prior_class_1": 0.135745523031251,
+  "val_ap_ref050": 0.10899653979238755,
+  "val_roc_auc": 0.5,
+  "val_brier_score": 0.09783180220998702,
+  "val_log_loss": 0.34764991041921234,
+  "opt_f1_threshold": 0.135745523031251,
+  "val_opt_f1_positive": 0.19656786271450857,
+  "cv_ap_mean": 0.1537814939502937,
+  "cv_ap_std": 0.032457669282932984,
+  "figures_generated": 12,
+  "comparison_rows": 10,
+  "experiment_registry_rows": 14,
+  "total_runtime_sec": 81.065311,
+  "peak_rss_mb": 724.97,
+  "tracemalloc_peak_mb": 296.34
+}

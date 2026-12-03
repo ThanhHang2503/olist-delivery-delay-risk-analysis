@@ -1,0 +1,8 @@
+Check,Source_Value,Integrated_Value,Diff,Status
+Total order rows,99441,99441,0,PASS
+Unique order_id count,99441,99441,0,PASS
+Delivered orders count,96478,96478,0,PASS
+Canceled orders count,625,625,0,PASS
+Orders with >=1 item,98666,98666,0,PASS
+Orders with >=1 payment,99440,99440,0,PASS
+Orders with >=1 review,98673,98673,0,PASS

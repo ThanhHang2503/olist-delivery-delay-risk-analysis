@@ -1,0 +1,21 @@
+sensitivity:
+  threshold_sweep:
+    step: 0.01
+    include_points: [0.1547673640213468, 0.50]
+    status: "POST_HOC_EXPLORATORY"
+  capacity_rates_post_hoc: [0.01, 0.05, 0.10, 0.15, 0.20, 0.30]
+  cold_start_definitions:
+    cold_start_count: 0
+    thin_history_min: 1
+    thin_history_max: 4
+    sufficient_history_min: 5
+  historical_freeze_sensitivity:
+    freeze_cutoff_note: "End of Effective Validation cutoff = max(Validation.prediction_timestamp) = 2018-06-19 08:36:58 (no Test history updates after C_Test)"
+    freeze_cutoff_timestamp: "2018-06-19 08:36:58"
+    status: "PRE_REGISTERED_EXPLORATORY_VARIANT"
+  drift:
+    psi_bins: 10
+    psi_thresholds:
+      stable_max: 0.10
+      moderate_max: 0.25
+    psi_convention_note: "Heuristic rule of thumb only; NOT a statistical test for concept drift"

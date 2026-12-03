@@ -1,0 +1,11 @@
+{
+  "model_id": "random_forest_a_after_tuning",
+  "dec_reference": "DEC-041",
+  "reference_threshold": 0.5,
+  "deployed_threshold": 0.1547673640213468,
+  "optimization_criterion": "validation_max_f1_positive",
+  "decision_rule": "y_pred = (positive_class_probability >= threshold).astype(int)",
+  "calibration_applied": false,
+  "locked_before_test": true,
+  "locked_at": "2026-12-04T01:58:18"
+}

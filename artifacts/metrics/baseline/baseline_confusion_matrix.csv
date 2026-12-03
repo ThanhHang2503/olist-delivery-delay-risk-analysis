@@ -1,0 +1,4 @@
+Population,Threshold_Protocol,Threshold,TN,FP,FN,TP
+Effective Train,reference_0.50,0.5,54149,0,8505,0
+Effective Validation,reference_0.50,0.5,10300,0,1260,0
+Effective Validation,BASELINE_THRESHOLD_ONLY_MAX_F1,0.135745523031251,0,10300,0,1260

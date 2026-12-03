@@ -1,0 +1,51 @@
+tuning:
+  version: "1.0"
+  search_space_version: "V1.8_LOCKED"
+  random_seed: 42
+  cv_strategy: "time_aware_expanding_window"
+  n_folds: 5
+  primary_scoring: "average_precision"
+  positive_label: 1
+  cv_summary_aggregation:
+    mean_method: "unweighted_fold_mean"
+    std_ddof: 1
+  budgets_per_feature_set:
+    logistic_regression:
+      n_candidates: 16
+      n_folds: 5
+      cv_fits: 80
+      final_fits: 1
+      weighting_strategy: "full_grid_16_with_8_matched_pairs"
+    decision_tree:
+      n_candidates: 24
+      n_folds: 5
+      cv_fits: 120
+      final_fits: 1
+      weighting_strategy: "12_sampled_base_configs_x_2_weighting_modes"
+    random_forest:
+      n_candidates: 24
+      n_folds: 5
+      cv_fits: 120
+      final_fits: 1
+      weighting_strategy: "8_sampled_base_configs_x_3_weighting_modes"
+    lightgbm:
+      n_candidates: 24
+      n_folds: 5
+      cv_fits: 120
+      final_fits: 1
+      weighting_strategy: "12_sampled_base_configs_x_2_weighting_modes"
+      enforce_subsample_freq_when_subsample_lt_1: true
+      early_stopping_enabled: false
+  selection_tie_break_cv:
+    - "cv_mean_average_precision_desc"
+    - "cv_mean_recall_positive_ref05_desc"
+    - "cv_mean_f1_positive_ref05_desc"
+    - "cv_mean_brier_score_asc"
+    - "cv_std_average_precision_asc"
+    - "complexity_rank_asc"
+    - "mean_fit_time_sec_asc"
+    - "candidate_id_asc"
+  resume_support:
+    tuning_dir: "artifacts/tuning"
+    save_after_each_trial: true
+    atomic_write: true

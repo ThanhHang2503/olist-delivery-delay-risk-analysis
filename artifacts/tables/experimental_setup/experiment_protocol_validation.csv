@@ -1,0 +1,8 @@
+Protocol_Component,Status,Reference
+DEC-022 Temporal Split T1 & W24 Tie Group,LOCKED_PASS,temporal_split_summary.csv
+DEC-023 Label Availability Purging (Outer + CV),LOCKED_PASS,label_purging_summary.csv
+DEC-024 / W29 Rolling As-of History,LOCKED_PASS,configs/historical_experiment_config.yaml
+DEC-025..028 EXP-PROP-02 Protocol Lock,LOCKED_PASS,doc/experiments/EXP_02_HISTORICAL_FEATURES_PROTOCOL.md
+W26 Expanded 27-Feature PIT Validation,LOCKED_PASS,expanded_truncation_test_results.csv
+W27 Training-Serving Parity Engine,LOCKED_PASS,training_serving_parity_results.csv
+Test Lock & Scope Integrity,LOCKED_PASS,test_lock_validation.csv

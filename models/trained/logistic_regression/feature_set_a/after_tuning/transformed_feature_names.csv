@@ -1,0 +1,564 @@
+Transformed_Index,Transformed_Feature_Name
+0,num_scale__purchase_month
+1,num_scale__purchase_day_of_week
+2,num_scale__purchase_hour
+3,num_scale__approved_hour
+4,num_scale__approved_day_of_week
+5,num_scale__approval_time_hours
+6,num_scale__estimated_delivery_window_days
+7,num_scale__remaining_promised_delivery_time_at_t1_days
+8,num_scale__estimated_delivery_day_of_week
+9,num_scale__n_items
+10,num_scale__n_distinct_products
+11,num_scale__n_distinct_sellers
+12,num_scale__n_distinct_categories
+13,num_scale__total_price
+14,num_scale__total_freight
+15,num_scale__mean_item_price
+16,num_scale__min_item_price
+17,num_scale__max_item_price
+18,num_scale__primary_item_price
+19,num_scale__freight_ratio
+20,num_scale__freight_per_item
+21,num_scale__value_per_item
+22,num_scale__total_payment_value
+23,num_scale__payment_count
+24,num_scale__n_distinct_payment_types
+25,num_scale__max_payment_installments
+26,num_scale__total_product_weight_g
+27,num_scale__max_product_weight_g
+28,num_scale__total_product_volume_cm3
+29,num_scale__max_product_volume_cm3
+30,num_scale__weight_coverage_rate
+31,num_scale__volume_coverage_rate
+32,num_scale__primary_seller_distance_km
+33,num_scale__min_seller_customer_distance_km
+34,num_scale__max_seller_customer_distance_km
+35,num_scale__mean_seller_customer_distance_km
+36,num_scale__freight_per_kg
+37,num_scale__weight_per_item
+38,num_scale__volume_per_item
+39,num_scale__distance_x_weight_kg
+40,num_scale__distance_x_freight
+41,num_scale__promised_days_per_100km
+42,num_pass__is_purchase_weekend
+43,num_pass__purchase_month_sin
+44,num_pass__purchase_month_cos
+45,num_pass__purchase_dow_sin
+46,num_pass__purchase_dow_cos
+47,num_pass__purchase_hour_sin
+48,num_pass__purchase_hour_cos
+49,num_pass__is_multi_seller
+50,num_pass__is_multi_category
+51,num_pass__has_voucher
+52,num_pass__is_multi_payment_type
+53,num_pass__has_complete_weight
+54,num_pass__has_complete_volume
+55,num_pass__missing_weight_flag
+56,num_pass__missing_volume_flag
+57,num_pass__is_interstate_route
+58,num_pass__missing_distance_flag
+59,num_pass__customer_has_valid_geo
+60,num_pass__customer_geo_high_dispersion
+61,cat__primary_payment_type_MISSING
+62,cat__primary_payment_type_boleto
+63,cat__primary_payment_type_credit_card
+64,cat__primary_payment_type_debit_card
+65,cat__primary_payment_type_voucher
+66,cat__primary_category_english_agro_industry_and_commerce
+67,cat__primary_category_english_air_conditioning
+68,cat__primary_category_english_art
+69,cat__primary_category_english_arts_and_craftmanship
+70,cat__primary_category_english_audio
+71,cat__primary_category_english_auto
+72,cat__primary_category_english_baby
+73,cat__primary_category_english_bed_bath_table
+74,cat__primary_category_english_books_general_interest
+75,cat__primary_category_english_books_imported
+76,cat__primary_category_english_books_technical
+77,cat__primary_category_english_cds_dvds_musicals
+78,cat__primary_category_english_christmas_supplies
+79,cat__primary_category_english_cine_photo
+80,cat__primary_category_english_computers
+81,cat__primary_category_english_computers_accessories
+82,cat__primary_category_english_consoles_games
+83,cat__primary_category_english_construction_tools_construction
+84,cat__primary_category_english_construction_tools_lights
+85,cat__primary_category_english_construction_tools_safety
+86,cat__primary_category_english_cool_stuff
+87,cat__primary_category_english_costruction_tools_garden
+88,cat__primary_category_english_costruction_tools_tools
+89,cat__primary_category_english_diapers_and_hygiene
+90,cat__primary_category_english_drinks
+91,cat__primary_category_english_dvds_blu_ray
+92,cat__primary_category_english_electronics
+93,cat__primary_category_english_fashio_female_clothing
+94,cat__primary_category_english_fashion_bags_accessories
+95,cat__primary_category_english_fashion_childrens_clothes
+96,cat__primary_category_english_fashion_male_clothing
+97,cat__primary_category_english_fashion_shoes
+98,cat__primary_category_english_fashion_sport
+99,cat__primary_category_english_fashion_underwear_beach
+100,cat__primary_category_english_fixed_telephony
+101,cat__primary_category_english_flowers
+102,cat__primary_category_english_food
+103,cat__primary_category_english_food_drink
+104,cat__primary_category_english_furniture_bedroom
+105,cat__primary_category_english_furniture_decor
+106,cat__primary_category_english_furniture_living_room
+107,cat__primary_category_english_furniture_mattress_and_upholstery
+108,cat__primary_category_english_garden_tools
+109,cat__primary_category_english_health_beauty
+110,cat__primary_category_english_home_appliances
+111,cat__primary_category_english_home_appliances_2
+112,cat__primary_category_english_home_comfort_2
+113,cat__primary_category_english_home_confort
+114,cat__primary_category_english_home_construction
+115,cat__primary_category_english_housewares
+116,cat__primary_category_english_industry_commerce_and_business
+117,cat__primary_category_english_kitchen_dining_laundry_garden_furniture
+118,cat__primary_category_english_la_cuisine
+119,cat__primary_category_english_luggage_accessories
+120,cat__primary_category_english_market_place
+121,cat__primary_category_english_music
+122,cat__primary_category_english_musical_instruments
+123,cat__primary_category_english_office_furniture
+124,cat__primary_category_english_party_supplies
+125,cat__primary_category_english_pc_gamer
+126,cat__primary_category_english_perfumery
+127,cat__primary_category_english_pet_shop
+128,cat__primary_category_english_security_and_services
+129,cat__primary_category_english_signaling_and_security
+130,cat__primary_category_english_small_appliances
+131,cat__primary_category_english_small_appliances_home_oven_and_coffee
+132,cat__primary_category_english_sports_leisure
+133,cat__primary_category_english_stationery
+134,cat__primary_category_english_tablets_printing_image
+135,cat__primary_category_english_telephony
+136,cat__primary_category_english_toys
+137,cat__primary_category_english_unknown
+138,cat__primary_category_english_watches_gifts
+139,cat__customer_state_clean_AC
+140,cat__customer_state_clean_AL
+141,cat__customer_state_clean_AM
+142,cat__customer_state_clean_AP
+143,cat__customer_state_clean_BA
+144,cat__customer_state_clean_CE
+145,cat__customer_state_clean_DF
+146,cat__customer_state_clean_ES
+147,cat__customer_state_clean_GO
+148,cat__customer_state_clean_MA
+149,cat__customer_state_clean_MG
+150,cat__customer_state_clean_MS
+151,cat__customer_state_clean_MT
+152,cat__customer_state_clean_PA
+153,cat__customer_state_clean_PB
+154,cat__customer_state_clean_PE
+155,cat__customer_state_clean_PI
+156,cat__customer_state_clean_PR
+157,cat__customer_state_clean_RJ
+158,cat__customer_state_clean_RN
+159,cat__customer_state_clean_RO
+160,cat__customer_state_clean_RR
+161,cat__customer_state_clean_RS
+162,cat__customer_state_clean_SC
+163,cat__customer_state_clean_SE
+164,cat__customer_state_clean_SP
+165,cat__customer_state_clean_TO
+166,cat__primary_seller_state_AM
+167,cat__primary_seller_state_BA
+168,cat__primary_seller_state_CE
+169,cat__primary_seller_state_DF
+170,cat__primary_seller_state_ES
+171,cat__primary_seller_state_GO
+172,cat__primary_seller_state_MA
+173,cat__primary_seller_state_MG
+174,cat__primary_seller_state_MS
+175,cat__primary_seller_state_MT
+176,cat__primary_seller_state_PA
+177,cat__primary_seller_state_PB
+178,cat__primary_seller_state_PE
+179,cat__primary_seller_state_PI
+180,cat__primary_seller_state_PR
+181,cat__primary_seller_state_RJ
+182,cat__primary_seller_state_RN
+183,cat__primary_seller_state_RO
+184,cat__primary_seller_state_RS
+185,cat__primary_seller_state_SC
+186,cat__primary_seller_state_SE
+187,cat__primary_seller_state_SP
+188,cat__route_pair_AM -> AL
+189,cat__route_pair_AM -> MA
+190,cat__route_pair_AM -> MG
+191,cat__route_pair_BA -> AC
+192,cat__route_pair_BA -> AL
+193,cat__route_pair_BA -> AM
+194,cat__route_pair_BA -> AP
+195,cat__route_pair_BA -> BA
+196,cat__route_pair_BA -> CE
+197,cat__route_pair_BA -> DF
+198,cat__route_pair_BA -> ES
+199,cat__route_pair_BA -> GO
+200,cat__route_pair_BA -> MA
+201,cat__route_pair_BA -> MG
+202,cat__route_pair_BA -> MS
+203,cat__route_pair_BA -> MT
+204,cat__route_pair_BA -> PA
+205,cat__route_pair_BA -> PB
+206,cat__route_pair_BA -> PE
+207,cat__route_pair_BA -> PI
+208,cat__route_pair_BA -> PR
+209,cat__route_pair_BA -> RJ
+210,cat__route_pair_BA -> RN
+211,cat__route_pair_BA -> RO
+212,cat__route_pair_BA -> RS
+213,cat__route_pair_BA -> SC
+214,cat__route_pair_BA -> SE
+215,cat__route_pair_BA -> SP
+216,cat__route_pair_BA -> TO
+217,cat__route_pair_CE -> AM
+218,cat__route_pair_CE -> BA
+219,cat__route_pair_CE -> CE
+220,cat__route_pair_CE -> ES
+221,cat__route_pair_CE -> MG
+222,cat__route_pair_CE -> MS
+223,cat__route_pair_CE -> MT
+224,cat__route_pair_CE -> PA
+225,cat__route_pair_CE -> PE
+226,cat__route_pair_CE -> PI
+227,cat__route_pair_CE -> PR
+228,cat__route_pair_CE -> RJ
+229,cat__route_pair_CE -> RO
+230,cat__route_pair_CE -> SC
+231,cat__route_pair_CE -> SP
+232,cat__route_pair_DF -> AC
+233,cat__route_pair_DF -> AL
+234,cat__route_pair_DF -> BA
+235,cat__route_pair_DF -> CE
+236,cat__route_pair_DF -> DF
+237,cat__route_pair_DF -> ES
+238,cat__route_pair_DF -> GO
+239,cat__route_pair_DF -> MA
+240,cat__route_pair_DF -> MG
+241,cat__route_pair_DF -> MS
+242,cat__route_pair_DF -> MT
+243,cat__route_pair_DF -> PA
+244,cat__route_pair_DF -> PB
+245,cat__route_pair_DF -> PE
+246,cat__route_pair_DF -> PI
+247,cat__route_pair_DF -> PR
+248,cat__route_pair_DF -> RJ
+249,cat__route_pair_DF -> RN
+250,cat__route_pair_DF -> RS
+251,cat__route_pair_DF -> SC
+252,cat__route_pair_DF -> SE
+253,cat__route_pair_DF -> SP
+254,cat__route_pair_DF -> TO
+255,cat__route_pair_ES -> BA
+256,cat__route_pair_ES -> CE
+257,cat__route_pair_ES -> DF
+258,cat__route_pair_ES -> ES
+259,cat__route_pair_ES -> GO
+260,cat__route_pair_ES -> MG
+261,cat__route_pair_ES -> MT
+262,cat__route_pair_ES -> PA
+263,cat__route_pair_ES -> PE
+264,cat__route_pair_ES -> PI
+265,cat__route_pair_ES -> PR
+266,cat__route_pair_ES -> RJ
+267,cat__route_pair_ES -> RN
+268,cat__route_pair_ES -> RO
+269,cat__route_pair_ES -> RS
+270,cat__route_pair_ES -> SC
+271,cat__route_pair_ES -> SP
+272,cat__route_pair_ES -> TO
+273,cat__route_pair_GO -> AL
+274,cat__route_pair_GO -> AM
+275,cat__route_pair_GO -> BA
+276,cat__route_pair_GO -> CE
+277,cat__route_pair_GO -> DF
+278,cat__route_pair_GO -> ES
+279,cat__route_pair_GO -> GO
+280,cat__route_pair_GO -> MA
+281,cat__route_pair_GO -> MG
+282,cat__route_pair_GO -> MS
+283,cat__route_pair_GO -> MT
+284,cat__route_pair_GO -> PA
+285,cat__route_pair_GO -> PB
+286,cat__route_pair_GO -> PE
+287,cat__route_pair_GO -> PI
+288,cat__route_pair_GO -> PR
+289,cat__route_pair_GO -> RJ
+290,cat__route_pair_GO -> RN
+291,cat__route_pair_GO -> RO
+292,cat__route_pair_GO -> RS
+293,cat__route_pair_GO -> SC
+294,cat__route_pair_GO -> SP
+295,cat__route_pair_GO -> TO
+296,cat__route_pair_MA -> BA
+297,cat__route_pair_MA -> DF
+298,cat__route_pair_MA -> ES
+299,cat__route_pair_MA -> GO
+300,cat__route_pair_MA -> MA
+301,cat__route_pair_MA -> MG
+302,cat__route_pair_MA -> MT
+303,cat__route_pair_MA -> PB
+304,cat__route_pair_MA -> PE
+305,cat__route_pair_MA -> PR
+306,cat__route_pair_MA -> RJ
+307,cat__route_pair_MA -> RN
+308,cat__route_pair_MA -> RS
+309,cat__route_pair_MA -> SC
+310,cat__route_pair_MA -> SP
+311,cat__route_pair_MG -> AC
+312,cat__route_pair_MG -> AL
+313,cat__route_pair_MG -> AM
+314,cat__route_pair_MG -> AP
+315,cat__route_pair_MG -> BA
+316,cat__route_pair_MG -> CE
+317,cat__route_pair_MG -> DF
+318,cat__route_pair_MG -> ES
+319,cat__route_pair_MG -> GO
+320,cat__route_pair_MG -> MA
+321,cat__route_pair_MG -> MG
+322,cat__route_pair_MG -> MS
+323,cat__route_pair_MG -> MT
+324,cat__route_pair_MG -> PA
+325,cat__route_pair_MG -> PB
+326,cat__route_pair_MG -> PE
+327,cat__route_pair_MG -> PI
+328,cat__route_pair_MG -> PR
+329,cat__route_pair_MG -> RJ
+330,cat__route_pair_MG -> RN
+331,cat__route_pair_MG -> RO
+332,cat__route_pair_MG -> RR
+333,cat__route_pair_MG -> RS
+334,cat__route_pair_MG -> SC
+335,cat__route_pair_MG -> SE
+336,cat__route_pair_MG -> SP
+337,cat__route_pair_MG -> TO
+338,cat__route_pair_MS -> AC
+339,cat__route_pair_MS -> BA
+340,cat__route_pair_MS -> DF
+341,cat__route_pair_MS -> GO
+342,cat__route_pair_MS -> MG
+343,cat__route_pair_MS -> MT
+344,cat__route_pair_MS -> PR
+345,cat__route_pair_MS -> RJ
+346,cat__route_pair_MS -> RS
+347,cat__route_pair_MS -> SC
+348,cat__route_pair_MS -> SP
+349,cat__route_pair_MT -> BA
+350,cat__route_pair_MT -> CE
+351,cat__route_pair_MT -> DF
+352,cat__route_pair_MT -> ES
+353,cat__route_pair_MT -> GO
+354,cat__route_pair_MT -> MA
+355,cat__route_pair_MT -> MG
+356,cat__route_pair_MT -> MS
+357,cat__route_pair_MT -> MT
+358,cat__route_pair_MT -> PA
+359,cat__route_pair_MT -> PB
+360,cat__route_pair_MT -> PE
+361,cat__route_pair_MT -> PR
+362,cat__route_pair_MT -> RJ
+363,cat__route_pair_MT -> RN
+364,cat__route_pair_MT -> RO
+365,cat__route_pair_MT -> RS
+366,cat__route_pair_MT -> SC
+367,cat__route_pair_MT -> SP
+368,cat__route_pair_PA -> MG
+369,cat__route_pair_PA -> PR
+370,cat__route_pair_PA -> SP
+371,cat__route_pair_PB -> BA
+372,cat__route_pair_PB -> DF
+373,cat__route_pair_PB -> MA
+374,cat__route_pair_PB -> MG
+375,cat__route_pair_PB -> MT
+376,cat__route_pair_PB -> PA
+377,cat__route_pair_PB -> PB
+378,cat__route_pair_PB -> PE
+379,cat__route_pair_PB -> RJ
+380,cat__route_pair_PB -> SP
+381,cat__route_pair_PE -> AL
+382,cat__route_pair_PE -> BA
+383,cat__route_pair_PE -> CE
+384,cat__route_pair_PE -> DF
+385,cat__route_pair_PE -> ES
+386,cat__route_pair_PE -> GO
+387,cat__route_pair_PE -> MA
+388,cat__route_pair_PE -> MG
+389,cat__route_pair_PE -> MS
+390,cat__route_pair_PE -> PA
+391,cat__route_pair_PE -> PB
+392,cat__route_pair_PE -> PE
+393,cat__route_pair_PE -> PI
+394,cat__route_pair_PE -> PR
+395,cat__route_pair_PE -> RJ
+396,cat__route_pair_PE -> RS
+397,cat__route_pair_PE -> SC
+398,cat__route_pair_PE -> SE
+399,cat__route_pair_PE -> SP
+400,cat__route_pair_PE -> TO
+401,cat__route_pair_PI -> MG
+402,cat__route_pair_PI -> PE
+403,cat__route_pair_PI -> PI
+404,cat__route_pair_PI -> PR
+405,cat__route_pair_PI -> SC
+406,cat__route_pair_PI -> SP
+407,cat__route_pair_PR -> AC
+408,cat__route_pair_PR -> AL
+409,cat__route_pair_PR -> AM
+410,cat__route_pair_PR -> AP
+411,cat__route_pair_PR -> BA
+412,cat__route_pair_PR -> CE
+413,cat__route_pair_PR -> DF
+414,cat__route_pair_PR -> ES
+415,cat__route_pair_PR -> GO
+416,cat__route_pair_PR -> MA
+417,cat__route_pair_PR -> MG
+418,cat__route_pair_PR -> MS
+419,cat__route_pair_PR -> MT
+420,cat__route_pair_PR -> PA
+421,cat__route_pair_PR -> PB
+422,cat__route_pair_PR -> PE
+423,cat__route_pair_PR -> PI
+424,cat__route_pair_PR -> PR
+425,cat__route_pair_PR -> RJ
+426,cat__route_pair_PR -> RN
+427,cat__route_pair_PR -> RO
+428,cat__route_pair_PR -> RR
+429,cat__route_pair_PR -> RS
+430,cat__route_pair_PR -> SC
+431,cat__route_pair_PR -> SE
+432,cat__route_pair_PR -> SP
+433,cat__route_pair_PR -> TO
+434,cat__route_pair_RJ -> AC
+435,cat__route_pair_RJ -> AL
+436,cat__route_pair_RJ -> AM
+437,cat__route_pair_RJ -> AP
+438,cat__route_pair_RJ -> BA
+439,cat__route_pair_RJ -> CE
+440,cat__route_pair_RJ -> DF
+441,cat__route_pair_RJ -> ES
+442,cat__route_pair_RJ -> GO
+443,cat__route_pair_RJ -> MA
+444,cat__route_pair_RJ -> MG
+445,cat__route_pair_RJ -> MS
+446,cat__route_pair_RJ -> MT
+447,cat__route_pair_RJ -> PA
+448,cat__route_pair_RJ -> PB
+449,cat__route_pair_RJ -> PE
+450,cat__route_pair_RJ -> PI
+451,cat__route_pair_RJ -> PR
+452,cat__route_pair_RJ -> RJ
+453,cat__route_pair_RJ -> RN
+454,cat__route_pair_RJ -> RO
+455,cat__route_pair_RJ -> RS
+456,cat__route_pair_RJ -> SC
+457,cat__route_pair_RJ -> SE
+458,cat__route_pair_RJ -> SP
+459,cat__route_pair_RJ -> TO
+460,cat__route_pair_RN -> AL
+461,cat__route_pair_RN -> BA
+462,cat__route_pair_RN -> CE
+463,cat__route_pair_RN -> PA
+464,cat__route_pair_RN -> PB
+465,cat__route_pair_RN -> PR
+466,cat__route_pair_RN -> RJ
+467,cat__route_pair_RN -> RN
+468,cat__route_pair_RN -> RS
+469,cat__route_pair_RN -> SC
+470,cat__route_pair_RN -> SP
+471,cat__route_pair_RO -> BA
+472,cat__route_pair_RO -> ES
+473,cat__route_pair_RO -> PR
+474,cat__route_pair_RO -> RJ
+475,cat__route_pair_RO -> RS
+476,cat__route_pair_RO -> SE
+477,cat__route_pair_RO -> SP
+478,cat__route_pair_RS -> AC
+479,cat__route_pair_RS -> AL
+480,cat__route_pair_RS -> AM
+481,cat__route_pair_RS -> AP
+482,cat__route_pair_RS -> BA
+483,cat__route_pair_RS -> CE
+484,cat__route_pair_RS -> DF
+485,cat__route_pair_RS -> ES
+486,cat__route_pair_RS -> GO
+487,cat__route_pair_RS -> MA
+488,cat__route_pair_RS -> MG
+489,cat__route_pair_RS -> MS
+490,cat__route_pair_RS -> MT
+491,cat__route_pair_RS -> PA
+492,cat__route_pair_RS -> PB
+493,cat__route_pair_RS -> PE
+494,cat__route_pair_RS -> PI
+495,cat__route_pair_RS -> PR
+496,cat__route_pair_RS -> RJ
+497,cat__route_pair_RS -> RN
+498,cat__route_pair_RS -> RO
+499,cat__route_pair_RS -> RS
+500,cat__route_pair_RS -> SC
+501,cat__route_pair_RS -> SE
+502,cat__route_pair_RS -> SP
+503,cat__route_pair_RS -> TO
+504,cat__route_pair_SC -> AC
+505,cat__route_pair_SC -> AL
+506,cat__route_pair_SC -> AM
+507,cat__route_pair_SC -> AP
+508,cat__route_pair_SC -> BA
+509,cat__route_pair_SC -> CE
+510,cat__route_pair_SC -> DF
+511,cat__route_pair_SC -> ES
+512,cat__route_pair_SC -> GO
+513,cat__route_pair_SC -> MA
+514,cat__route_pair_SC -> MG
+515,cat__route_pair_SC -> MS
+516,cat__route_pair_SC -> MT
+517,cat__route_pair_SC -> PA
+518,cat__route_pair_SC -> PB
+519,cat__route_pair_SC -> PE
+520,cat__route_pair_SC -> PI
+521,cat__route_pair_SC -> PR
+522,cat__route_pair_SC -> RJ
+523,cat__route_pair_SC -> RN
+524,cat__route_pair_SC -> RO
+525,cat__route_pair_SC -> RS
+526,cat__route_pair_SC -> SC
+527,cat__route_pair_SC -> SE
+528,cat__route_pair_SC -> SP
+529,cat__route_pair_SC -> TO
+530,cat__route_pair_SE -> GO
+531,cat__route_pair_SE -> PA
+532,cat__route_pair_SE -> PE
+533,cat__route_pair_SE -> PR
+534,cat__route_pair_SE -> RJ
+535,cat__route_pair_SE -> SP
+536,cat__route_pair_SP -> AC
+537,cat__route_pair_SP -> AL
+538,cat__route_pair_SP -> AM
+539,cat__route_pair_SP -> AP
+540,cat__route_pair_SP -> BA
+541,cat__route_pair_SP -> CE
+542,cat__route_pair_SP -> DF
+543,cat__route_pair_SP -> ES
+544,cat__route_pair_SP -> GO
+545,cat__route_pair_SP -> MA
+546,cat__route_pair_SP -> MG
+547,cat__route_pair_SP -> MS
+548,cat__route_pair_SP -> MT
+549,cat__route_pair_SP -> PA
+550,cat__route_pair_SP -> PB
+551,cat__route_pair_SP -> PE
+552,cat__route_pair_SP -> PI
+553,cat__route_pair_SP -> PR
+554,cat__route_pair_SP -> RJ
+555,cat__route_pair_SP -> RN
+556,cat__route_pair_SP -> RO
+557,cat__route_pair_SP -> RR
+558,cat__route_pair_SP -> RS
+559,cat__route_pair_SP -> SC
+560,cat__route_pair_SP -> SE
+561,cat__route_pair_SP -> SP
+562,cat__route_pair_SP -> TO

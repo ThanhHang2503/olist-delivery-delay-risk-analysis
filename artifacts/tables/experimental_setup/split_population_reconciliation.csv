@@ -1,0 +1,6 @@
+Check_Name,Expected,Observed,Status
+Total clean_orders -> Eligible + Excluded,99441,99441,PASS
+Sum of Nominal Splits (Train+Val+Test),94472,94472,PASS
+Train Effective + Train Purged == Train Nominal,66130,66130,PASS
+Val Effective + Val Purged == Val Nominal,14171,14171,PASS
+Final Refit Candidates <= Train Nominal + Val Nominal,80301,77642,PASS

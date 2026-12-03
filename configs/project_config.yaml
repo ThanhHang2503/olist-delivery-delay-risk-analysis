@@ -1,0 +1,86 @@
+project:
+  name: "olist-delivery-delay-risk-analysis"
+  title_vi: "PHÂN TÍCH ẢNH HƯỞNG CỦA ĐỘ TRỄ GIAO HÀNG ĐẾN RỦI RO HOÀN TRẢ ĐƠN HÀNG TRONG THƯƠNG MẠI ĐIỆN TỬ"
+  title_en: "Delivery Delay & Return Risk Analysis"
+  version: "2.0"
+  status: "TASK_09_APPROVED"
+  student:
+    name: "Bùi Thị Thanh Hằng"
+    student_id: "3123410100"
+    class_id: "DCT1232"
+  repository:
+    name: "olist-delivery-delay-risk-analysis"
+    visibility: "Public"
+    main_branch: "main"
+
+paths:
+  data_dir: "data"
+  raw_data_dir: "data/raw_data"
+  interim_data_dir: "data/interim"
+  processed_data_dir: "data/processed"
+  metadata_dir: "data/metadata"
+  src_dir: "src"
+  app_dir: "app"
+  models_dir: "models"
+  baseline_models_dir: "models/baseline"
+  trained_models_dir: "models/trained"
+  main_model_dir: "models/main_model"
+  artifacts_dir: "artifacts"
+  metrics_dir: "artifacts/metrics"
+  predictions_dir: "artifacts/predictions"
+  tuning_dir: "artifacts/tuning"
+  figures_dir: "artifacts/figures"
+  tables_dir: "artifacts/tables"
+  error_analysis_dir: "artifacts/error_analysis"
+  sensitivity_dir: "artifacts/sensitivity"
+  explainability_dir: "artifacts/explainability"
+  business_insights_dir: "artifacts/business_insights"
+  configs_dir: "configs"
+  notebooks_dir: "notebooks"
+  tests_dir: "tests"
+  doc_dir: "doc"
+  requirements_doc_dir: "doc/requirements"
+  task_reports_dir: "doc/task_reports"
+  references_dir: "doc/references"
+  logs_dir: "doc/logs"
+  submission_dir: "submission"
+
+dataset:
+  name: "Brazilian E-Commerce Public Dataset by Olist"
+  short_name: "Olist"
+  observation_unit: "order_id"
+  raw_data_path: "data/raw_data"
+  processed_data_path: "data/processed"
+
+target:
+  proxy_definition: "Tín hiệu trải nghiệm tiêu cực của khách hàng (không tự gán nhãn hoàn trả thực tế)"
+  source_column: "review_score"
+  positive_class_rule: "review_score <= 2"
+  negative_class_rule: "review_score > 2"
+  positive_label: 1
+  negative_label: 0
+  missing_review_handling: "separate_analysis"
+  canceled_order_handling: "separate_analysis"
+  claim_actual_return: false
+
+application:
+  framework: "streamlit"
+  language: "Vietnamese"
+  num_main_pages: 4
+  main_pages:
+    - "Trang 01 — Tổng quan"
+    - "Trang 02 — So sánh mô hình"
+    - "Trang 03 — Dashboard phân tích và đánh giá mô hình chính"
+    - "Trang 04 — Ứng dụng thực tế"
+  dashboard_tabs:
+    - "Đánh giá hiệu suất mô hình"
+    - "Phân tích theo thời gian"
+    - "Phân tích theo khu vực"
+    - "Phân tích yếu tố ảnh hưởng và biến động"
+    - "Phân tích lỗi và độ nhạy"
+    - "Giải thích mô hình"
+    - "Insight và đề xuất hành động"
+  online_deployment_required: false
+  use_power_bi: false
+  use_separate_frontend_backend_db: false
+  use_llm_or_chatbot_for_insights: false

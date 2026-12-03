@@ -1,0 +1,8 @@
+Metric,Source_Value,Integrated_Value,Abs_Diff,Tolerance,Status
+Total order_items count (sum n_items),112650.0,112650.0,0.0,0.0,PASS
+Enriched order_items row count,112650.0,112650.0,0.0,0.0,PASS
+Total price (BRL),13591643.7,13591643.7,0.0,0.01,PASS
+Total freight_value (BRL),2251909.54,2251909.54,0.0,0.01,PASS
+Total payment_count,103886.0,103886.0,0.0,0.0,PASS
+Total payment_value (BRL),16008872.12,16008872.12,0.0,0.01,PASS
+Total review_count,99224.0,99224.0,0.0,0.0,PASS

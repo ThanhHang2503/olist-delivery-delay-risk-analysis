@@ -1,0 +1,34 @@
+main_model:
+  dec_reference: "DEC-038"
+  lock_dec_reference: "DEC-041"
+  model_id: "random_forest_a_after_tuning"
+  candidate_id: "RAND_A_19_4a7180"
+  model_family: "random_forest"
+  feature_set: "A"
+  n_input_features: 66
+  n_transformed_features: 563
+  training_stage: "AFTER_TUNING"
+  weighting_mode: "unweighted"
+  refit_option: "Option A (Effective Train 62,654)"
+  selection_population: "Effective Validation (11,560)"
+  source_pipeline_path: "models/trained/random_forest/feature_set_a/after_tuning/pipeline.joblib"
+  source_pipeline_sha256: "8130bbb59c1e856ed11362e2e469301ddf7a312647f0f8adbc803c812e6cdf0c"
+  source_size_bytes: 21739115
+  feature_schema_sha16: "be7febc338c2e89e"
+  preprocessor_hash16: "efd8de5f80dfe132"
+  thresholds:
+    reference: 0.5
+    deployed_default: 0.1547673640213468
+    optimization_criterion: "validation_max_f1_positive"
+    decision_rule: "y_pred = (positive_class_probability >= threshold).astype(int)"
+  calibration_applied: false
+  validation_reference_metrics:
+    average_precision: 0.2160085351015884
+    roc_auc: 0.6261931730621051
+    brier_score: 0.09372272508968248
+    log_loss: 0.33214697242952235
+    f1_positive_opt: 0.2637162776598969
+    recall_positive_opt: 0.34523809523809523
+    precision_positive_opt: 0.213339872486513
+  package_dir: "models/main_model"
+  inference_ready_at: "TASK_08"

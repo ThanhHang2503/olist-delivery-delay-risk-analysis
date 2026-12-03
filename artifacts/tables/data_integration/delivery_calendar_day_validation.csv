@@ -1,0 +1,4 @@
+Population_Scope,Order_Count,Late_By_Raw_Timestamp,Late_By_Calendar_Day,Same_Day_Diff_Hour_Edge_Cases,Calendar_Late_Rate,Notes
+Group A: All orders with actual & estimated delivery dates,96476,7827,6535,1292,0.067737,"Khớp kiểm chứng lại phát hiện TASK 01 (7,827 vs 6,535, chênh 1,292 đơn)"
+Group B: Official KPI eligible (delivered + valid dates & timestamp order),96447,7826,6534,1292,0.067747,Phạm vi khuyến nghị cho KPI giao trễ chính thức
+Group C: Non-delivered status with actual delivery date (e.g. canceled),6,1,1,0,0.166667,Gồm 6 đơn canceled có ngày giao; ngoài ra có 8 đơn delivered thiếu ngày giao

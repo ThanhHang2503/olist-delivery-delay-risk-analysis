@@ -1,0 +1,4 @@
+Cutoff_Timestamp,Orders_Before_Cutoff,Columns_Verified,Max_Abs_Diff,Status
+2017-09-01,21960,7,0.0,PASS
+2018-02-01,50144,7,0.0,PASS
+2018-05-01,69832,7,0.0,PASS

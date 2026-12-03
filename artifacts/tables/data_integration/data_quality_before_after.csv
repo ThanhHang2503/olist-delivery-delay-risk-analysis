@@ -1,0 +1,6 @@
+Dimension,Before,After
+Order grain uniqueness,"99,441 orders across 9 fragmented tables (risk of N:M explosion)","99,441 rows, 99,441 unique order_id (0 duplicates)"
+Geolocation ZIP uniqueness,"1,000,163 rows, 261,831 exact dups, 31 out-of-Brazil coords","19,015 unique ZIPs, deduplicated median coordinates, out-of-Brazil excluded"
+Multi-review orders,"99,224 rows, 547 multi-review orders, 96 binary conflicts","98,673 unique reviewed orders (latest selected) + conflict flags preserved"
+Delivery delay edge-case,"7,827 raw timestamp late vs 6,535 calendar-day late (1,292 error)",Normalized calendar-day delay + missing preserved as NaN (W03)
+Negative durations,"166 negative processing, 23 negative transit",Flagged and set to NaN in valid analysis columns (W02)

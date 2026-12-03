@@ -1,0 +1,17 @@
+Metric_ID,Display_Name,Priority_Tier,Formula_Or_API,Direction,Undefined_Case_Policy,Notes
+average_precision,PR-AUC (Average Precision / AP),Primary,sklearn.metrics.average_precision_score(pos_label=1),Higher_Better,Positive_Count == 0 -> NaN,Thước đo chính cho model selection & EXP-PROP-02; phân biệt với trapezoidal PR-AUC
+recall_positive,Recall (Positive Class = 1),Priority_Support,TP / (TP + FN),Higher_Better,TP + FN == 0 -> NaN,Tỷ lệ phát hiện đúng đơn rủi ro đánh giá thấp
+f1_positive,F1-Score (Positive Class = 1),Priority_Support,2 * TP / (2 * TP + FP + FN),Higher_Better,2*TP+FP+FN == 0 -> NaN,Cân bằng Precision+ và Recall+ tại threshold khóa
+precision_positive,Precision (Positive Class = 1),Priority_Support,TP / (TP + FP),Higher_Better,TP + FP == 0 -> NaN (no positive preds),Độ tinh khiết cảnh báo dương
+roc_auc,ROC-AUC,Secondary,sklearn.metrics.roc_auc_score,Higher_Better,Single class -> NaN,Đánh giá khả năng phân hạng tổng thể
+brier_score,Brier Score,Secondary,sklearn.metrics.brier_score_loss,Lower_Better,Empty -> NaN,Đo chất lượng hiệu chuẩn xác suất (nhạy với class_weight)
+accuracy,Accuracy,Secondary,(TP + TN) / N,Higher_Better,Empty -> NaN,Chỉ mang tính tham khảo do mất cân bằng lớp (~12.85%)
+balanced_accuracy,Balanced Accuracy,Secondary,0.5 * (Recall+ + Specificity),Higher_Better,Single class -> NaN,Trung bình Recall hai lớp
+macro_f1,Macro-F1,Secondary,0.5 * (F1_0 + F1_1),Higher_Better,Empty -> NaN,Trung bình không trọng số giữa hai lớp
+specificity,Specificity (TNR),Secondary,TN / (TN + FP),Higher_Better,TN + FP == 0 -> NaN,Độ đặc hiệu lớp âm
+false_positive_rate,False Positive Rate,Secondary,FP / (FP + TN),Lower_Better,FP + TN == 0 -> NaN,Tỷ lệ cảnh báo nhầm
+false_negative_rate,False Negative Rate,Secondary,FN / (FN + TP),Lower_Better,FN + TP == 0 -> NaN,Tỷ lệ bỏ sót đơn rủi ro
+training_time_sec,Training Time (s),Resource,time.perf_counter() delta fit,Lower_Better,N/A,Ngân sách huấn luyện CPU
+inference_time_sec,Inference Time (s),Resource,time.perf_counter() delta predict_proba,Lower_Better,N/A,Khả năng đáp ứng Streamlit
+model_size_bytes,Serialized Model Size (bytes),Resource,joblib dump file bytes,Lower_Better,N/A,Dung lượng lưu trữ
+peak_rss_mb,Peak Process RSS (MB),Resource,psutil.Process().memory_info().rss,Lower_Better,Subprocess RSS caveats noted,Bộ nhớ tiến trình thực tế (W28)

@@ -1,0 +1,2 @@
+Perturbation_Cutoff,Future_Rows_Perturbed,Pre_Cutoff_Orders_Checked,Max_Abs_Diff_On_Pre_Cutoff,Status,Notes
+2018-02-01,48677,50144,0.0,PASS,Mutated future delivery outcomes & post-cutoff reviews on clone; pre-cutoff historical features invariant.

@@ -1,0 +1,65 @@
+eda:
+  version: "1.0"
+  random_seed: 42
+  input_clean_orders_parquet: "data/interim/clean_orders.parquet"
+  default_period:
+    start_month: "2017-01"
+    end_month: "2018-08"
+  full_period:
+    start_month: "2016-09"
+    end_month: "2018-10"
+  low_sample_rules:
+    monthly_min_orders_or_kpi: 500
+    proposed_seller_min_eligible_orders: 30
+    seller_sensitivity_thresholds: [30, 50, 100]
+    proposed_category_min_orders: 30
+    proposed_city_min_orders: 30
+    proposed_route_min_orders: 30
+
+statistics:
+  alpha: 0.05
+  confidence_level: 0.95
+  multiple_testing_method: "holm"
+  bootstrap_iterations: 500
+  bootstrap_seed: 42
+
+bins:
+  delay_severity_days:
+    - label: "Sớm (> 7 ngày)"
+      min_inclusive: -9999
+      max_inclusive: -8
+    - label: "Sớm (1–7 ngày)"
+      min_inclusive: -7
+      max_inclusive: -1
+    - label: "Đúng ngày (0 ngày)"
+      min_inclusive: 0
+      max_inclusive: 0
+    - label: "Trễ nhẹ (1–3 ngày)"
+      min_inclusive: 1
+      max_inclusive: 3
+    - label: "Trễ vừa (4–7 ngày)"
+      min_inclusive: 4
+      max_inclusive: 7
+    - label: "Trễ nặng (8–14 ngày)"
+      min_inclusive: 8
+      max_inclusive: 14
+    - label: "Trễ nghiêm trọng (> 14 ngày)"
+      min_inclusive: 15
+      max_inclusive: 9999
+  distance_km_edges: [0, 50, 200, 500, 1000, 10000]
+  distance_km_labels: ["0–50 km", "50–200 km", "200–500 km", "500–1000 km", "> 1000 km"]
+  order_value_brl_edges: [0, 50, 100, 200, 500, 100000]
+  order_value_brl_labels: ["<= 50 BRL", "50–100 BRL", "100–200 BRL", "200–500 BRL", "> 500 BRL"]
+  seller_volume_edges: [0, 9, 29, 99, 100000]
+  seller_volume_labels: ["Ít đơn (<10)", "Nhỏ (10–29)", "Trung bình (30–99)", "Lớn (>=100)"]
+
+visualization:
+  dpi: 300
+  figsize_wide: [12, 5.5]
+  figsize_square: [9, 7]
+  palette:
+    primary: "#2b6cb0"
+    danger: "#c53030"
+    success: "#2f855a"
+    warning: "#d69e2e"
+    neutral: "#718096"

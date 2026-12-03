@@ -1,0 +1,3 @@
+Population,Unique_Score_Count,Min_Score,Median_Score,Mean_Score,Max_Score,Std_Score,Zero_Variance_Confirmed
+Effective Train,1,0.135745523031251,0.135745523031251,0.135745523031251,0.135745523031251,0.0,True
+Effective Validation,1,0.135745523031251,0.135745523031251,0.135745523031251,0.135745523031251,0.0,True

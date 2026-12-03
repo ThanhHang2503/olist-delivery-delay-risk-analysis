@@ -1,0 +1,6 @@
+Followup_ID,Topic,Status,Evidence
+W31,Fold 5 High Purge Transparency,COMPLETED,"Fold 5 Val_Nominal=8,597, Val_Effective=5,231, Val_Purged=3,366 (39.15%) reported transparently in baseline_cv_fold_metrics.csv"
+W32,Standardized Model Selection Rules,LOCKED_FOR_TASK_07_08,configs/evaluation_config.yaml updated with unrounded tie-break hierarchy (AP -> Recall+ -> F1+ -> Brier -> CV stability -> runtime); Dummy baseline does not win selection.
+W33,Refit Strategy Option A & Threshold Protocol,LOCKED_AND_EXECUTED_BASELINE,"DEC-029 Option A (fit on 62,654 Effective Train, select on 11,560 Effective Validation) & DEC-030 deterministic F1+ tie-break locked in configs & executed."
+W34,Tuning Compute Budget Allocation,DOCUMENTED_FOR_TASK_07,Budget 81/121/121/121 fits locked in model_config.yaml / PROJECT_REQUIREMENTS_V1.7.md; ZERO tuning executed in TASK 06.
+W35,End-to-End Inference Contract & Serialization Check,COMPLETED_BASELINE_CONTRACT,"Serialization reload max_abs_diff=0.0, W35 contract checks all PASS (3 checks); historical snapshot sensitivity scheduled TASK 09-12."

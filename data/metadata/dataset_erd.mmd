@@ -1,0 +1,76 @@
+erDiagram
+    OLIST_ORDERS {
+        string order_id PK "Đơn vị phân tích cuối cùng"
+        string customer_id FK
+        string order_status
+        datetime order_purchase_timestamp
+        datetime order_approved_at
+        datetime order_delivered_carrier_date
+        datetime order_delivered_customer_date
+        datetime order_estimated_delivery_date
+    }
+    OLIST_CUSTOMERS {
+        string customer_id PK
+        string customer_unique_id "Khách hàng thực tế"
+        string customer_zip_code_prefix FK
+        string customer_city
+        string customer_state
+    }
+    OLIST_ORDER_ITEMS {
+        string order_id PK,FK "Rủi ro nhân bản nếu JOIN thô"
+        int order_item_id PK
+        string product_id FK
+        string seller_id FK
+        datetime shipping_limit_date
+        float price
+        float freight_value
+    }
+    OLIST_ORDER_PAYMENTS {
+        string order_id PK,FK "Rủi ro nhân bản nếu JOIN thô"
+        int payment_sequential PK
+        string payment_type
+        int payment_installments
+        float payment_value
+    }
+    OLIST_ORDER_REVIEWS {
+        string review_id "Candidate PK (có trùng)"
+        string order_id FK "Có đơn >1 review (cần tổng hợp)"
+        int review_score "Nguồn Target review_score <= 2"
+        datetime review_creation_date
+        datetime review_answer_timestamp
+    }
+    OLIST_PRODUCTS {
+        string product_id PK
+        string product_category_name FK
+        float product_weight_g
+        float product_length_cm
+        float product_height_cm
+        float product_width_cm
+    }
+    OLIST_SELLERS {
+        string seller_id PK
+        string seller_zip_code_prefix FK
+        string seller_city
+        string seller_state
+    }
+    OLIST_GEOLOCATION {
+        string geolocation_zip_code_prefix "KHÔNG duy nhất (1-N lớn)"
+        float geolocation_lat
+        float geolocation_lng
+        string geolocation_city
+        string geolocation_state
+    }
+    CATEGORY_TRANSLATION {
+        string product_category_name PK
+        string product_category_name_english
+    }
+
+    OLIST_CUSTOMERS ||--|| OLIST_ORDERS : "customer_id (1:1)"
+    OLIST_ORDERS ||--o{ OLIST_ORDER_ITEMS : "order_id (1:N - nhân bản nếu JOIN thô)"
+    OLIST_ORDERS ||--o{ OLIST_ORDER_PAYMENTS : "order_id (1:N - nhân bản nếu JOIN thô)"
+    OLIST_ORDERS ||--o{ OLIST_ORDER_REVIEWS : "order_id (1:N - đa review)"
+    OLIST_PRODUCTS ||--o{ OLIST_ORDER_ITEMS : "product_id (1:N)"
+    OLIST_SELLERS ||--o{ OLIST_ORDER_ITEMS : "seller_id (1:N)"
+    OLIST_PRODUCTS }o--|| CATEGORY_TRANSLATION : "product_category_name (N:1)"
+    OLIST_CUSTOMERS }o--o{ OLIST_GEOLOCATION : "zip_prefix (N:M - CRITICAL nếu JOIN thô)"
+    OLIST_SELLERS }o--o{ OLIST_GEOLOCATION : "zip_prefix (N:M - CRITICAL nếu JOIN thô)"

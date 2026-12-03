@@ -1,0 +1,11 @@
+{
+  "run1_sec": 68.414,
+  "run2_sec": 69.017,
+  "run1_mem_mb": 575.3,
+  "run2_mem_mb": 573.85,
+  "files_checked": 47,
+  "identical_sha256_count": 47,
+  "diff_files": [],
+  "raw_ok": true,
+  "interim_ok": true
+}

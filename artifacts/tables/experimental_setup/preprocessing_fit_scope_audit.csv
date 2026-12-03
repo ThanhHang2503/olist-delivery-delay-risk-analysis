@@ -1,0 +1,6 @@
+Fold_Or_Scope,Train_Rows,Val_Rows,Train_Median_Matches_Imputer,Outer_Train_Reused,Status
+CV_Fold_1,21244,8588,True,False,PASS
+CV_Fold_2,29679,8590,True,False,PASS
+CV_Fold_3,35472,8571,True,False,PASS
+CV_Fold_4,45174,8541,True,False,PASS
+CV_Fold_5,53214,5231,True,False,PASS

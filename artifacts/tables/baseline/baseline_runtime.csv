@@ -1,0 +1,8 @@
+Step,Duration_Sec,Scope
+Outer_Fit_DummyClassifier,0.5093001000059303,"Effective Train (62,654)"
+Outer_Predict_Effective_Train,0.04181679998873733,"Effective Train (62,654)"
+Outer_Predict_Effective_Validation,0.034319200000027195,"Effective Validation (11,560)"
+CV_5Fold_Total,25.571982699999353,5 Expanding Window Folds
+Visualization_12_Figures,28.327942800009623,F01..F12 300-DPI PNGs
+Experiment_Tracking_Update,0.1151512999786064,Registries + W31-W35
+End_To_End_Total_Runtime,81.065311,Full TASK 06 Pipeline

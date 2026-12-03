@@ -1,0 +1,4 @@
+Edge_Case,Zero_NaN_Output,Status,Zero_Error_And_Zero_NaN,Schema_Preserved
+Transform_All_Missing_Numeric_With_Train_Imputer,True,PASS,,
+Transform_Unseen_And_Missing_Categorical,,PASS,True,
+Fit_With_All_Missing_Column_keep_empty_features,,PASS,,True

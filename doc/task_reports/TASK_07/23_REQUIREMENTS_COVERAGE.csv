@@ -1,0 +1,7 @@
+Requirement_ID,Requirement,Implementation_Status,Evidence,Test_Result,Limitation,Notes
+DEC-034,Full 8 pairs Model x Feature Set (A & B),PASS,artifacts/metrics/trained/all_candidate_metrics.csv,PASS,None,All 4 families x A/B complete
+DEC-035,Tuning Budget 16/24/24/24 (880 CV + 8 Final = 888),PASS,artifacts/tuning/tuning_budget_reconciliation.csv,PASS,"Before-tuning (48), Benchmark (16), OOF verify (40) logged separately",880/880 CV fits complete
+DEC-036,Unweighted vs Class Weighting within budget (no SMOTE),PASS,artifacts/metrics/trained/class_weighting_comparison.csv,PASS,Matched pairs + group stats separated cleanly,Zero SMOTE/resampling
+DEC-037,"Refit Option A (62,654), AP Primary, F1+ Val Threshold, Test Lock",PASS,artifacts/metrics/candidate_threshold_registry.csv; doc/logs/TEST_ACCESS_LOG.csv,PASS,Main model & threshold remain null until TASK 08,Test locked
+W36-W42,Preflight Gate corrections from TASK 06,PASS,artifacts/tables/training/task06_correction_register.csv,PASS,Case A confirmed for W36,7/7 PASS
+REQ-009/010,Multi-model training & evaluation (before Test lock release),IN_PROGRESS_TASK07_DONE,artifacts/metrics/model_comparison_registry.csv,PASS (TASK 07 scope),Final Test eval & main selection belong to TASK 08,16 candidate states + 2 Dummy

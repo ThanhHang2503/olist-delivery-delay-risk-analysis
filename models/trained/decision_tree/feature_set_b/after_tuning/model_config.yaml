@@ -1,0 +1,15 @@
+model_id: decision_tree_b_after_tuning
+model_family: decision_tree
+feature_set: B
+training_stage: AFTER_TUNING
+hyperparameters:
+  ccp_alpha: 0.0
+  class_weight: balanced
+  criterion: entropy
+  max_depth: 4
+  min_samples_leaf: 50
+  min_samples_split: 10
+  random_state: 42
+weighting_mode: balanced
+reference_threshold: 0.5
+optimized_threshold: 0.5563255196959205

@@ -1,0 +1,52 @@
+experiment:
+  random_seed: 42
+  version: "1.6"
+  split:
+    method: "temporal"
+    time_column: "prediction_timestamp"
+    time_source_column: "order_approved_at"
+    previous_registered_time_column: "order_purchase_timestamp"
+    dec_reference: "DEC-022"
+    train_ratio: 0.70
+    validation_ratio: 0.15
+    test_ratio: 0.15
+    shuffle: false
+    timestamp_tie_policy: "keep_same_timestamp_together"
+    label_availability_purging: true
+    use_test_for_tuning: false
+    use_test_for_model_selection: false
+  cross_validation:
+    strategy: "time_aware_expanding_window"
+    n_splits: 5
+    label_availability_purging: true
+    notes: "Cấu hình chi tiết 5 expanding folds đã khóa tại configs/temporal_split_config.yaml ở TASK 05."
+  leakage_control:
+    distinguish_post_delivery_vs_early_prediction: true
+    disallow_future_features_in_early_prediction: true
+    prediction_cutoff_and_valid_features_task: "TASK_04"
+
+evaluation:
+  primary_metrics:
+    - "pr_auc"
+    - "recall_positive"
+    - "f1_positive"
+  secondary_metrics:
+    - "accuracy"
+    - "precision_positive"
+    - "macro_f1"
+    - "roc_auc"
+    - "brier_score"
+    - "training_time_sec"
+    - "inference_time_sec"
+
+runtime:
+  device_preference: "cpu"
+  n_jobs_recommended: 4
+  notes: "Khuyến nghị n_jobs=4 trên hệ thống 8 luồng (4 nhân vật lý dự kiến / 23.69 GB RAM) để tránh quá tải CPU."
+
+unresolved_until_experiments:
+  best_model: null
+  best_hyperparameters: null
+  optimal_threshold: null
+  final_feature_list: null
+  experimental_results: null

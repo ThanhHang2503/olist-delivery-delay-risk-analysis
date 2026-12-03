@@ -1,0 +1,8 @@
+Fit_Category,Planned_Fits,Actual_Fits,In_DEC035_Budget,Audit_Notes
+Benchmark_Fold3_Tiers,16,16,False,TASK 07.3 Fold 3 hardware benchmark (separate from 888 budget)
+Before_Tuning_CV_Folds,40,40,False,8 reference candidates x 5 CV folds (40 CV fits)
+Before_Tuning_Outer_Fits,8,8,False,"8 reference candidates fitted on Effective Train (62,654)"
+Tuning_5Fold_CV_Budget_DEC035,880,880,True,16+24+24+24 candidates x 2 Feature Sets x 5 CV folds
+After_Tuning_Best_Outer_Budget_DEC035,8,8,True,8 best CV configs fitted on Effective Train (Option A)
+After_Tuning_Winner_OOF_Export_Verification,40,40,False,5 CV folds for 8 winners to export OOF prediction vectors & verify determinism
+Task07_Subset_Reproducibility_Replay,10,10,False,Re-fit verification (8 Fold-3 + 2 Outer deterministic replays from task07_reproducibility_subset.csv)

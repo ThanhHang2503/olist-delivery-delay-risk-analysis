@@ -1,0 +1,16 @@
+{
+  "search_space_version": "V1.8_LOCKED",
+  "random_seed": 42,
+  "n_folds": 5,
+  "total_candidates": 176,
+  "total_planned_cv_fits": 880,
+  "total_planned_final_fits": 8,
+  "total_planned_fits_all": 888,
+  "registry_sha256": "89525b53e53c1bc998f8d65dfb0e50e973162cae7c1c5ad1a75cfb71ea835509",
+  "per_family_counts_per_set": {
+    "logistic_regression": 16,
+    "decision_tree": 24,
+    "random_forest": 24,
+    "lightgbm": 24
+  }
+}

@@ -1,0 +1,94 @@
+Feature_Order_Index,Feature_Name,Feature_Set,Offline_Dtype,Inference_Engine,Required_Raw_Sources,Parity_Mismatches_Across_Test_Cases,Parity_Status
+1,purchase_month,Feature_Set_A; Feature_Set_B,Int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+2,purchase_day_of_week,Feature_Set_A; Feature_Set_B,Int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+3,purchase_hour,Feature_Set_A; Feature_Set_B,Int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+4,is_purchase_weekend,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+5,approved_hour,Feature_Set_A; Feature_Set_B,Int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+6,approved_day_of_week,Feature_Set_A; Feature_Set_B,Int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+7,approval_time_hours,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+8,purchase_month_sin,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+9,purchase_month_cos,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+10,purchase_dow_sin,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+11,purchase_dow_cos,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+12,purchase_hour_sin,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+13,purchase_hour_cos,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+14,estimated_delivery_window_days,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+15,remaining_promised_delivery_time_at_t1_days,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+16,estimated_delivery_day_of_week,Feature_Set_A; Feature_Set_B,Int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+17,n_items,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+18,n_distinct_products,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+19,n_distinct_sellers,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+20,n_distinct_categories,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+21,is_multi_seller,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+22,is_multi_category,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+23,total_price,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+24,total_freight,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+25,mean_item_price,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+26,min_item_price,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+27,max_item_price,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+28,primary_item_price,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+29,freight_ratio,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+30,freight_per_item,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+31,value_per_item,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+32,total_payment_value,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+33,payment_count,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+34,n_distinct_payment_types,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+35,max_payment_installments,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+36,has_voucher,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+37,is_multi_payment_type,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+38,primary_payment_type,Feature_Set_A; Feature_Set_B,string,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+39,total_product_weight_g,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+40,max_product_weight_g,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+41,total_product_volume_cm3,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+42,max_product_volume_cm3,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+43,primary_category_english,Feature_Set_A; Feature_Set_B,string,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+44,weight_coverage_rate,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+45,volume_coverage_rate,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+46,has_complete_weight,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+47,has_complete_volume,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+48,missing_weight_flag,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+49,missing_volume_flag,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+50,customer_state_clean,Feature_Set_A; Feature_Set_B,string,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+51,primary_seller_state,Feature_Set_A; Feature_Set_B,string,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+52,route_pair,Feature_Set_A; Feature_Set_B,string,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+53,is_interstate_route,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+54,primary_seller_distance_km,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+55,min_seller_customer_distance_km,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+56,max_seller_customer_distance_km,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+57,mean_seller_customer_distance_km,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+58,missing_distance_flag,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+59,customer_has_valid_geo,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+60,customer_geo_high_dispersion,Feature_Set_A; Feature_Set_B,int64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+61,freight_per_kg,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+62,weight_per_item,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+63,volume_per_item,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+64,distance_x_weight_kg,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+65,distance_x_freight,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+66,promised_days_per_100km,Feature_Set_A; Feature_Set_B,float64,feature_builder.build_inference_features_from_payload,Structured Payload (order_info + items + payments),0,PARITY_PASS
+67,seller_hist_approved_order_count,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+68,seller_hist_order_count_30d,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+69,seller_hist_order_count_90d,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+70,seller_hist_completed_delivery_count,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+71,seller_hist_late_order_count,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+72,seller_hist_late_rate,Feature_Set_B,float64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+73,seller_hist_mean_delay_days,Feature_Set_B,float64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+74,seller_hist_mean_delivery_hours,Feature_Set_B,float64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+75,seller_has_history,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+76,seller_cold_start_flag,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+77,seller_low_history_sample_flag,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+78,sellers_hist_mean_late_rate,Feature_Set_B,float64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+79,sellers_hist_max_late_rate,Feature_Set_B,float64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+80,sellers_hist_min_late_rate,Feature_Set_B,float64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+81,sellers_with_history_ratio,Feature_Set_B,float64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+82,sellers_cold_start_count,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+83,route_hist_approved_order_count,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+84,route_hist_order_count_30d,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+85,route_hist_order_count_90d,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+86,route_hist_completed_delivery_count,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+87,route_hist_late_count,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+88,route_hist_late_rate,Feature_Set_B,float64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+89,route_hist_mean_delay_days,Feature_Set_B,float64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+90,route_hist_mean_delivery_hours,Feature_Set_B,float64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+91,route_has_history,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+92,route_cold_start_flag,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS
+93,route_low_history_sample_flag,Feature_Set_B,int64,historical_lookup.lookup_order_historical_features,"EventStore + (seller_id, route_pair, T1)",0,PARITY_PASS

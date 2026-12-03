@@ -1,0 +1,53 @@
+Table_Name,Column_Name,Total_Rows,Missing_Count,Missing_Rate,Rows_With_Any_Missing_In_Table,Notable_Missing_Group,Business_Meaning,Risk_If_Mishandled
+olist_orders_dataset.csv,order_id,99441,0,0.0,2980,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_orders_dataset.csv,customer_id,99441,0,0.0,2980,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_orders_dataset.csv,order_status,99441,0,0.0,2980,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_orders_dataset.csv,order_purchase_timestamp,99441,0,0.0,2980,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_orders_dataset.csv,order_approved_at,99441,160,0.001609,2980,LOW_MISSING (>0%-1%),Đơn hủy hoặc chưa hoàn tất thanh toán có thể chưa có mốc duyệt đơn.,Xóa dòng hoặc điền median sẽ làm mất tín hiệu đơn hủy/lỗi thanh toán.
+olist_orders_dataset.csv,order_delivered_carrier_date,99441,1783,0.01793,2980,MODERATE_MISSING (1%-50%),Đơn chưa bàn giao cho đơn vị vận chuyển (canceled/processing/invoiced/created).,Không phải lỗi dữ liệu; điền giả giá trị thời gian sẽ tạo leakage và sai lệch thời gian xử lý.
+olist_orders_dataset.csv,order_delivered_customer_date,99441,2965,0.029817,2980,MODERATE_MISSING (1%-50%),"Đơn chưa giao thành công tới khách hàng (đang vận chuyển, đã hủy hoặc thất lạc).",Không được xóa mặc định nếu cần phân tích riêng đơn hủy/chưa giao; điền giá trị sẽ làm sai giao trễ.
+olist_orders_dataset.csv,order_estimated_delivery_date,99441,0,0.0,2980,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_items_dataset.csv,order_id,112650,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_items_dataset.csv,order_item_id,112650,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_items_dataset.csv,product_id,112650,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_items_dataset.csv,seller_id,112650,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_items_dataset.csv,shipping_limit_date,112650,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_items_dataset.csv,price,112650,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_items_dataset.csv,freight_value,112650,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_payments_dataset.csv,order_id,103886,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_payments_dataset.csv,payment_sequential,103886,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_payments_dataset.csv,payment_type,103886,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_payments_dataset.csv,payment_installments,103886,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_payments_dataset.csv,payment_value,103886,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_reviews_dataset.csv,review_id,99224,0,0.0,89385,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_reviews_dataset.csv,order_id,99224,0,0.0,89385,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_reviews_dataset.csv,review_score,99224,0,0.0,89385,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_reviews_dataset.csv,review_comment_title,99224,87656,0.883415,89385,HIGH_MISSING (>50%),Khách hàng chỉ chấm điểm sao mà không nhập tiêu đề nhận xét (bình thường trong TMĐT).,Xóa dòng thiếu tiêu đề sẽ mất phần lớn dữ liệu đánh giá hợp lệ.
+olist_order_reviews_dataset.csv,review_comment_message,99224,58247,0.587025,89385,HIGH_MISSING (>50%),Khách hàng chấm điểm sao nhưng không viết nội dung bình luận.,Xóa dòng thiếu bình luận sẽ gây thiên lệch chọn mẫu nghiêm trọng.
+olist_order_reviews_dataset.csv,review_creation_date,99224,0,0.0,89385,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_order_reviews_dataset.csv,review_answer_timestamp,99224,0,0.0,89385,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_customers_dataset.csv,customer_id,99441,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_customers_dataset.csv,customer_unique_id,99441,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_customers_dataset.csv,customer_zip_code_prefix,99441,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_customers_dataset.csv,customer_city,99441,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_customers_dataset.csv,customer_state,99441,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_sellers_dataset.csv,seller_id,3095,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_sellers_dataset.csv,seller_zip_code_prefix,3095,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_sellers_dataset.csv,seller_city,3095,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_sellers_dataset.csv,seller_state,3095,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_products_dataset.csv,product_id,32951,0,0.0,611,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_products_dataset.csv,product_category_name,32951,610,0.018512,611,MODERATE_MISSING (1%-50%),Sản phẩm chưa được gắn danh mục trong hệ thống Olist.,Khi join sang bảng dịch danh mục sẽ giữ nhãn thiếu nếu dùng left join; nên gán nhóm 'unknown' ở TASK 02 nếu cần.
+olist_products_dataset.csv,product_name_lenght,32951,610,0.018512,611,MODERATE_MISSING (1%-50%),Thiếu giá trị ở trường thuộc tính/mô tả; cần kiểm tra ngữ cảnh trước khi xử lý.,Điền giá trị hoặc xóa dòng tùy tiện có thể làm sai lệch phân phối mẫu.
+olist_products_dataset.csv,product_description_lenght,32951,610,0.018512,611,MODERATE_MISSING (1%-50%),Thiếu giá trị ở trường thuộc tính/mô tả; cần kiểm tra ngữ cảnh trước khi xử lý.,Điền giá trị hoặc xóa dòng tùy tiện có thể làm sai lệch phân phối mẫu.
+olist_products_dataset.csv,product_photos_qty,32951,610,0.018512,611,MODERATE_MISSING (1%-50%),Thiếu giá trị ở trường thuộc tính/mô tả; cần kiểm tra ngữ cảnh trước khi xử lý.,Điền giá trị hoặc xóa dòng tùy tiện có thể làm sai lệch phân phối mẫu.
+olist_products_dataset.csv,product_weight_g,32951,2,6.1e-05,611,LOW_MISSING (>0%-1%),Thiếu giá trị ở trường thuộc tính/mô tả; cần kiểm tra ngữ cảnh trước khi xử lý.,Điền giá trị hoặc xóa dòng tùy tiện có thể làm sai lệch phân phối mẫu.
+olist_products_dataset.csv,product_length_cm,32951,2,6.1e-05,611,LOW_MISSING (>0%-1%),Thiếu giá trị ở trường thuộc tính/mô tả; cần kiểm tra ngữ cảnh trước khi xử lý.,Điền giá trị hoặc xóa dòng tùy tiện có thể làm sai lệch phân phối mẫu.
+olist_products_dataset.csv,product_height_cm,32951,2,6.1e-05,611,LOW_MISSING (>0%-1%),Thiếu giá trị ở trường thuộc tính/mô tả; cần kiểm tra ngữ cảnh trước khi xử lý.,Điền giá trị hoặc xóa dòng tùy tiện có thể làm sai lệch phân phối mẫu.
+olist_products_dataset.csv,product_width_cm,32951,2,6.1e-05,611,LOW_MISSING (>0%-1%),Thiếu giá trị ở trường thuộc tính/mô tả; cần kiểm tra ngữ cảnh trước khi xử lý.,Điền giá trị hoặc xóa dòng tùy tiện có thể làm sai lệch phân phối mẫu.
+olist_geolocation_dataset.csv,geolocation_zip_code_prefix,1000163,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_geolocation_dataset.csv,geolocation_lat,1000163,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_geolocation_dataset.csv,geolocation_lng,1000163,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_geolocation_dataset.csv,geolocation_city,1000163,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+olist_geolocation_dataset.csv,geolocation_state,1000163,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+product_category_name_translation.csv,product_category_name,71,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.
+product_category_name_translation.csv,product_category_name_english,71,0,0.0,0,NO_MISSING,Không có giá trị thiếu.,Không có.

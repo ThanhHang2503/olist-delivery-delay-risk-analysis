@@ -1,0 +1,57 @@
+{
+  "Model_ID": "decision_tree_b_before_tuning",
+  "Model_Family": "decision_tree",
+  "Feature_Set": "B",
+  "Training_Stage": "BEFORE_TUNING",
+  "Hyperparameters": {
+    "random_state": 42,
+    "class_weight": null
+  },
+  "Weighting_Mode": "unweighted",
+  "Dataset_Version": "Olist_v2_FE_v1",
+  "Split_Version": "SPLIT_T1_V1",
+  "CV_Version": "EXPANDING_5FOLD_V1",
+  "Training_Population": "Effective Train (62,654 orders)",
+  "Training_ID_Hash": "4c0e66803a1bd8ee",
+  "Training_Cutoff": "2018-04-12 15:35:25",
+  "Feature_Schema_Hash": "178e59568a998470",
+  "Preprocessor_Hash": "b90c0b2db7b38b7b",
+  "Model_Classes": [
+    0,
+    1
+  ],
+  "Random_Seed": 42,
+  "Library_Versions": {
+    "python": "3.12.0rc3",
+    "scikit_learn": "1.9.1",
+    "lightgbm": "4.7.0"
+  },
+  "Fit_Runtime_Sec": 37.369707399979234,
+  "Model_Size_Bytes": 1159108,
+  "Complexity": {
+    "n_coefficients": NaN,
+    "n_nonzero_coefficients": NaN,
+    "n_iter": NaN,
+    "tree_depth": 61,
+    "n_leaves": 7128,
+    "n_nodes": 14255,
+    "n_trees": 1,
+    "converged": true,
+    "convergence_warnings": 0
+  },
+  "Candidate_Thresholds": {
+    "reference": 0.5,
+    "optimized_f1_positive": 0.0,
+    "status": "CANDIDATE_THRESHOLD_ONLY"
+  },
+  "Validation_Metrics_Reference": {
+    "average_precision": 0.10844902444570864,
+    "roc_auc": 0.4971436276776082,
+    "brier_score": 0.41323529411764703,
+    "log_loss": 14.272918030156719,
+    "f1_positive_ref050": 0.16791499738721477,
+    "f1_positive_opt": 0.19656786271450857
+  },
+  "Model_Artifact_SHA256": "0c14836f86db05427ce0a72479ff11a3c65c259eceb21ba5abe992fcccbc9374",
+  "Created_At": "2026-12-03T21:39:24"
+}

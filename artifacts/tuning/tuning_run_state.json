@@ -1,0 +1,10 @@
+{
+  "updated_at": "2026-12-04T01:04:00",
+  "protocol_hash": "d8d6bd40f623cbe9",
+  "planned_total_candidates": 176,
+  "completed_candidates": 176,
+  "completed_fold_fits": 880,
+  "failed_events": 0,
+  "retry_events": 0,
+  "status": "COMPLETED"
+}

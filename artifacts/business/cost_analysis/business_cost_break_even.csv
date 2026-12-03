@@ -1,0 +1,4 @@
+Comparison,Inequality,Break_Even_Ratio_r,Advantage_Interval,Main_Model_FP,Main_Model_FN,Reference_Cost_At_BreakEven
+Main_Model_Locked vs No_Alert,1724 + 984*r < 1358*r,4.609625668449198,r > 4.6096,1724,984,6259.871657754011
+Main_Model_Locked vs All_Alert,1724 + 984*r < 12813,11.269308943089431,r < 11.2693,1724,984,12813.0
+Main_Model_Strict_Dominance_Range,Beats BOTH No_Alert and All_Alert,,4.6096 < Cost_FN/Cost_FP < 11.2693,1724,984,

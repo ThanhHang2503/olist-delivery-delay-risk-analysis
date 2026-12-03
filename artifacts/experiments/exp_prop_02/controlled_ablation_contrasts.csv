@@ -1,0 +1,7 @@
+Contrast_Role,Contrast_ID,Delta_AP_Point_Estimate,Meets_Practical_Threshold_0005,Interpretation_Note
+PRIMARY_CONTRAST,B3_minus_A,-0.012163330975370645,False,Total Effect of All 27 Historical Features (Seller + Route)
+SECONDARY_CONTRAST,B1_minus_A,-0.0057122411408220275,False,Incremental Effect of 16 Seller History Features
+SECONDARY_CONTRAST,B2_minus_A,-0.011986561675798452,False,Incremental Effect of 11 Route History Features
+SECONDARY_CONTRAST,B3_minus_B1,-0.006451089834548618,False,Marginal Effect of Adding Route History on top of Seller History
+SECONDARY_CONTRAST,B3_minus_B2,-0.00017676929957219367,False,Marginal Effect of Adding Seller History on top of Route History
+DESCRIPTIVE_INTERACTION,B3_minus_B1_minus_B2_plus_A,0.005535471841249834,True,Descriptive non-linear AP interaction term (NOT causal)

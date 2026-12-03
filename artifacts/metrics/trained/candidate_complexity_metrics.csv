@@ -1,0 +1,17 @@
+Model_ID,Model_Family,Feature_Set,Training_Stage,N_Input_Features,N_Transformed_Features,Model_Size_Bytes,n_coefficients,n_nonzero_coefficients,n_iter,tree_depth,n_leaves,n_nodes,n_trees,converged,convergence_warnings
+logistic_regression_a_before_tuning,logistic_regression,A,BEFORE_TUNING,66,563,21482,563.0,563.0,1000.0,,,,,False,1
+decision_tree_a_before_tuning,decision_tree,A,BEFORE_TUNING,66,563,1279828,,,,78.0,7899.0,15797.0,1.0,True,0
+random_forest_a_before_tuning,random_forest,A,BEFORE_TUNING,66,563,291943739,,,,57.995,1824027.0,3647854.0,200.0,True,0
+lightgbm_a_before_tuning,lightgbm,A,BEFORE_TUNING,66,563,1054879,,,300.0,,,,300.0,True,0
+logistic_regression_b_before_tuning,logistic_regression,B,BEFORE_TUNING,93,590,24826,590.0,590.0,1000.0,,,,,False,1
+decision_tree_b_before_tuning,decision_tree,B,BEFORE_TUNING,93,590,1159108,,,,61.0,7128.0,14255.0,1.0,True,0
+random_forest_b_before_tuning,random_forest,B,BEFORE_TUNING,93,590,252272779,,,,54.1,1576067.0,3151934.0,200.0,True,0
+lightgbm_b_before_tuning,lightgbm,B,BEFORE_TUNING,93,590,1057839,,,300.0,,,,300.0,True,0
+logistic_regression_a_after_tuning,logistic_regression,A,AFTER_TUNING,66,563,21482,563.0,563.0,920.0,,,,,True,0
+logistic_regression_b_after_tuning,logistic_regression,B,AFTER_TUNING,93,590,24826,590.0,590.0,1000.0,,,,,False,1
+decision_tree_a_after_tuning,decision_tree,A,AFTER_TUNING,66,563,38244,,,,8.0,139.0,277.0,1.0,True,0
+decision_tree_b_after_tuning,decision_tree,B,AFTER_TUNING,93,590,21204,,,,4.0,16.0,31.0,1.0,True,0
+random_forest_a_after_tuning,random_forest,A,AFTER_TUNING,66,563,21739115,,,,16.0,134988.0,269676.0,300.0,True,0
+random_forest_b_after_tuning,random_forest,B,AFTER_TUNING,93,590,30879195,,,,16.0,192097.0,383894.0,300.0,True,0
+lightgbm_a_after_tuning,lightgbm,A,AFTER_TUNING,66,563,1854063,,,400.0,,,,400.0,True,0
+lightgbm_b_after_tuning,lightgbm,B,AFTER_TUNING,93,590,1419007,,,200.0,,,,200.0,True,0

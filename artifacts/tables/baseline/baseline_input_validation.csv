@@ -1,0 +1,5 @@
+Check,Expected,Observed,Status
+Raw_Interim_Processed_SHA256,All True,"raw=True, int=True, proc=True",PASS
+Zero_Train_Val_Overlap,0,0,PASS
+Effective_Train_Label_Maturity,<= 2018-04-12 15:35:25,max=2018-04-12 15:32:35,PASS
+Set_A_And_B_Alignment,Exact index/order_id parity,"rows=80301, cols_A=66, cols_B=93",PASS

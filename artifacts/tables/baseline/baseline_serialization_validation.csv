@@ -1,0 +1,2 @@
+Artifact_Path,Size_Bytes,SHA256,Reload_Row_Count,Max_Abs_Diff,Exact_Parity,Status
+D:\olist-delivery-delay-risk-analysis\models\baseline\dummy_prior.joblib,4985,e248bd347c17382b4b0b3164a951bde43092544cb6bc0a67ba220262d187f14c,11560,0.0,True,PASS

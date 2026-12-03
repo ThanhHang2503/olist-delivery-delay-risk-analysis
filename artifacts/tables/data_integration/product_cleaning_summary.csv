@@ -1,0 +1,8 @@
+Metric,Count
+Total products,32951
+Missing product_category_name,610
+Has category but missing English translation,13
+Products with zero_weight (product_weight_g == 0),4
+Products with missing dimensions/weight,2
+Products with invalid dimensions (<=0),0
+Products with valid product_volume_cm3,32949

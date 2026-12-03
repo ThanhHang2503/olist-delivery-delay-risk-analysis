@@ -1,0 +1,11 @@
+Feature_Set,Column,Unseen_Count_In_Val,Handle_Unknown_Mode,Status
+A,primary_payment_type,0,"ignore (all-zero OHE vector, zero error)",PASS
+A,primary_category_english,1,"ignore (all-zero OHE vector, zero error)",PASS
+A,customer_state_clean,0,"ignore (all-zero OHE vector, zero error)",PASS
+A,primary_seller_state,0,"ignore (all-zero OHE vector, zero error)",PASS
+A,route_pair,14,"ignore (all-zero OHE vector, zero error)",PASS
+B,primary_payment_type,0,"ignore (all-zero OHE vector, zero error)",PASS
+B,primary_category_english,1,"ignore (all-zero OHE vector, zero error)",PASS
+B,customer_state_clean,0,"ignore (all-zero OHE vector, zero error)",PASS
+B,primary_seller_state,0,"ignore (all-zero OHE vector, zero error)",PASS
+B,route_pair,14,"ignore (all-zero OHE vector, zero error)",PASS

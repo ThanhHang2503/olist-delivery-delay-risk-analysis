@@ -1,0 +1,5 @@
+Scenario,Cutoff_Timestamp,Affected_Or_Checked_Rows,Pre_Cutoff_Orders_Verified,Features_Verified,Max_Abs_Diff,Missing_Mask_Mismatch,Dtype_Mismatch,Status,Details
+Mutate_Future_Approvals_Deliveries_Reviews,2018-02-01,49632,50144,27,0.0,0,0,PASS,Invariant over 27/27 features
+Add_Synthetic_Future_Events,2018-02-01,500,50144,27,0.0,0,0,PASS,Invariant over 27/27 features
+Remove_And_Flip_Post_Cutoff_Deliveries,2018-02-01,49731,50144,27,0.0,0,0,PASS,Invariant over 27/27 features
+Shuffle_Input_Row_Order,2018-02-01,99441,50144,27,0.0,0,0,PASS,Invariant over 27/27 features

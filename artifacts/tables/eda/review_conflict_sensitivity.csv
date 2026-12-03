@@ -1,0 +1,6 @@
+Scenario,Order_Count,Low_Review_Count,Low_Review_Rate,Late_Low_Review_Rate,Not_Late_Low_Review_Rate,Note
+Baseline (Selected Latest Review Rule),98673,14495,0.1468993544333303,0.6240401191035888,0.09258555133079847,"Includes 547 multi-review, 202 score-conflict, 96 binary-conflict"
+Exclude Binary Conflict Orders (96 orders),98577,14437,0.1464540410034795,0.6240778527703658,0.09219421561604585,Robustness check dropping binary-conflict reviews
+Exclude All Multi-Review Orders (547 orders),98126,14396,0.14670933289851823,0.6236423736817251,0.09239454359389584,Only single-review orders
+Lower Bound (All 96 binary conflicts set to >2),98673,14437,0.14631155432590476,,,Minimum possible low_review_rate across conflict resolution choices
+Upper Bound (All 96 binary conflicts set to <=2),98673,14533,0.14728446484854013,,,Maximum possible low_review_rate across conflict resolution choices

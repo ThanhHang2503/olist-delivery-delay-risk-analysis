@@ -1,0 +1,11 @@
+business_cost:
+  unit_note: "Relative assumed cost units only (Cost_FP, Cost_FN); NOT actual Olist currency/financial data"
+  pre_registered_ratios_fn_fp: [2, 3, 5]
+  post_hoc_exploratory_ratios_fn_fp: [1, 10, 20]
+  scenarios:
+    - {scenario_id: "COST_1_1", name: "Equal cost", cost_fp: 1, cost_fn: 1, registration: "POST_HOC_EXPLORATORY"}
+    - {scenario_id: "COST_1_2", name: "Mild FN priority", cost_fp: 1, cost_fn: 2, registration: "PRE_REGISTERED_DESCRIPTIVE"}
+    - {scenario_id: "COST_1_3", name: "Moderate FN priority", cost_fp: 1, cost_fn: 3, registration: "PRE_REGISTERED_DESCRIPTIVE"}
+    - {scenario_id: "COST_1_5", name: "High FN priority", cost_fp: 1, cost_fn: 5, registration: "PRE_REGISTERED_DESCRIPTIVE"}
+    - {scenario_id: "COST_1_10", name: "Very high FN priority", cost_fp: 1, cost_fn: 10, registration: "POST_HOC_EXPLORATORY"}
+    - {scenario_id: "COST_1_20", name: "Extreme FN priority", cost_fp: 1, cost_fn: 20, registration: "POST_HOC_EXPLORATORY"}

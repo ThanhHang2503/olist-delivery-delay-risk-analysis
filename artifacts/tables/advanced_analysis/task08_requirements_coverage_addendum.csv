@@ -1,0 +1,3 @@
+Requirement_ID,Requirement,TASK_08_Report_Mapping,Status
+REQ-009,"Implement and fairly compare Dummy Classifier (Baseline), Logistic Regression, Decision Tree, Random Forest, LightGBM",02_MAIN_MODEL_SELECTION_AND_RATIONALE.md; 06_OFFICIAL_17_STATES_TEST_EVALUATION_REPORT.md; 21_SINGLE_SOURCE_OF_TRUTH_REGISTRY_SYNC.md,COVERED_WITH_ADDENDUM
+REQ-010,"Evaluate primary (PR-AUC, Recall+, F1+) and secondary metrics (Accuracy, Precision+, Macro-F1, ROC-AUC, Brier, Times); CV, tuning, threshold, curves",06_OFFICIAL_17_STATES_TEST_EVALUATION_REPORT.md; 10_THRESHOLD_ANALYSIS_050_VS_LOCKED_OPT_REPORT.md; 11_CONFUSION_MATRICES_SET_A_AND_B_REPORT.md; 16_INDEPENDENT_MATHEMATICAL_VERIFICATION_REPORT.md,COVERED_WITH_ADDENDUM

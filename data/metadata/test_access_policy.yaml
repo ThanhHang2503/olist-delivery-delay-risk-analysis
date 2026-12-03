@@ -1,0 +1,23 @@
+policy_version: '1.0'
+status: TEST_UNLOCKED_FOR_LOCKED_EVALUATION
+test_ratio_nominal: 0.15
+eda_full_history_disclaimer: TASK 03 EDA examined full historical aggregate distributions;
+  therefore Test is NOT claimed to have never been viewed in aggregate, but from TASK
+  05 onward Test is strictly isolated from all feature selection, preprocessing fitting,
+  CV, tuning, model selection, and threshold choices.
+allowed_in_task_05:
+- Record split membership and deterministic order_id hashes
+- Verify prediction_timestamp boundary (> max Validation.prediction_timestamp)
+- Verify technical schema, dtypes, and zero-overlap constraints
+- Verify mechanical pipeline schema compatibility ONLY without inspecting Test target
+  or metrics
+forbidden_until_task_08_lock:
+- Computing or tuning model hyperparameters using Test
+- Selecting features, models, or thresholds based on Test
+- Fitting imputers, encoders, scalers, or class weights using Test
+- Computing Test target-specific optimization or calibration
+unlock_condition: Only after Main Model, Feature Set, Preprocessor, Hyperparameters,
+  and Decision Threshold are permanently locked in TASK 08.
+main_model_locked: random_forest_a_after_tuning
+threshold_locked: 0.1547673640213468
+test_unlocked_at: '2026-12-04T02:06:31'

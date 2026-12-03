@@ -1,0 +1,9 @@
+order_status,Order_Count,Order_Rate,Missing_Approved,Missing_Delivered_Carrier,Missing_Delivered_Customer,Has_Estimated_Date
+delivered,96478,0.970203,14,2,8,96478
+shipped,1107,0.011132,0,0,1107,1107
+canceled,625,0.006285,141,550,619,625
+unavailable,609,0.006124,0,609,609,609
+invoiced,314,0.003158,0,314,314,314
+processing,301,0.003027,0,301,301,301
+created,5,5e-05,5,5,5,5
+approved,2,2e-05,0,2,2,2

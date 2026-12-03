@@ -1,0 +1,63 @@
+{
+  "Model_ID": "random_forest_b_after_tuning",
+  "Model_Family": "random_forest",
+  "Feature_Set": "B",
+  "Training_Stage": "AFTER_TUNING",
+  "Hyperparameters": {
+    "class_weight": null,
+    "max_depth": 16,
+    "max_features": "sqrt",
+    "min_samples_leaf": 20,
+    "min_samples_split": 10,
+    "n_estimators": 300,
+    "n_jobs": 4,
+    "random_state": 42
+  },
+  "Weighting_Mode": "unweighted",
+  "Dataset_Version": "Olist_v2_FE_v1",
+  "Split_Version": "SPLIT_T1_V1",
+  "CV_Version": "EXPANDING_5FOLD_V1",
+  "Training_Population": "Effective Train (62,654 orders)",
+  "Training_ID_Hash": "4c0e66803a1bd8ee",
+  "Training_Cutoff": "2018-04-12 15:35:25",
+  "Feature_Schema_Hash": "178e59568a998470",
+  "Preprocessor_Hash": "b90c0b2db7b38b7b",
+  "Model_Classes": [
+    0,
+    1
+  ],
+  "Random_Seed": 42,
+  "Library_Versions": {
+    "python": "3.12.0rc3",
+    "scikit_learn": "1.9.1",
+    "lightgbm": "4.7.0"
+  },
+  "Fit_Runtime_Sec": 53.37214289998519,
+  "Model_Size_Bytes": 30879195,
+  "Complexity": {
+    "n_coefficients": NaN,
+    "n_nonzero_coefficients": NaN,
+    "n_iter": NaN,
+    "tree_depth": 16.0,
+    "n_leaves": 192097,
+    "n_nodes": 383894,
+    "n_trees": 300,
+    "converged": true,
+    "convergence_warnings": 0
+  },
+  "Candidate_Thresholds": {
+    "reference": 0.5,
+    "optimized_f1_positive": 0.2004172577580538,
+    "status": "CANDIDATE_THRESHOLD_ONLY"
+  },
+  "Validation_Metrics_Reference": {
+    "average_precision": 0.20789008366472508,
+    "roc_auc": 0.6231907073509015,
+    "brier_score": 0.09654848648958307,
+    "log_loss": 0.3418668775862205,
+    "f1_positive_ref050": 0.0,
+    "f1_positive_opt": 0.25444596443228457
+  },
+  "Model_Artifact_SHA256": "1699d3245c4ba7281fe07de811d6b60534b9f40d4b6041b12e5e8d150c888d3e",
+  "Created_At": "2026-12-04T01:17:44"
+}

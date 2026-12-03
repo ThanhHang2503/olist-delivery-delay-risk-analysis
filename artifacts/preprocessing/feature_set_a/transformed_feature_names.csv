@@ -1,0 +1,564 @@
+Feature_Index,Transformed_Feature_Name,Transformer_Branch,Source_Column_Or_Category,Output_Dtype
+0,num_scale__purchase_month,num_scale,purchase_month,float64
+1,num_scale__purchase_day_of_week,num_scale,purchase_day_of_week,float64
+2,num_scale__purchase_hour,num_scale,purchase_hour,float64
+3,num_scale__approved_hour,num_scale,approved_hour,float64
+4,num_scale__approved_day_of_week,num_scale,approved_day_of_week,float64
+5,num_scale__approval_time_hours,num_scale,approval_time_hours,float64
+6,num_scale__estimated_delivery_window_days,num_scale,estimated_delivery_window_days,float64
+7,num_scale__remaining_promised_delivery_time_at_t1_days,num_scale,remaining_promised_delivery_time_at_t1_days,float64
+8,num_scale__estimated_delivery_day_of_week,num_scale,estimated_delivery_day_of_week,float64
+9,num_scale__n_items,num_scale,n_items,float64
+10,num_scale__n_distinct_products,num_scale,n_distinct_products,float64
+11,num_scale__n_distinct_sellers,num_scale,n_distinct_sellers,float64
+12,num_scale__n_distinct_categories,num_scale,n_distinct_categories,float64
+13,num_scale__total_price,num_scale,total_price,float64
+14,num_scale__total_freight,num_scale,total_freight,float64
+15,num_scale__mean_item_price,num_scale,mean_item_price,float64
+16,num_scale__min_item_price,num_scale,min_item_price,float64
+17,num_scale__max_item_price,num_scale,max_item_price,float64
+18,num_scale__primary_item_price,num_scale,primary_item_price,float64
+19,num_scale__freight_ratio,num_scale,freight_ratio,float64
+20,num_scale__freight_per_item,num_scale,freight_per_item,float64
+21,num_scale__value_per_item,num_scale,value_per_item,float64
+22,num_scale__total_payment_value,num_scale,total_payment_value,float64
+23,num_scale__payment_count,num_scale,payment_count,float64
+24,num_scale__n_distinct_payment_types,num_scale,n_distinct_payment_types,float64
+25,num_scale__max_payment_installments,num_scale,max_payment_installments,float64
+26,num_scale__total_product_weight_g,num_scale,total_product_weight_g,float64
+27,num_scale__max_product_weight_g,num_scale,max_product_weight_g,float64
+28,num_scale__total_product_volume_cm3,num_scale,total_product_volume_cm3,float64
+29,num_scale__max_product_volume_cm3,num_scale,max_product_volume_cm3,float64
+30,num_scale__weight_coverage_rate,num_scale,weight_coverage_rate,float64
+31,num_scale__volume_coverage_rate,num_scale,volume_coverage_rate,float64
+32,num_scale__primary_seller_distance_km,num_scale,primary_seller_distance_km,float64
+33,num_scale__min_seller_customer_distance_km,num_scale,min_seller_customer_distance_km,float64
+34,num_scale__max_seller_customer_distance_km,num_scale,max_seller_customer_distance_km,float64
+35,num_scale__mean_seller_customer_distance_km,num_scale,mean_seller_customer_distance_km,float64
+36,num_scale__freight_per_kg,num_scale,freight_per_kg,float64
+37,num_scale__weight_per_item,num_scale,weight_per_item,float64
+38,num_scale__volume_per_item,num_scale,volume_per_item,float64
+39,num_scale__distance_x_weight_kg,num_scale,distance_x_weight_kg,float64
+40,num_scale__distance_x_freight,num_scale,distance_x_freight,float64
+41,num_scale__promised_days_per_100km,num_scale,promised_days_per_100km,float64
+42,num_pass__is_purchase_weekend,num_pass,is_purchase_weekend,float64
+43,num_pass__purchase_month_sin,num_pass,purchase_month_sin,float64
+44,num_pass__purchase_month_cos,num_pass,purchase_month_cos,float64
+45,num_pass__purchase_dow_sin,num_pass,purchase_dow_sin,float64
+46,num_pass__purchase_dow_cos,num_pass,purchase_dow_cos,float64
+47,num_pass__purchase_hour_sin,num_pass,purchase_hour_sin,float64
+48,num_pass__purchase_hour_cos,num_pass,purchase_hour_cos,float64
+49,num_pass__is_multi_seller,num_pass,is_multi_seller,float64
+50,num_pass__is_multi_category,num_pass,is_multi_category,float64
+51,num_pass__has_voucher,num_pass,has_voucher,float64
+52,num_pass__is_multi_payment_type,num_pass,is_multi_payment_type,float64
+53,num_pass__has_complete_weight,num_pass,has_complete_weight,float64
+54,num_pass__has_complete_volume,num_pass,has_complete_volume,float64
+55,num_pass__missing_weight_flag,num_pass,missing_weight_flag,float64
+56,num_pass__missing_volume_flag,num_pass,missing_volume_flag,float64
+57,num_pass__is_interstate_route,num_pass,is_interstate_route,float64
+58,num_pass__missing_distance_flag,num_pass,missing_distance_flag,float64
+59,num_pass__customer_has_valid_geo,num_pass,customer_has_valid_geo,float64
+60,num_pass__customer_geo_high_dispersion,num_pass,customer_geo_high_dispersion,float64
+61,cat__primary_payment_type_MISSING,cat,primary_payment_type_MISSING,float64
+62,cat__primary_payment_type_boleto,cat,primary_payment_type_boleto,float64
+63,cat__primary_payment_type_credit_card,cat,primary_payment_type_credit_card,float64
+64,cat__primary_payment_type_debit_card,cat,primary_payment_type_debit_card,float64
+65,cat__primary_payment_type_voucher,cat,primary_payment_type_voucher,float64
+66,cat__primary_category_english_agro_industry_and_commerce,cat,primary_category_english_agro_industry_and_commerce,float64
+67,cat__primary_category_english_air_conditioning,cat,primary_category_english_air_conditioning,float64
+68,cat__primary_category_english_art,cat,primary_category_english_art,float64
+69,cat__primary_category_english_arts_and_craftmanship,cat,primary_category_english_arts_and_craftmanship,float64
+70,cat__primary_category_english_audio,cat,primary_category_english_audio,float64
+71,cat__primary_category_english_auto,cat,primary_category_english_auto,float64
+72,cat__primary_category_english_baby,cat,primary_category_english_baby,float64
+73,cat__primary_category_english_bed_bath_table,cat,primary_category_english_bed_bath_table,float64
+74,cat__primary_category_english_books_general_interest,cat,primary_category_english_books_general_interest,float64
+75,cat__primary_category_english_books_imported,cat,primary_category_english_books_imported,float64
+76,cat__primary_category_english_books_technical,cat,primary_category_english_books_technical,float64
+77,cat__primary_category_english_cds_dvds_musicals,cat,primary_category_english_cds_dvds_musicals,float64
+78,cat__primary_category_english_christmas_supplies,cat,primary_category_english_christmas_supplies,float64
+79,cat__primary_category_english_cine_photo,cat,primary_category_english_cine_photo,float64
+80,cat__primary_category_english_computers,cat,primary_category_english_computers,float64
+81,cat__primary_category_english_computers_accessories,cat,primary_category_english_computers_accessories,float64
+82,cat__primary_category_english_consoles_games,cat,primary_category_english_consoles_games,float64
+83,cat__primary_category_english_construction_tools_construction,cat,primary_category_english_construction_tools_construction,float64
+84,cat__primary_category_english_construction_tools_lights,cat,primary_category_english_construction_tools_lights,float64
+85,cat__primary_category_english_construction_tools_safety,cat,primary_category_english_construction_tools_safety,float64
+86,cat__primary_category_english_cool_stuff,cat,primary_category_english_cool_stuff,float64
+87,cat__primary_category_english_costruction_tools_garden,cat,primary_category_english_costruction_tools_garden,float64
+88,cat__primary_category_english_costruction_tools_tools,cat,primary_category_english_costruction_tools_tools,float64
+89,cat__primary_category_english_diapers_and_hygiene,cat,primary_category_english_diapers_and_hygiene,float64
+90,cat__primary_category_english_drinks,cat,primary_category_english_drinks,float64
+91,cat__primary_category_english_dvds_blu_ray,cat,primary_category_english_dvds_blu_ray,float64
+92,cat__primary_category_english_electronics,cat,primary_category_english_electronics,float64
+93,cat__primary_category_english_fashio_female_clothing,cat,primary_category_english_fashio_female_clothing,float64
+94,cat__primary_category_english_fashion_bags_accessories,cat,primary_category_english_fashion_bags_accessories,float64
+95,cat__primary_category_english_fashion_childrens_clothes,cat,primary_category_english_fashion_childrens_clothes,float64
+96,cat__primary_category_english_fashion_male_clothing,cat,primary_category_english_fashion_male_clothing,float64
+97,cat__primary_category_english_fashion_shoes,cat,primary_category_english_fashion_shoes,float64
+98,cat__primary_category_english_fashion_sport,cat,primary_category_english_fashion_sport,float64
+99,cat__primary_category_english_fashion_underwear_beach,cat,primary_category_english_fashion_underwear_beach,float64
+100,cat__primary_category_english_fixed_telephony,cat,primary_category_english_fixed_telephony,float64
+101,cat__primary_category_english_flowers,cat,primary_category_english_flowers,float64
+102,cat__primary_category_english_food,cat,primary_category_english_food,float64
+103,cat__primary_category_english_food_drink,cat,primary_category_english_food_drink,float64
+104,cat__primary_category_english_furniture_bedroom,cat,primary_category_english_furniture_bedroom,float64
+105,cat__primary_category_english_furniture_decor,cat,primary_category_english_furniture_decor,float64
+106,cat__primary_category_english_furniture_living_room,cat,primary_category_english_furniture_living_room,float64
+107,cat__primary_category_english_furniture_mattress_and_upholstery,cat,primary_category_english_furniture_mattress_and_upholstery,float64
+108,cat__primary_category_english_garden_tools,cat,primary_category_english_garden_tools,float64
+109,cat__primary_category_english_health_beauty,cat,primary_category_english_health_beauty,float64
+110,cat__primary_category_english_home_appliances,cat,primary_category_english_home_appliances,float64
+111,cat__primary_category_english_home_appliances_2,cat,primary_category_english_home_appliances_2,float64
+112,cat__primary_category_english_home_comfort_2,cat,primary_category_english_home_comfort_2,float64
+113,cat__primary_category_english_home_confort,cat,primary_category_english_home_confort,float64
+114,cat__primary_category_english_home_construction,cat,primary_category_english_home_construction,float64
+115,cat__primary_category_english_housewares,cat,primary_category_english_housewares,float64
+116,cat__primary_category_english_industry_commerce_and_business,cat,primary_category_english_industry_commerce_and_business,float64
+117,cat__primary_category_english_kitchen_dining_laundry_garden_furniture,cat,primary_category_english_kitchen_dining_laundry_garden_furniture,float64
+118,cat__primary_category_english_la_cuisine,cat,primary_category_english_la_cuisine,float64
+119,cat__primary_category_english_luggage_accessories,cat,primary_category_english_luggage_accessories,float64
+120,cat__primary_category_english_market_place,cat,primary_category_english_market_place,float64
+121,cat__primary_category_english_music,cat,primary_category_english_music,float64
+122,cat__primary_category_english_musical_instruments,cat,primary_category_english_musical_instruments,float64
+123,cat__primary_category_english_office_furniture,cat,primary_category_english_office_furniture,float64
+124,cat__primary_category_english_party_supplies,cat,primary_category_english_party_supplies,float64
+125,cat__primary_category_english_pc_gamer,cat,primary_category_english_pc_gamer,float64
+126,cat__primary_category_english_perfumery,cat,primary_category_english_perfumery,float64
+127,cat__primary_category_english_pet_shop,cat,primary_category_english_pet_shop,float64
+128,cat__primary_category_english_security_and_services,cat,primary_category_english_security_and_services,float64
+129,cat__primary_category_english_signaling_and_security,cat,primary_category_english_signaling_and_security,float64
+130,cat__primary_category_english_small_appliances,cat,primary_category_english_small_appliances,float64
+131,cat__primary_category_english_small_appliances_home_oven_and_coffee,cat,primary_category_english_small_appliances_home_oven_and_coffee,float64
+132,cat__primary_category_english_sports_leisure,cat,primary_category_english_sports_leisure,float64
+133,cat__primary_category_english_stationery,cat,primary_category_english_stationery,float64
+134,cat__primary_category_english_tablets_printing_image,cat,primary_category_english_tablets_printing_image,float64
+135,cat__primary_category_english_telephony,cat,primary_category_english_telephony,float64
+136,cat__primary_category_english_toys,cat,primary_category_english_toys,float64
+137,cat__primary_category_english_unknown,cat,primary_category_english_unknown,float64
+138,cat__primary_category_english_watches_gifts,cat,primary_category_english_watches_gifts,float64
+139,cat__customer_state_clean_AC,cat,customer_state_clean_AC,float64
+140,cat__customer_state_clean_AL,cat,customer_state_clean_AL,float64
+141,cat__customer_state_clean_AM,cat,customer_state_clean_AM,float64
+142,cat__customer_state_clean_AP,cat,customer_state_clean_AP,float64
+143,cat__customer_state_clean_BA,cat,customer_state_clean_BA,float64
+144,cat__customer_state_clean_CE,cat,customer_state_clean_CE,float64
+145,cat__customer_state_clean_DF,cat,customer_state_clean_DF,float64
+146,cat__customer_state_clean_ES,cat,customer_state_clean_ES,float64
+147,cat__customer_state_clean_GO,cat,customer_state_clean_GO,float64
+148,cat__customer_state_clean_MA,cat,customer_state_clean_MA,float64
+149,cat__customer_state_clean_MG,cat,customer_state_clean_MG,float64
+150,cat__customer_state_clean_MS,cat,customer_state_clean_MS,float64
+151,cat__customer_state_clean_MT,cat,customer_state_clean_MT,float64
+152,cat__customer_state_clean_PA,cat,customer_state_clean_PA,float64
+153,cat__customer_state_clean_PB,cat,customer_state_clean_PB,float64
+154,cat__customer_state_clean_PE,cat,customer_state_clean_PE,float64
+155,cat__customer_state_clean_PI,cat,customer_state_clean_PI,float64
+156,cat__customer_state_clean_PR,cat,customer_state_clean_PR,float64
+157,cat__customer_state_clean_RJ,cat,customer_state_clean_RJ,float64
+158,cat__customer_state_clean_RN,cat,customer_state_clean_RN,float64
+159,cat__customer_state_clean_RO,cat,customer_state_clean_RO,float64
+160,cat__customer_state_clean_RR,cat,customer_state_clean_RR,float64
+161,cat__customer_state_clean_RS,cat,customer_state_clean_RS,float64
+162,cat__customer_state_clean_SC,cat,customer_state_clean_SC,float64
+163,cat__customer_state_clean_SE,cat,customer_state_clean_SE,float64
+164,cat__customer_state_clean_SP,cat,customer_state_clean_SP,float64
+165,cat__customer_state_clean_TO,cat,customer_state_clean_TO,float64
+166,cat__primary_seller_state_AM,cat,primary_seller_state_AM,float64
+167,cat__primary_seller_state_BA,cat,primary_seller_state_BA,float64
+168,cat__primary_seller_state_CE,cat,primary_seller_state_CE,float64
+169,cat__primary_seller_state_DF,cat,primary_seller_state_DF,float64
+170,cat__primary_seller_state_ES,cat,primary_seller_state_ES,float64
+171,cat__primary_seller_state_GO,cat,primary_seller_state_GO,float64
+172,cat__primary_seller_state_MA,cat,primary_seller_state_MA,float64
+173,cat__primary_seller_state_MG,cat,primary_seller_state_MG,float64
+174,cat__primary_seller_state_MS,cat,primary_seller_state_MS,float64
+175,cat__primary_seller_state_MT,cat,primary_seller_state_MT,float64
+176,cat__primary_seller_state_PA,cat,primary_seller_state_PA,float64
+177,cat__primary_seller_state_PB,cat,primary_seller_state_PB,float64
+178,cat__primary_seller_state_PE,cat,primary_seller_state_PE,float64
+179,cat__primary_seller_state_PI,cat,primary_seller_state_PI,float64
+180,cat__primary_seller_state_PR,cat,primary_seller_state_PR,float64
+181,cat__primary_seller_state_RJ,cat,primary_seller_state_RJ,float64
+182,cat__primary_seller_state_RN,cat,primary_seller_state_RN,float64
+183,cat__primary_seller_state_RO,cat,primary_seller_state_RO,float64
+184,cat__primary_seller_state_RS,cat,primary_seller_state_RS,float64
+185,cat__primary_seller_state_SC,cat,primary_seller_state_SC,float64
+186,cat__primary_seller_state_SE,cat,primary_seller_state_SE,float64
+187,cat__primary_seller_state_SP,cat,primary_seller_state_SP,float64
+188,cat__route_pair_AM -> AL,cat,route_pair_AM -> AL,float64
+189,cat__route_pair_AM -> MA,cat,route_pair_AM -> MA,float64
+190,cat__route_pair_AM -> MG,cat,route_pair_AM -> MG,float64
+191,cat__route_pair_BA -> AC,cat,route_pair_BA -> AC,float64
+192,cat__route_pair_BA -> AL,cat,route_pair_BA -> AL,float64
+193,cat__route_pair_BA -> AM,cat,route_pair_BA -> AM,float64
+194,cat__route_pair_BA -> AP,cat,route_pair_BA -> AP,float64
+195,cat__route_pair_BA -> BA,cat,route_pair_BA -> BA,float64
+196,cat__route_pair_BA -> CE,cat,route_pair_BA -> CE,float64
+197,cat__route_pair_BA -> DF,cat,route_pair_BA -> DF,float64
+198,cat__route_pair_BA -> ES,cat,route_pair_BA -> ES,float64
+199,cat__route_pair_BA -> GO,cat,route_pair_BA -> GO,float64
+200,cat__route_pair_BA -> MA,cat,route_pair_BA -> MA,float64
+201,cat__route_pair_BA -> MG,cat,route_pair_BA -> MG,float64
+202,cat__route_pair_BA -> MS,cat,route_pair_BA -> MS,float64
+203,cat__route_pair_BA -> MT,cat,route_pair_BA -> MT,float64
+204,cat__route_pair_BA -> PA,cat,route_pair_BA -> PA,float64
+205,cat__route_pair_BA -> PB,cat,route_pair_BA -> PB,float64
+206,cat__route_pair_BA -> PE,cat,route_pair_BA -> PE,float64
+207,cat__route_pair_BA -> PI,cat,route_pair_BA -> PI,float64
+208,cat__route_pair_BA -> PR,cat,route_pair_BA -> PR,float64
+209,cat__route_pair_BA -> RJ,cat,route_pair_BA -> RJ,float64
+210,cat__route_pair_BA -> RN,cat,route_pair_BA -> RN,float64
+211,cat__route_pair_BA -> RO,cat,route_pair_BA -> RO,float64
+212,cat__route_pair_BA -> RS,cat,route_pair_BA -> RS,float64
+213,cat__route_pair_BA -> SC,cat,route_pair_BA -> SC,float64
+214,cat__route_pair_BA -> SE,cat,route_pair_BA -> SE,float64
+215,cat__route_pair_BA -> SP,cat,route_pair_BA -> SP,float64
+216,cat__route_pair_BA -> TO,cat,route_pair_BA -> TO,float64
+217,cat__route_pair_CE -> AM,cat,route_pair_CE -> AM,float64
+218,cat__route_pair_CE -> BA,cat,route_pair_CE -> BA,float64
+219,cat__route_pair_CE -> CE,cat,route_pair_CE -> CE,float64
+220,cat__route_pair_CE -> ES,cat,route_pair_CE -> ES,float64
+221,cat__route_pair_CE -> MG,cat,route_pair_CE -> MG,float64
+222,cat__route_pair_CE -> MS,cat,route_pair_CE -> MS,float64
+223,cat__route_pair_CE -> MT,cat,route_pair_CE -> MT,float64
+224,cat__route_pair_CE -> PA,cat,route_pair_CE -> PA,float64
+225,cat__route_pair_CE -> PE,cat,route_pair_CE -> PE,float64
+226,cat__route_pair_CE -> PI,cat,route_pair_CE -> PI,float64
+227,cat__route_pair_CE -> PR,cat,route_pair_CE -> PR,float64
+228,cat__route_pair_CE -> RJ,cat,route_pair_CE -> RJ,float64
+229,cat__route_pair_CE -> RO,cat,route_pair_CE -> RO,float64
+230,cat__route_pair_CE -> SC,cat,route_pair_CE -> SC,float64
+231,cat__route_pair_CE -> SP,cat,route_pair_CE -> SP,float64
+232,cat__route_pair_DF -> AC,cat,route_pair_DF -> AC,float64
+233,cat__route_pair_DF -> AL,cat,route_pair_DF -> AL,float64
+234,cat__route_pair_DF -> BA,cat,route_pair_DF -> BA,float64
+235,cat__route_pair_DF -> CE,cat,route_pair_DF -> CE,float64
+236,cat__route_pair_DF -> DF,cat,route_pair_DF -> DF,float64
+237,cat__route_pair_DF -> ES,cat,route_pair_DF -> ES,float64
+238,cat__route_pair_DF -> GO,cat,route_pair_DF -> GO,float64
+239,cat__route_pair_DF -> MA,cat,route_pair_DF -> MA,float64
+240,cat__route_pair_DF -> MG,cat,route_pair_DF -> MG,float64
+241,cat__route_pair_DF -> MS,cat,route_pair_DF -> MS,float64
+242,cat__route_pair_DF -> MT,cat,route_pair_DF -> MT,float64
+243,cat__route_pair_DF -> PA,cat,route_pair_DF -> PA,float64
+244,cat__route_pair_DF -> PB,cat,route_pair_DF -> PB,float64
+245,cat__route_pair_DF -> PE,cat,route_pair_DF -> PE,float64
+246,cat__route_pair_DF -> PI,cat,route_pair_DF -> PI,float64
+247,cat__route_pair_DF -> PR,cat,route_pair_DF -> PR,float64
+248,cat__route_pair_DF -> RJ,cat,route_pair_DF -> RJ,float64
+249,cat__route_pair_DF -> RN,cat,route_pair_DF -> RN,float64
+250,cat__route_pair_DF -> RS,cat,route_pair_DF -> RS,float64
+251,cat__route_pair_DF -> SC,cat,route_pair_DF -> SC,float64
+252,cat__route_pair_DF -> SE,cat,route_pair_DF -> SE,float64
+253,cat__route_pair_DF -> SP,cat,route_pair_DF -> SP,float64
+254,cat__route_pair_DF -> TO,cat,route_pair_DF -> TO,float64
+255,cat__route_pair_ES -> BA,cat,route_pair_ES -> BA,float64
+256,cat__route_pair_ES -> CE,cat,route_pair_ES -> CE,float64
+257,cat__route_pair_ES -> DF,cat,route_pair_ES -> DF,float64
+258,cat__route_pair_ES -> ES,cat,route_pair_ES -> ES,float64
+259,cat__route_pair_ES -> GO,cat,route_pair_ES -> GO,float64
+260,cat__route_pair_ES -> MG,cat,route_pair_ES -> MG,float64
+261,cat__route_pair_ES -> MT,cat,route_pair_ES -> MT,float64
+262,cat__route_pair_ES -> PA,cat,route_pair_ES -> PA,float64
+263,cat__route_pair_ES -> PE,cat,route_pair_ES -> PE,float64
+264,cat__route_pair_ES -> PI,cat,route_pair_ES -> PI,float64
+265,cat__route_pair_ES -> PR,cat,route_pair_ES -> PR,float64
+266,cat__route_pair_ES -> RJ,cat,route_pair_ES -> RJ,float64
+267,cat__route_pair_ES -> RN,cat,route_pair_ES -> RN,float64
+268,cat__route_pair_ES -> RO,cat,route_pair_ES -> RO,float64
+269,cat__route_pair_ES -> RS,cat,route_pair_ES -> RS,float64
+270,cat__route_pair_ES -> SC,cat,route_pair_ES -> SC,float64
+271,cat__route_pair_ES -> SP,cat,route_pair_ES -> SP,float64
+272,cat__route_pair_ES -> TO,cat,route_pair_ES -> TO,float64
+273,cat__route_pair_GO -> AL,cat,route_pair_GO -> AL,float64
+274,cat__route_pair_GO -> AM,cat,route_pair_GO -> AM,float64
+275,cat__route_pair_GO -> BA,cat,route_pair_GO -> BA,float64
+276,cat__route_pair_GO -> CE,cat,route_pair_GO -> CE,float64
+277,cat__route_pair_GO -> DF,cat,route_pair_GO -> DF,float64
+278,cat__route_pair_GO -> ES,cat,route_pair_GO -> ES,float64
+279,cat__route_pair_GO -> GO,cat,route_pair_GO -> GO,float64
+280,cat__route_pair_GO -> MA,cat,route_pair_GO -> MA,float64
+281,cat__route_pair_GO -> MG,cat,route_pair_GO -> MG,float64
+282,cat__route_pair_GO -> MS,cat,route_pair_GO -> MS,float64
+283,cat__route_pair_GO -> MT,cat,route_pair_GO -> MT,float64
+284,cat__route_pair_GO -> PA,cat,route_pair_GO -> PA,float64
+285,cat__route_pair_GO -> PB,cat,route_pair_GO -> PB,float64
+286,cat__route_pair_GO -> PE,cat,route_pair_GO -> PE,float64
+287,cat__route_pair_GO -> PI,cat,route_pair_GO -> PI,float64
+288,cat__route_pair_GO -> PR,cat,route_pair_GO -> PR,float64
+289,cat__route_pair_GO -> RJ,cat,route_pair_GO -> RJ,float64
+290,cat__route_pair_GO -> RN,cat,route_pair_GO -> RN,float64
+291,cat__route_pair_GO -> RO,cat,route_pair_GO -> RO,float64
+292,cat__route_pair_GO -> RS,cat,route_pair_GO -> RS,float64
+293,cat__route_pair_GO -> SC,cat,route_pair_GO -> SC,float64
+294,cat__route_pair_GO -> SP,cat,route_pair_GO -> SP,float64
+295,cat__route_pair_GO -> TO,cat,route_pair_GO -> TO,float64
+296,cat__route_pair_MA -> BA,cat,route_pair_MA -> BA,float64
+297,cat__route_pair_MA -> DF,cat,route_pair_MA -> DF,float64
+298,cat__route_pair_MA -> ES,cat,route_pair_MA -> ES,float64
+299,cat__route_pair_MA -> GO,cat,route_pair_MA -> GO,float64
+300,cat__route_pair_MA -> MA,cat,route_pair_MA -> MA,float64
+301,cat__route_pair_MA -> MG,cat,route_pair_MA -> MG,float64
+302,cat__route_pair_MA -> MT,cat,route_pair_MA -> MT,float64
+303,cat__route_pair_MA -> PB,cat,route_pair_MA -> PB,float64
+304,cat__route_pair_MA -> PE,cat,route_pair_MA -> PE,float64
+305,cat__route_pair_MA -> PR,cat,route_pair_MA -> PR,float64
+306,cat__route_pair_MA -> RJ,cat,route_pair_MA -> RJ,float64
+307,cat__route_pair_MA -> RN,cat,route_pair_MA -> RN,float64
+308,cat__route_pair_MA -> RS,cat,route_pair_MA -> RS,float64
+309,cat__route_pair_MA -> SC,cat,route_pair_MA -> SC,float64
+310,cat__route_pair_MA -> SP,cat,route_pair_MA -> SP,float64
+311,cat__route_pair_MG -> AC,cat,route_pair_MG -> AC,float64
+312,cat__route_pair_MG -> AL,cat,route_pair_MG -> AL,float64
+313,cat__route_pair_MG -> AM,cat,route_pair_MG -> AM,float64
+314,cat__route_pair_MG -> AP,cat,route_pair_MG -> AP,float64
+315,cat__route_pair_MG -> BA,cat,route_pair_MG -> BA,float64
+316,cat__route_pair_MG -> CE,cat,route_pair_MG -> CE,float64
+317,cat__route_pair_MG -> DF,cat,route_pair_MG -> DF,float64
+318,cat__route_pair_MG -> ES,cat,route_pair_MG -> ES,float64
+319,cat__route_pair_MG -> GO,cat,route_pair_MG -> GO,float64
+320,cat__route_pair_MG -> MA,cat,route_pair_MG -> MA,float64
+321,cat__route_pair_MG -> MG,cat,route_pair_MG -> MG,float64
+322,cat__route_pair_MG -> MS,cat,route_pair_MG -> MS,float64
+323,cat__route_pair_MG -> MT,cat,route_pair_MG -> MT,float64
+324,cat__route_pair_MG -> PA,cat,route_pair_MG -> PA,float64
+325,cat__route_pair_MG -> PB,cat,route_pair_MG -> PB,float64
+326,cat__route_pair_MG -> PE,cat,route_pair_MG -> PE,float64
+327,cat__route_pair_MG -> PI,cat,route_pair_MG -> PI,float64
+328,cat__route_pair_MG -> PR,cat,route_pair_MG -> PR,float64
+329,cat__route_pair_MG -> RJ,cat,route_pair_MG -> RJ,float64
+330,cat__route_pair_MG -> RN,cat,route_pair_MG -> RN,float64
+331,cat__route_pair_MG -> RO,cat,route_pair_MG -> RO,float64
+332,cat__route_pair_MG -> RR,cat,route_pair_MG -> RR,float64
+333,cat__route_pair_MG -> RS,cat,route_pair_MG -> RS,float64
+334,cat__route_pair_MG -> SC,cat,route_pair_MG -> SC,float64
+335,cat__route_pair_MG -> SE,cat,route_pair_MG -> SE,float64
+336,cat__route_pair_MG -> SP,cat,route_pair_MG -> SP,float64
+337,cat__route_pair_MG -> TO,cat,route_pair_MG -> TO,float64
+338,cat__route_pair_MS -> AC,cat,route_pair_MS -> AC,float64
+339,cat__route_pair_MS -> BA,cat,route_pair_MS -> BA,float64
+340,cat__route_pair_MS -> DF,cat,route_pair_MS -> DF,float64
+341,cat__route_pair_MS -> GO,cat,route_pair_MS -> GO,float64
+342,cat__route_pair_MS -> MG,cat,route_pair_MS -> MG,float64
+343,cat__route_pair_MS -> MT,cat,route_pair_MS -> MT,float64
+344,cat__route_pair_MS -> PR,cat,route_pair_MS -> PR,float64
+345,cat__route_pair_MS -> RJ,cat,route_pair_MS -> RJ,float64
+346,cat__route_pair_MS -> RS,cat,route_pair_MS -> RS,float64
+347,cat__route_pair_MS -> SC,cat,route_pair_MS -> SC,float64
+348,cat__route_pair_MS -> SP,cat,route_pair_MS -> SP,float64
+349,cat__route_pair_MT -> BA,cat,route_pair_MT -> BA,float64
+350,cat__route_pair_MT -> CE,cat,route_pair_MT -> CE,float64
+351,cat__route_pair_MT -> DF,cat,route_pair_MT -> DF,float64
+352,cat__route_pair_MT -> ES,cat,route_pair_MT -> ES,float64
+353,cat__route_pair_MT -> GO,cat,route_pair_MT -> GO,float64
+354,cat__route_pair_MT -> MA,cat,route_pair_MT -> MA,float64
+355,cat__route_pair_MT -> MG,cat,route_pair_MT -> MG,float64
+356,cat__route_pair_MT -> MS,cat,route_pair_MT -> MS,float64
+357,cat__route_pair_MT -> MT,cat,route_pair_MT -> MT,float64
+358,cat__route_pair_MT -> PA,cat,route_pair_MT -> PA,float64
+359,cat__route_pair_MT -> PB,cat,route_pair_MT -> PB,float64
+360,cat__route_pair_MT -> PE,cat,route_pair_MT -> PE,float64
+361,cat__route_pair_MT -> PR,cat,route_pair_MT -> PR,float64
+362,cat__route_pair_MT -> RJ,cat,route_pair_MT -> RJ,float64
+363,cat__route_pair_MT -> RN,cat,route_pair_MT -> RN,float64
+364,cat__route_pair_MT -> RO,cat,route_pair_MT -> RO,float64
+365,cat__route_pair_MT -> RS,cat,route_pair_MT -> RS,float64
+366,cat__route_pair_MT -> SC,cat,route_pair_MT -> SC,float64
+367,cat__route_pair_MT -> SP,cat,route_pair_MT -> SP,float64
+368,cat__route_pair_PA -> MG,cat,route_pair_PA -> MG,float64
+369,cat__route_pair_PA -> PR,cat,route_pair_PA -> PR,float64
+370,cat__route_pair_PA -> SP,cat,route_pair_PA -> SP,float64
+371,cat__route_pair_PB -> BA,cat,route_pair_PB -> BA,float64
+372,cat__route_pair_PB -> DF,cat,route_pair_PB -> DF,float64
+373,cat__route_pair_PB -> MA,cat,route_pair_PB -> MA,float64
+374,cat__route_pair_PB -> MG,cat,route_pair_PB -> MG,float64
+375,cat__route_pair_PB -> MT,cat,route_pair_PB -> MT,float64
+376,cat__route_pair_PB -> PA,cat,route_pair_PB -> PA,float64
+377,cat__route_pair_PB -> PB,cat,route_pair_PB -> PB,float64
+378,cat__route_pair_PB -> PE,cat,route_pair_PB -> PE,float64
+379,cat__route_pair_PB -> RJ,cat,route_pair_PB -> RJ,float64
+380,cat__route_pair_PB -> SP,cat,route_pair_PB -> SP,float64
+381,cat__route_pair_PE -> AL,cat,route_pair_PE -> AL,float64
+382,cat__route_pair_PE -> BA,cat,route_pair_PE -> BA,float64
+383,cat__route_pair_PE -> CE,cat,route_pair_PE -> CE,float64
+384,cat__route_pair_PE -> DF,cat,route_pair_PE -> DF,float64
+385,cat__route_pair_PE -> ES,cat,route_pair_PE -> ES,float64
+386,cat__route_pair_PE -> GO,cat,route_pair_PE -> GO,float64
+387,cat__route_pair_PE -> MA,cat,route_pair_PE -> MA,float64
+388,cat__route_pair_PE -> MG,cat,route_pair_PE -> MG,float64
+389,cat__route_pair_PE -> MS,cat,route_pair_PE -> MS,float64
+390,cat__route_pair_PE -> PA,cat,route_pair_PE -> PA,float64
+391,cat__route_pair_PE -> PB,cat,route_pair_PE -> PB,float64
+392,cat__route_pair_PE -> PE,cat,route_pair_PE -> PE,float64
+393,cat__route_pair_PE -> PI,cat,route_pair_PE -> PI,float64
+394,cat__route_pair_PE -> PR,cat,route_pair_PE -> PR,float64
+395,cat__route_pair_PE -> RJ,cat,route_pair_PE -> RJ,float64
+396,cat__route_pair_PE -> RS,cat,route_pair_PE -> RS,float64
+397,cat__route_pair_PE -> SC,cat,route_pair_PE -> SC,float64
+398,cat__route_pair_PE -> SE,cat,route_pair_PE -> SE,float64
+399,cat__route_pair_PE -> SP,cat,route_pair_PE -> SP,float64
+400,cat__route_pair_PE -> TO,cat,route_pair_PE -> TO,float64
+401,cat__route_pair_PI -> MG,cat,route_pair_PI -> MG,float64
+402,cat__route_pair_PI -> PE,cat,route_pair_PI -> PE,float64
+403,cat__route_pair_PI -> PI,cat,route_pair_PI -> PI,float64
+404,cat__route_pair_PI -> PR,cat,route_pair_PI -> PR,float64
+405,cat__route_pair_PI -> SC,cat,route_pair_PI -> SC,float64
+406,cat__route_pair_PI -> SP,cat,route_pair_PI -> SP,float64
+407,cat__route_pair_PR -> AC,cat,route_pair_PR -> AC,float64
+408,cat__route_pair_PR -> AL,cat,route_pair_PR -> AL,float64
+409,cat__route_pair_PR -> AM,cat,route_pair_PR -> AM,float64
+410,cat__route_pair_PR -> AP,cat,route_pair_PR -> AP,float64
+411,cat__route_pair_PR -> BA,cat,route_pair_PR -> BA,float64
+412,cat__route_pair_PR -> CE,cat,route_pair_PR -> CE,float64
+413,cat__route_pair_PR -> DF,cat,route_pair_PR -> DF,float64
+414,cat__route_pair_PR -> ES,cat,route_pair_PR -> ES,float64
+415,cat__route_pair_PR -> GO,cat,route_pair_PR -> GO,float64
+416,cat__route_pair_PR -> MA,cat,route_pair_PR -> MA,float64
+417,cat__route_pair_PR -> MG,cat,route_pair_PR -> MG,float64
+418,cat__route_pair_PR -> MS,cat,route_pair_PR -> MS,float64
+419,cat__route_pair_PR -> MT,cat,route_pair_PR -> MT,float64
+420,cat__route_pair_PR -> PA,cat,route_pair_PR -> PA,float64
+421,cat__route_pair_PR -> PB,cat,route_pair_PR -> PB,float64
+422,cat__route_pair_PR -> PE,cat,route_pair_PR -> PE,float64
+423,cat__route_pair_PR -> PI,cat,route_pair_PR -> PI,float64
+424,cat__route_pair_PR -> PR,cat,route_pair_PR -> PR,float64
+425,cat__route_pair_PR -> RJ,cat,route_pair_PR -> RJ,float64
+426,cat__route_pair_PR -> RN,cat,route_pair_PR -> RN,float64
+427,cat__route_pair_PR -> RO,cat,route_pair_PR -> RO,float64
+428,cat__route_pair_PR -> RR,cat,route_pair_PR -> RR,float64
+429,cat__route_pair_PR -> RS,cat,route_pair_PR -> RS,float64
+430,cat__route_pair_PR -> SC,cat,route_pair_PR -> SC,float64
+431,cat__route_pair_PR -> SE,cat,route_pair_PR -> SE,float64
+432,cat__route_pair_PR -> SP,cat,route_pair_PR -> SP,float64
+433,cat__route_pair_PR -> TO,cat,route_pair_PR -> TO,float64
+434,cat__route_pair_RJ -> AC,cat,route_pair_RJ -> AC,float64
+435,cat__route_pair_RJ -> AL,cat,route_pair_RJ -> AL,float64
+436,cat__route_pair_RJ -> AM,cat,route_pair_RJ -> AM,float64
+437,cat__route_pair_RJ -> AP,cat,route_pair_RJ -> AP,float64
+438,cat__route_pair_RJ -> BA,cat,route_pair_RJ -> BA,float64
+439,cat__route_pair_RJ -> CE,cat,route_pair_RJ -> CE,float64
+440,cat__route_pair_RJ -> DF,cat,route_pair_RJ -> DF,float64
+441,cat__route_pair_RJ -> ES,cat,route_pair_RJ -> ES,float64
+442,cat__route_pair_RJ -> GO,cat,route_pair_RJ -> GO,float64
+443,cat__route_pair_RJ -> MA,cat,route_pair_RJ -> MA,float64
+444,cat__route_pair_RJ -> MG,cat,route_pair_RJ -> MG,float64
+445,cat__route_pair_RJ -> MS,cat,route_pair_RJ -> MS,float64
+446,cat__route_pair_RJ -> MT,cat,route_pair_RJ -> MT,float64
+447,cat__route_pair_RJ -> PA,cat,route_pair_RJ -> PA,float64
+448,cat__route_pair_RJ -> PB,cat,route_pair_RJ -> PB,float64
+449,cat__route_pair_RJ -> PE,cat,route_pair_RJ -> PE,float64
+450,cat__route_pair_RJ -> PI,cat,route_pair_RJ -> PI,float64
+451,cat__route_pair_RJ -> PR,cat,route_pair_RJ -> PR,float64
+452,cat__route_pair_RJ -> RJ,cat,route_pair_RJ -> RJ,float64
+453,cat__route_pair_RJ -> RN,cat,route_pair_RJ -> RN,float64
+454,cat__route_pair_RJ -> RO,cat,route_pair_RJ -> RO,float64
+455,cat__route_pair_RJ -> RS,cat,route_pair_RJ -> RS,float64
+456,cat__route_pair_RJ -> SC,cat,route_pair_RJ -> SC,float64
+457,cat__route_pair_RJ -> SE,cat,route_pair_RJ -> SE,float64
+458,cat__route_pair_RJ -> SP,cat,route_pair_RJ -> SP,float64
+459,cat__route_pair_RJ -> TO,cat,route_pair_RJ -> TO,float64
+460,cat__route_pair_RN -> AL,cat,route_pair_RN -> AL,float64
+461,cat__route_pair_RN -> BA,cat,route_pair_RN -> BA,float64
+462,cat__route_pair_RN -> CE,cat,route_pair_RN -> CE,float64
+463,cat__route_pair_RN -> PA,cat,route_pair_RN -> PA,float64
+464,cat__route_pair_RN -> PB,cat,route_pair_RN -> PB,float64
+465,cat__route_pair_RN -> PR,cat,route_pair_RN -> PR,float64
+466,cat__route_pair_RN -> RJ,cat,route_pair_RN -> RJ,float64
+467,cat__route_pair_RN -> RN,cat,route_pair_RN -> RN,float64
+468,cat__route_pair_RN -> RS,cat,route_pair_RN -> RS,float64
+469,cat__route_pair_RN -> SC,cat,route_pair_RN -> SC,float64
+470,cat__route_pair_RN -> SP,cat,route_pair_RN -> SP,float64
+471,cat__route_pair_RO -> BA,cat,route_pair_RO -> BA,float64
+472,cat__route_pair_RO -> ES,cat,route_pair_RO -> ES,float64
+473,cat__route_pair_RO -> PR,cat,route_pair_RO -> PR,float64
+474,cat__route_pair_RO -> RJ,cat,route_pair_RO -> RJ,float64
+475,cat__route_pair_RO -> RS,cat,route_pair_RO -> RS,float64
+476,cat__route_pair_RO -> SE,cat,route_pair_RO -> SE,float64
+477,cat__route_pair_RO -> SP,cat,route_pair_RO -> SP,float64
+478,cat__route_pair_RS -> AC,cat,route_pair_RS -> AC,float64
+479,cat__route_pair_RS -> AL,cat,route_pair_RS -> AL,float64
+480,cat__route_pair_RS -> AM,cat,route_pair_RS -> AM,float64
+481,cat__route_pair_RS -> AP,cat,route_pair_RS -> AP,float64
+482,cat__route_pair_RS -> BA,cat,route_pair_RS -> BA,float64
+483,cat__route_pair_RS -> CE,cat,route_pair_RS -> CE,float64
+484,cat__route_pair_RS -> DF,cat,route_pair_RS -> DF,float64
+485,cat__route_pair_RS -> ES,cat,route_pair_RS -> ES,float64
+486,cat__route_pair_RS -> GO,cat,route_pair_RS -> GO,float64
+487,cat__route_pair_RS -> MA,cat,route_pair_RS -> MA,float64
+488,cat__route_pair_RS -> MG,cat,route_pair_RS -> MG,float64
+489,cat__route_pair_RS -> MS,cat,route_pair_RS -> MS,float64
+490,cat__route_pair_RS -> MT,cat,route_pair_RS -> MT,float64
+491,cat__route_pair_RS -> PA,cat,route_pair_RS -> PA,float64
+492,cat__route_pair_RS -> PB,cat,route_pair_RS -> PB,float64
+493,cat__route_pair_RS -> PE,cat,route_pair_RS -> PE,float64
+494,cat__route_pair_RS -> PI,cat,route_pair_RS -> PI,float64
+495,cat__route_pair_RS -> PR,cat,route_pair_RS -> PR,float64
+496,cat__route_pair_RS -> RJ,cat,route_pair_RS -> RJ,float64
+497,cat__route_pair_RS -> RN,cat,route_pair_RS -> RN,float64
+498,cat__route_pair_RS -> RO,cat,route_pair_RS -> RO,float64
+499,cat__route_pair_RS -> RS,cat,route_pair_RS -> RS,float64
+500,cat__route_pair_RS -> SC,cat,route_pair_RS -> SC,float64
+501,cat__route_pair_RS -> SE,cat,route_pair_RS -> SE,float64
+502,cat__route_pair_RS -> SP,cat,route_pair_RS -> SP,float64
+503,cat__route_pair_RS -> TO,cat,route_pair_RS -> TO,float64
+504,cat__route_pair_SC -> AC,cat,route_pair_SC -> AC,float64
+505,cat__route_pair_SC -> AL,cat,route_pair_SC -> AL,float64
+506,cat__route_pair_SC -> AM,cat,route_pair_SC -> AM,float64
+507,cat__route_pair_SC -> AP,cat,route_pair_SC -> AP,float64
+508,cat__route_pair_SC -> BA,cat,route_pair_SC -> BA,float64
+509,cat__route_pair_SC -> CE,cat,route_pair_SC -> CE,float64
+510,cat__route_pair_SC -> DF,cat,route_pair_SC -> DF,float64
+511,cat__route_pair_SC -> ES,cat,route_pair_SC -> ES,float64
+512,cat__route_pair_SC -> GO,cat,route_pair_SC -> GO,float64
+513,cat__route_pair_SC -> MA,cat,route_pair_SC -> MA,float64
+514,cat__route_pair_SC -> MG,cat,route_pair_SC -> MG,float64
+515,cat__route_pair_SC -> MS,cat,route_pair_SC -> MS,float64
+516,cat__route_pair_SC -> MT,cat,route_pair_SC -> MT,float64
+517,cat__route_pair_SC -> PA,cat,route_pair_SC -> PA,float64
+518,cat__route_pair_SC -> PB,cat,route_pair_SC -> PB,float64
+519,cat__route_pair_SC -> PE,cat,route_pair_SC -> PE,float64
+520,cat__route_pair_SC -> PI,cat,route_pair_SC -> PI,float64
+521,cat__route_pair_SC -> PR,cat,route_pair_SC -> PR,float64
+522,cat__route_pair_SC -> RJ,cat,route_pair_SC -> RJ,float64
+523,cat__route_pair_SC -> RN,cat,route_pair_SC -> RN,float64
+524,cat__route_pair_SC -> RO,cat,route_pair_SC -> RO,float64
+525,cat__route_pair_SC -> RS,cat,route_pair_SC -> RS,float64
+526,cat__route_pair_SC -> SC,cat,route_pair_SC -> SC,float64
+527,cat__route_pair_SC -> SE,cat,route_pair_SC -> SE,float64
+528,cat__route_pair_SC -> SP,cat,route_pair_SC -> SP,float64
+529,cat__route_pair_SC -> TO,cat,route_pair_SC -> TO,float64
+530,cat__route_pair_SE -> GO,cat,route_pair_SE -> GO,float64
+531,cat__route_pair_SE -> PA,cat,route_pair_SE -> PA,float64
+532,cat__route_pair_SE -> PE,cat,route_pair_SE -> PE,float64
+533,cat__route_pair_SE -> PR,cat,route_pair_SE -> PR,float64
+534,cat__route_pair_SE -> RJ,cat,route_pair_SE -> RJ,float64
+535,cat__route_pair_SE -> SP,cat,route_pair_SE -> SP,float64
+536,cat__route_pair_SP -> AC,cat,route_pair_SP -> AC,float64
+537,cat__route_pair_SP -> AL,cat,route_pair_SP -> AL,float64
+538,cat__route_pair_SP -> AM,cat,route_pair_SP -> AM,float64
+539,cat__route_pair_SP -> AP,cat,route_pair_SP -> AP,float64
+540,cat__route_pair_SP -> BA,cat,route_pair_SP -> BA,float64
+541,cat__route_pair_SP -> CE,cat,route_pair_SP -> CE,float64
+542,cat__route_pair_SP -> DF,cat,route_pair_SP -> DF,float64
+543,cat__route_pair_SP -> ES,cat,route_pair_SP -> ES,float64
+544,cat__route_pair_SP -> GO,cat,route_pair_SP -> GO,float64
+545,cat__route_pair_SP -> MA,cat,route_pair_SP -> MA,float64
+546,cat__route_pair_SP -> MG,cat,route_pair_SP -> MG,float64
+547,cat__route_pair_SP -> MS,cat,route_pair_SP -> MS,float64
+548,cat__route_pair_SP -> MT,cat,route_pair_SP -> MT,float64
+549,cat__route_pair_SP -> PA,cat,route_pair_SP -> PA,float64
+550,cat__route_pair_SP -> PB,cat,route_pair_SP -> PB,float64
+551,cat__route_pair_SP -> PE,cat,route_pair_SP -> PE,float64
+552,cat__route_pair_SP -> PI,cat,route_pair_SP -> PI,float64
+553,cat__route_pair_SP -> PR,cat,route_pair_SP -> PR,float64
+554,cat__route_pair_SP -> RJ,cat,route_pair_SP -> RJ,float64
+555,cat__route_pair_SP -> RN,cat,route_pair_SP -> RN,float64
+556,cat__route_pair_SP -> RO,cat,route_pair_SP -> RO,float64
+557,cat__route_pair_SP -> RR,cat,route_pair_SP -> RR,float64
+558,cat__route_pair_SP -> RS,cat,route_pair_SP -> RS,float64
+559,cat__route_pair_SP -> SC,cat,route_pair_SP -> SC,float64
+560,cat__route_pair_SP -> SE,cat,route_pair_SP -> SE,float64
+561,cat__route_pair_SP -> SP,cat,route_pair_SP -> SP,float64
+562,cat__route_pair_SP -> TO,cat,route_pair_SP -> TO,float64

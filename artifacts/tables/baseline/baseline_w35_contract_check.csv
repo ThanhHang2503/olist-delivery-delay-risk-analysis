@@ -1,0 +1,4 @@
+Check_Name,Expected,Observed,Status
+Payload_To_Feature_Set_A_66_Columns,66 base features + order_id,"66 features built ((1, 67))",PASS
+Reloaded_Baseline_Model_Inference_Parity,0.135745523031,0.135745523031 (abs_diff=0.00e+00),PASS
+Forbidden_PostEvent_Field_Rejected,ValueError raised on is_late,Rejected=True,PASS

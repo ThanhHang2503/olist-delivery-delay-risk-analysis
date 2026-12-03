@@ -1,0 +1,27 @@
+Model_ID,Parameter,Candidate_Values,Cardinality,Note
+dummy_classifier,strategy,"['prior', 'most_frequent']",2,Proposed space ONLY — no best value selected in TASK 05
+logistic_regression,C,"[0.01, 0.1, 1.0, 10.0]",4,Proposed space ONLY — no best value selected in TASK 05
+logistic_regression,solver,"['lbfgs', 'saga']",2,Proposed space ONLY — no best value selected in TASK 05
+logistic_regression,class_weight,"[None, 'balanced']",2,Proposed space ONLY — no best value selected in TASK 05
+decision_tree,criterion,"['gini', 'entropy']",2,Proposed space ONLY — no best value selected in TASK 05
+decision_tree,max_depth,"[4, 6, 8, 12, None]",5,Proposed space ONLY — no best value selected in TASK 05
+decision_tree,min_samples_split,"[10, 50, 100]",3,Proposed space ONLY — no best value selected in TASK 05
+decision_tree,min_samples_leaf,"[5, 20, 50]",3,Proposed space ONLY — no best value selected in TASK 05
+decision_tree,ccp_alpha,"[0.0, 0.0005, 0.001]",3,Proposed space ONLY — no best value selected in TASK 05
+decision_tree,class_weight,"[None, 'balanced']",2,Proposed space ONLY — no best value selected in TASK 05
+random_forest,n_estimators,"[150, 300]",2,Proposed space ONLY — no best value selected in TASK 05
+random_forest,max_depth,"[8, 12, 16, None]",4,Proposed space ONLY — no best value selected in TASK 05
+random_forest,min_samples_split,"[10, 30]",2,Proposed space ONLY — no best value selected in TASK 05
+random_forest,min_samples_leaf,"[5, 20]",2,Proposed space ONLY — no best value selected in TASK 05
+random_forest,max_features,"['sqrt', 0.2]",2,Proposed space ONLY — no best value selected in TASK 05
+random_forest,class_weight,"[None, 'balanced', 'balanced_subsample']",3,Proposed space ONLY — no best value selected in TASK 05
+lightgbm,n_estimators,"[200, 400]",2,Proposed space ONLY — no best value selected in TASK 05
+lightgbm,learning_rate,"[0.03, 0.05, 0.1]",3,Proposed space ONLY — no best value selected in TASK 05
+lightgbm,num_leaves,"[31, 63, 127]",3,Proposed space ONLY — no best value selected in TASK 05
+lightgbm,max_depth,"[-1, 6, 10]",3,Proposed space ONLY — no best value selected in TASK 05
+lightgbm,min_child_samples,"[20, 50, 100]",3,Proposed space ONLY — no best value selected in TASK 05
+lightgbm,subsample,"[0.8, 1.0]",2,Proposed space ONLY — no best value selected in TASK 05
+lightgbm,colsample_bytree,"[0.8, 1.0]",2,Proposed space ONLY — no best value selected in TASK 05
+lightgbm,reg_alpha,"[0.0, 0.1, 1.0]",3,Proposed space ONLY — no best value selected in TASK 05
+lightgbm,reg_lambda,"[0.0, 1.0, 5.0]",3,Proposed space ONLY — no best value selected in TASK 05
+lightgbm,class_weight,"[None, 'balanced']",2,Proposed space ONLY — no best value selected in TASK 05

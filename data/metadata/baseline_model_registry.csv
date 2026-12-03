@@ -1,0 +1,2 @@
+Model_ID,Model_Name,Strategy,Random_Seed,Artifact_Path,Artifact_SHA256,Train_Rows,Train_Prior,Val_Rows,Val_AP,Val_ROC_AUC,Val_Brier,Val_F1_Ref050,Val_OptF1_Threshold,Val_F1_OptF1,Status
+dummy_prior,Dummy Classifier (Prior),prior,42,models/baseline/dummy_prior.joblib,e248bd347c17382b4b0b3164a951bde43092544cb6bc0a67ba220262d187f14c,62654,0.135745523031251,11560,0.10899653979238755,0.5,0.09783180220998702,0.0,0.135745523031251,0.19656786271450857,COMPLETED

@@ -1,0 +1,39 @@
+contract_version: '1.0'
+prediction_objective: Estimate risk of customer submitting low review (review_score
+  <= 2) after order delivery, based strictly on facts observable at T1.
+prediction_timestamp: order_approved_at (T1)
+business_event: Order confirmed / approved for seller fulfillment
+target_definition:
+  column: target_low_review
+  positive: review_score in [1, 2]
+  negative: review_score in [3, 4, 5]
+  proxy_note: NOT physical return
+target_availability: selected_review_answer_timestamp (strictly > T1)
+eligible_prediction_population: Orders confirmed at T1 (order_approved_at >= order_purchase_timestamp)
+  prior to carrier handoff and customer delivery
+training_population: Delivered orders with valid review (1-5), valid T1, label_available_at
+  > T1, not delivered <= T1, and not carrier-handed <= T1
+exclusion_rules:
+- Non-delivered orders (no observed delivery completion outcome)
+- Missing or invalid review_score
+- Missing order_approved_at or T1 < T0
+- label_available_at <= T1 (target observed before cutoff)
+- order_delivered_customer_date <= T1 (already delivered before cutoff)
+- order_delivered_carrier_date <= T1 (already handed to carrier before cutoff)
+allowed_feature_availability:
+- ALLOWED_AT_T1
+- ALLOWED_WITH_CONDITIONS
+- HISTORICAL_ASOF_ONLY
+forbidden_information:
+- EXCLUDED_TARGET_LEAKAGE
+- EXCLUDED_POST_EVENT
+- EXCLUDED_IDENTIFIER
+- GLOBAL_DATASET_AGGREGATION
+historical_data_requirements: Source_Event_Available_At < Prediction_Timestamp AND
+  Source_Order_ID != Current_Order_ID
+inference_limitations:
+- Model trained only on eventually-delivered & reviewed orders; not validated on canceled
+  or unreviewed orders.
+- Static Olist product/item/payment snapshots lack historical mutation logs and are
+  assumed fixed at T1.
+- Olist historical lookup ends in 2018 and cannot reflect live post-2018 seller operations.

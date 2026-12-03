@@ -1,0 +1,78 @@
+Column_Name,Status,Leakage_Risk,Reason
+order_id,EXCLUDED_IDENTIFIER,IDENTIFIER,"Định danh bản ghi/thực thể; chỉ dùng JOIN/GroupBy/Historical Lookup, cấm đưa trực tiếp vào feature matrix."
+customer_id,EXCLUDED_IDENTIFIER,IDENTIFIER,"Định danh bản ghi/thực thể; chỉ dùng JOIN/GroupBy/Historical Lookup, cấm đưa trực tiếp vào feature matrix."
+order_status,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+order_purchase_timestamp,BUSINESS_ANALYSIS_ONLY,NONE,"Trục thời gian đặt hàng T0; giữ làm metadata chia tập, không đưa trực tiếp datetime thô vào model"
+order_approved_at,BUSINESS_ANALYSIS_ONLY,NONE,"Mốc cắt dự đoán T1; dùng tính approval_time_hours & remaining_promised_time, không đưa timestamp thô vào X"
+order_delivered_carrier_date,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+order_delivered_customer_date,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+order_estimated_delivery_date,BUSINESS_ANALYSIS_ONLY,NONE,Ngày giao dự kiến công bố lúc đặt hàng; dùng tính remaining_promised_delivery_time_at_t1_days
+order_status_raw,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+customer_unique_id,EXCLUDED_IDENTIFIER,IDENTIFIER,"Định danh bản ghi/thực thể; chỉ dùng JOIN/GroupBy/Historical Lookup, cấm đưa trực tiếp vào feature matrix."
+customer_zip_code_prefix,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,"High-cardinality ZIP; giữ cho phân tích/hậu cần, tránh overfit ở baseline"
+customer_city,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Chuỗi gốc chưa chuẩn hóa; dùng customer_city_clean cho Dashboard
+customer_state,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Chuỗi gốc; dùng customer_state_clean
+customer_city_clean,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,"Cardinality >4,000; phục vụ Dashboard (DEC-013) & chỉ cân nhắc encoding cẩn thận nếu dùng"
+customer_lat,EXCLUDED_REDUNDANT,LOW_OR_DRIFT,Tọa độ thô dễ gây spatial overfit; đã tóm tắt qua khoảng cách Haversine
+customer_lng,EXCLUDED_REDUNDANT,LOW_OR_DRIFT,Tọa độ thô dễ gây spatial overfit; đã tóm tắt qua khoảng cách Haversine
+customer_geo_quality_flag,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Trùng thông tin với customer_has_valid_geo & customer_geo_high_dispersion
+n_distinct_raw_categories,EXCLUDED_REDUNDANT,LOW_OR_DRIFT,Trùng khái niệm với n_distinct_categories
+min_shipping_limit_date,REQUIRES_VERIFICATION,UNVERIFIED_TIMING,116 đơn có min_shipping_limit_date < order_approved_at; không đủ chứng cứ thời điểm thiết lập tại T1
+max_shipping_limit_date,REQUIRES_VERIFICATION,UNVERIFIED_TIMING,Không đủ chứng cứ thời điểm thiết lập so với T1
+is_multi_raw_category,EXCLUDED_REDUNDANT,LOW_OR_DRIFT,Trùng khái niệm với is_multi_category
+primary_order_item_id,EXCLUDED_IDENTIFIER,IDENTIFIER,"Định danh bản ghi/thực thể; chỉ dùng JOIN/GroupBy/Historical Lookup, cấm đưa trực tiếp vào feature matrix."
+primary_product_id,EXCLUDED_IDENTIFIER,IDENTIFIER,"Định danh bản ghi/thực thể; chỉ dùng JOIN/GroupBy/Historical Lookup, cấm đưa trực tiếp vào feature matrix."
+primary_seller_id,EXCLUDED_IDENTIFIER,IDENTIFIER,"Định danh bản ghi/thực thể; chỉ dùng JOIN/GroupBy/Historical Lookup, cấm đưa trực tiếp vào feature matrix."
+primary_category_original,EXCLUDED_REDUNDANT,LOW_OR_DRIFT,Tiếng Bồ Đào Nha; trùng với primary_category_english
+primary_seller_city,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Cardinality cao; phục vụ Dashboard & phân tích địa lý
+zero_payment_value_count,REQUIRES_VERIFICATION,UNVERIFIED_TIMING,Hiếm (9 đơn) & nhạy cảm với trạng thái giao dịch
+zero_installment_count,REQUIRES_VERIFICATION,UNVERIFIED_TIMING,Hiếm & phụ thuộc lỗi log trả góp
+review_count,EXCLUDED_TARGET_LEAKAGE,CRITICAL_TARGET_LEAKAGE,Phát sinh cùng hoặc sau review; rò rỉ trực tiếp target_low_review.
+has_multi_review,EXCLUDED_TARGET_LEAKAGE,CRITICAL_TARGET_LEAKAGE,Phát sinh cùng hoặc sau review; rò rỉ trực tiếp target_low_review.
+has_review_score_conflict,EXCLUDED_TARGET_LEAKAGE,CRITICAL_TARGET_LEAKAGE,Phát sinh cùng hoặc sau review; rò rỉ trực tiếp target_low_review.
+has_review_binary_conflict,EXCLUDED_TARGET_LEAKAGE,CRITICAL_TARGET_LEAKAGE,Phát sinh cùng hoặc sau review; rò rỉ trực tiếp target_low_review.
+review_time_tie_or_missing_flag,EXCLUDED_TARGET_LEAKAGE,CRITICAL_TARGET_LEAKAGE,Phát sinh cùng hoặc sau review; rò rỉ trực tiếp target_low_review.
+selected_review_id,EXCLUDED_IDENTIFIER,IDENTIFIER,"Định danh bản ghi/thực thể; chỉ dùng JOIN/GroupBy/Historical Lookup, cấm đưa trực tiếp vào feature matrix."
+selected_review_score,EXCLUDED_TARGET_LEAKAGE,CRITICAL_TARGET_LEAKAGE,Phát sinh cùng hoặc sau review; rò rỉ trực tiếp target_low_review.
+selected_review_creation_date,EXCLUDED_TARGET_LEAKAGE,CRITICAL_TARGET_LEAKAGE,Phát sinh cùng hoặc sau review; rò rỉ trực tiếp target_low_review.
+selected_review_answer_timestamp,EXCLUDED_TARGET_LEAKAGE,CRITICAL_TARGET_LEAKAGE,Phát sinh cùng hoặc sau review; rò rỉ trực tiếp target_low_review.
+has_review_comment,EXCLUDED_TARGET_LEAKAGE,CRITICAL_TARGET_LEAKAGE,Phát sinh cùng hoặc sau review; rò rỉ trực tiếp target_low_review.
+review_score,EXCLUDED_TARGET_LEAKAGE,CRITICAL_TARGET_LEAKAGE,Phát sinh cùng hoặc sau review; rò rỉ trực tiếp target_low_review.
+has_items,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Hằng số (=True) trên quần thể delivered có T1
+has_payment_record,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Gần hằng số (chỉ 1 đơn toàn dataset thiếu payment)
+has_review,EXCLUDED_TARGET_LEAKAGE,CRITICAL_TARGET_LEAKAGE,Phát sinh cùng hoặc sau review; rò rỉ trực tiếp target_low_review.
+order_items_total_amount,REQUIRES_VERIFICATION,UNVERIFIED_TIMING,Trùng tổng giá + freight; dư thừa cấu trúc
+payment_vs_order_value_diff,REQUIRES_VERIFICATION,UNVERIFIED_TIMING,Chênh lệch tổng thanh toán vs item; cần kiểm tra ngoại lệ hủy/điều chỉnh sau duyệt
+is_delivered,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+is_canceled,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+has_actual_delivery_date,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+has_estimated_delivery_date,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Hằng số (=True)
+has_delivery_date_pair,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+delivery_delay_days,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+is_late,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+late_days,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+early_days,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+approval_before_purchase,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Hằng số (=False) trên mọi đơn hợp lệ
+carrier_before_approval,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+carrier_before_purchase,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+delivery_before_carrier,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+delivery_before_purchase,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+estimated_before_purchase,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Hằng số (=False) trên toàn bộ dataset
+shipping_limit_anomaly,REQUIRES_VERIFICATION,UNVERIFIED_TIMING,Cờ phát sinh từ shipping_limit_date chưa xác minh tại T1
+invalid_approval_duration,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Hằng số (=False) trên mọi đơn hợp lệ
+invalid_processing_duration,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+invalid_transit_duration,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+invalid_total_delivery_duration,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+processing_time_hours,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+transit_time_hours,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+total_delivery_time_hours,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+eligible_for_delivery_kpi,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+eligible_for_processing_kpi,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+eligible_for_transit_kpi,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+eligible_for_post_delivery_review_analysis,EXCLUDED_POST_EVENT,CRITICAL_FUTURE_LEAKAGE,Sự kiện giao vận hoặc trạng thái cuối chỉ biết sau T1; cấm tuyệt đối.
+purchase_year,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Không đưa năm tuyệt đối làm feature để tránh model ghi nhớ năm trên temporal split
+purchase_year_month,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Chỉ dùng cho EDA/Temporal Split/Dashboard
+purchase_quarter,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Chỉ dùng tổng hợp theo quý (EDA/Dashboard)
+is_stable_analysis_period,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Cờ cửa sổ Dashboard mặc định (2017-01..2018-08) — không dùng lọc mô hình
+boundary_period_flag,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Cờ tháng biên EDA
+low_sample_period_flag,BUSINESS_ANALYSIS_ONLY,LOW_OR_DRIFT,Cờ tháng ít mẫu DEC-012

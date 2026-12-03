@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-03T18:28:07.031922",
+  "elapsed_seconds": 69.017,
+  "peak_memory_mb": 573.85,
+  "input_summary": {
+    "raw_files_verified": 9,
+    "raw_sha256_all_match": true,
+    "interim_files_verified": 12,
+    "interim_sha256_all_match": true,
+    "clean_orders_rows": 99441,
+    "clean_orders_cols": 126,
+    "unique_order_ids": 99441,
+    "order_items_rows": 112650,
+    "delivered_orders": 96478,
+    "canceled_orders": 625,
+    "missing_review_orders": 768,
+    "reviewed_orders": 98673,
+    "low_review_orders": 14495,
+    "eligible_delivery_kpi_orders": 96447,
+    "late_orders_in_kpi": 6534,
+    "late_rate_in_kpi_pct": 6.7747,
+    "clean_orders_sha256": "4736cc5f164d8ed159795b3ef7ce36a511cfb48b2361e9229510bf62d2a7cb36"
+  },
+  "model_eligible_orders": 94472,
+  "feature_set_a_cols": 66,
+  "feature_set_b_cols": 93,
+  "target_positive_count": 12140,
+  "target_positive_rate": 0.128504,
+  "processed_files": 6,
+  "figures_generated": 4
+}

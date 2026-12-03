@@ -1,0 +1,10 @@
+Relationship,Observed_Cardinality,Row_Multiplication_Risk,Unmatched_Source_Rows,Source_Null_Keys,Action_Required_In_TASK_02
+Orders -> Customers,1:1 (customer_id duy nhất mỗi đơn),LOW (1:1),0,0,LEFT JOIN trực tiếp từ orders sang customers trên customer_id (validate='one_to_one').
+Order Items -> Orders,N:1 (nhiều mặt hàng thuộc 1 đơn),HIGH nếu JOIN thô vào orders,0,0,Tổng hợp order_items theo order_id (kèm seller/product info) trước khi LEFT JOIN vào orders (validate='one_to_one').
+Order Items -> Products,N:1,LOW (N:1 từ items),0,0,LEFT JOIN products vào order_items (validate='many_to_one') trước khi tổng hợp cấp order_id.
+Order Items -> Sellers,N:1,LOW (N:1 từ items),0,0,LEFT JOIN sellers vào order_items (validate='many_to_one') trước khi tổng hợp cấp order_id.
+Payments -> Orders,N:1 (nhiều giao dịch thanh toán mỗi đơn),HIGH nếu JOIN thô vào orders,0,0,Tổng hợp payments theo order_id trước khi LEFT JOIN vào orders (validate='one_to_one').
+Reviews -> Orders,N:1 (có đơn có >1 bản ghi review),MEDIUM-HIGH nếu JOIN thô vào orders,0,0,Chuẩn hóa/khử trùng reviews về tối đa 1 bản ghi đại diện mỗi order_id trước khi LEFT JOIN.
+Customers -> Geolocation,N:M (1 ZIP có rất nhiều tọa độ),CRITICAL (nhân bản hàng triệu dòng nếu JOIN thô),278,0,Tổng hợp geolocation về 1 tọa độ đại diện (median lat/lng sau lọc ngoài Brazil) theo ZIP prefix trước khi LEFT JOIN.
+Sellers -> Geolocation,N:M (1 ZIP có rất nhiều tọa độ),CRITICAL (nhân bản bùng nổ nếu JOIN thô),7,0,Dùng bảng geolocation đã tổng hợp theo ZIP prefix để LEFT JOIN (validate='many_to_one').
+Products -> Category Translation,N:1 (một số danh mục/giá trị thiếu không có bản dịch),LOW (N:1),13,610,LEFT JOIN translation vào products; giữ nhãn gốc hoặc 'unknown' cho danh mục thiếu bản dịch.

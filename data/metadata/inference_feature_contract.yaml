@@ -1,0 +1,94 @@
+contract_version: '1.0'
+prediction_cutoff: T1 (order_approved_at)
+supported_feature_sets:
+- Feature_Set_A (Base T1)
+- Feature_Set_B (Base T1 + PIT Seller/Route History)
+user_provided_raw_inputs:
+- field: order_purchase_timestamp
+  type: datetime
+  unit: ISO timestamp
+  required: true
+- field: order_approved_at
+  type: datetime
+  unit: ISO timestamp
+  required: true
+- field: order_estimated_delivery_date
+  type: datetime
+  unit: Date
+  required: true
+- field: customer_state_clean
+  type: string
+  unit: 2-letter BR state
+  required: true
+- field: primary_seller_state
+  type: string
+  unit: 2-letter BR state
+  required: true
+- field: primary_seller_id
+  type: string
+  unit: UUID
+  required: false
+  note: Needed only for Feature Set B lookup; cold-start handled if unseen
+- field: n_items
+  type: int
+  unit: count >= 1
+  required: true
+- field: total_price
+  type: float
+  unit: BRL >= 0
+  required: true
+- field: total_freight
+  type: float
+  unit: BRL >= 0
+  required: true
+- field: total_product_weight_g
+  type: float
+  unit: grams >= 0
+  required: false
+- field: total_product_volume_cm3
+  type: float
+  unit: cm3 >= 0
+  required: false
+- field: primary_category_english
+  type: string
+  unit: category name
+  required: false
+- field: primary_payment_type
+  type: string
+  unit: credit_card/boleto/voucher/debit_card
+  required: false
+- field: primary_seller_distance_km
+  type: float
+  unit: km >= 0
+  required: false
+system_derived_features:
+- approval_time_hours
+- remaining_promised_delivery_time_at_t1_days
+- cyclical calendar features (sin/cos)
+- freight_ratio
+- freight_per_item
+- value_per_item
+- freight_per_kg
+- weight_per_item
+- volume_per_item
+- distance_x_weight_kg
+- distance_x_freight
+- promised_days_per_100km
+- is_interstate_route
+- route_pair
+historical_lookup_contract:
+  engine: src.feature_engineering.point_in_time.compute_single_order_historical_features
+  rule: Available_At < query prediction_timestamp AND Order_ID != query order_id
+  cold_start_behavior: hist_count=0, hist_late_rate=NaN, cold_start_flag=1
+  data_freshness_limitation: Olist dataset ends Oct 2018; prospective live post-2018
+    inference reflects retrospective Olist patterns or user-supplied demo scenarios,
+    not current seller SLAs.
+forbidden_inputs_at_inference:
+- order_status
+- order_delivered_carrier_date
+- order_delivered_customer_date
+- delivery_delay_days
+- is_late
+- processing_time_hours
+- transit_time_hours
+- review_score

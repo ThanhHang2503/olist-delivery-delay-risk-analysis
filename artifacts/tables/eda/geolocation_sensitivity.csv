@@ -1,0 +1,3 @@
+Scope,Item_Count,Mean_Distance_Km,Median_Distance_Km,P90_Distance_Km,P95_Distance_Km,Spearman_Distance_vs_Freight,P_Freight,Spearman_Distance_vs_Transit_Hours,P_Transit,Median_Distance_Late_Items_Km,Median_Distance_OnTime_Items_Km
+Scope A: All items with valid distance,112095,596.6853,431.7103,1450.6162,2089.8457,0.632008,0.0,0.61518,0.0,529.082,425.249
+"Scope B: Excluding high-dispersion ZIPs (>0.5 deg, W10)",111379,595.7747,430.5058,1450.0271,2091.0533,0.632465,0.0,0.616114,0.0,528.2154,424.3593

@@ -1,0 +1,7 @@
+Fairness_Criterion,Feature_Set_A,Feature_Set_B,Match_Verified
+Shared Observation Population,"94,472","94,472",True
+Shared Outer Split Registry,SPLIT_T1_V1,SPLIT_T1_V1,True
+Shared 5-Fold Expanding CV,EXPANDING_5FOLD_V1,EXPANDING_5FOLD_V1,True
+Shared Base Feature Values (66 cols),Identical,Identical,True
+Cold-Start Orders Retained,All Retained,All Retained,True
+Prediction Cutoff & Target Alignment,T1 / target_low_review,T1 / target_low_review,True

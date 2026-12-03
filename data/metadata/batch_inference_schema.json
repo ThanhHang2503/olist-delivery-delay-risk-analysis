@@ -1,0 +1,65 @@
+{
+  "schema_version": "2.0",
+  "supported_batch_modes": [
+    {
+      "mode": "MULTI_TABLE_CSV_BUNDLE (Recommended for Exact Multi-Item/Multi-Payment Orders)",
+      "tables": [
+        "orders.csv",
+        "order_items.csv",
+        "order_payments.csv"
+      ],
+      "join_key": "order_id"
+    },
+    {
+      "mode": "SINGLE_CSV_PRE_AGGREGATED_ORDER_LEVEL",
+      "required_columns": [
+        "order_id",
+        "order_purchase_timestamp",
+        "order_approved_at",
+        "order_estimated_delivery_date",
+        "customer_state_clean",
+        "primary_seller_state",
+        "n_items",
+        "n_distinct_products",
+        "n_distinct_sellers",
+        "n_distinct_categories",
+        "total_price",
+        "total_freight",
+        "mean_item_price",
+        "min_item_price",
+        "max_item_price",
+        "primary_item_price"
+      ],
+      "optional_columns": [
+        "primary_seller_id",
+        "total_product_weight_g",
+        "max_product_weight_g",
+        "total_product_volume_cm3",
+        "max_product_volume_cm3",
+        "valid_weight_item_count",
+        "valid_volume_item_count",
+        "missing_weight_item_count",
+        "missing_volume_item_count",
+        "has_complete_weight",
+        "has_complete_volume",
+        "weight_coverage_rate",
+        "volume_coverage_rate",
+        "primary_category_english",
+        "total_payment_value",
+        "payment_count",
+        "n_distinct_payment_types",
+        "max_payment_installments",
+        "has_voucher",
+        "is_multi_payment_type",
+        "primary_payment_type",
+        "primary_seller_distance_km",
+        "min_seller_customer_distance_km",
+        "max_seller_customer_distance_km",
+        "mean_seller_customer_distance_km",
+        "customer_has_valid_geo",
+        "customer_geo_high_dispersion"
+      ],
+      "anti_fabrication_rule": "Never infer n_distinct_products=n_items or min/max_price=mean_price if omitted; leave missing for Train-fitted imputer unless explicitly supplied."
+    }
+  ]
+}

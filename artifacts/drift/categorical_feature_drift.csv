@@ -1,0 +1,16 @@
+Pair,Feature,Ref_Unique_Categories,Cmp_Unique_Categories,JS_Divergence,Ref_Missing_Rate,Cmp_Missing_Rate,Unseen_Category_Count,Unseen_Category_Order_Rate
+Train_to_Val,customer_state_clean,27,27,0.0035695707415084816,0.0,0.0,0,0.0
+Train_to_Val,primary_seller_state,22,18,0.005886942739415114,0.0,0.0,0,0.0
+Train_to_Val,route_pair,375,233,0.015074287274704435,0.0,0.0,14,0.0014705882352941176
+Train_to_Val,primary_category_english,73,70,0.020927823042815007,0.0,0.0,1,0.00017301038062283736
+Train_to_Val,primary_payment_type,5,4,0.0007786789915233033,0.0,0.0,0,0.0
+Train_to_Test,customer_state_clean,27,27,0.0024535897410655665,0.0,0.0,0,0.0
+Train_to_Test,primary_seller_state,22,19,0.004779236355040933,0.0,0.0,0,0.0
+Train_to_Test,route_pair,375,286,0.012655975650352692,0.0,0.0,21,0.0023992661068379085
+Train_to_Test,primary_category_english,73,68,0.0286932973821046,0.0,0.0,1,0.0007762331522122645
+Train_to_Test,primary_payment_type,5,4,0.005005219516281655,0.0,0.0,0,0.0
+Val_to_Test,customer_state_clean,27,27,0.0010337671426284792,0.0,0.0,0,0.0
+Val_to_Test,primary_seller_state,18,19,0.002797532232843182,0.0,0.0,1,0.0001411333004022299
+Val_to_Test,route_pair,233,286,0.010362751051041948,0.0,0.0,80,0.010302730929362782
+Val_to_Test,primary_category_english,70,68,0.0067993008910427494,0.0,0.0,2,0.00021169995060334485
+Val_to_Test,primary_payment_type,4,4,0.004155699417269866,0.0,0.0,0,0.0

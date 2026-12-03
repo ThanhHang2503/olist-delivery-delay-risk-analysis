@@ -1,0 +1,8 @@
+Metric,Count
+Total review records,99224
+Orders with >=1 review (selected),98673
+Orders with >1 review (has_multi_review),547
+Orders with score conflict (has_review_score_conflict),202
+Orders with binary target conflict <=2 vs >2 (has_review_binary_conflict),96
+Multi-review orders with timestamp ties broken by review_id,0
+"Selected orders with review_score <= 2 (descriptive only, not training target)",14495

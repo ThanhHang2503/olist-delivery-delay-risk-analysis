@@ -1,0 +1,10 @@
+model_id: decision_tree_b_before_tuning
+model_family: decision_tree
+feature_set: B
+training_stage: BEFORE_TUNING
+hyperparameters:
+  random_state: 42
+  class_weight: null
+weighting_mode: unweighted
+reference_threshold: 0.5
+optimized_threshold: 0.0

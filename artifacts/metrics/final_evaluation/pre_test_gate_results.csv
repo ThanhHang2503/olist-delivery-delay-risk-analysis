@@ -1,0 +1,8 @@
+Gate_Check_ID,Passed,Status,Notes
+G01_PREFLIGHT_W43_W49,True,PASS,All W43-W49 follow-ups PASS
+G02_MAIN_MODEL_SELECTION_DOC,True,PASS,Decision doc recorded pre-Test
+G03_MAIN_MODEL_SHA_MATCH,True,PASS,Byte-exact Main Model SHA-256 match
+G04_VAL_PARITY_LT_1E12,True,PASS,Max diff=1.6653345369377348e-16
+G05_ABLATION_LOCKED,True,PASS,A/B1/B2/B3 locked
+G06_PRE_TEST_REGISTRY_19,True,PASS,17 official states + 2 B1/B2 = 19 distinct pipelines
+G07_NO_PREMATURE_TEST_READ,True,PASS,0 prior AUTHORIZED_TEST_READ rows

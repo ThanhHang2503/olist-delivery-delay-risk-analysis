@@ -1,0 +1,4 @@
+Verification_Item,Exact_Match,Max_Abs_Diff,Status
+Bootstrap_Sampling_Plan_2000xD_Seed42_Exact_Replay,True,0.0,PASS
+Primary_CI95_Regeneration_From_Replicates,True,0.0,PASS
+Sample_Weight_vs_Explicit_Row_Replication,True,0.0,PASS

@@ -1,0 +1,12 @@
+{
+  "protocol_id": "EXP-PROP-02",
+  "sampling_unit": "prediction_date",
+  "sampling_scheme": "paired_day_cluster_bootstrap",
+  "n_replicates": 2000,
+  "random_seed": 42,
+  "confidence_level": 0.95,
+  "ci_method": "percentile",
+  "practical_threshold": 0.005,
+  "n_unique_prediction_days": 70,
+  "n_test_orders": 14171
+}

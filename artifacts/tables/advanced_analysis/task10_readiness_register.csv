@@ -1,0 +1,6 @@
+Item,Path,Status,For_Task,Contract_Rule
+Main_Model_Package,models/main_model/main_model.joblib,READY_LOCKED,TASK_10; TASK_11,Do NOT retrain or alter threshold 0.1547673640213468
+Test_Error_Population_14171,artifacts/error_analysis/main_model_test_error_population.parquet,READY_FROZEN,TASK_10; TASK_11,Use TP/FP/FN/TN cases for Local SHAP selection
+EXP02_Bootstrap_Summary,artifacts/experiments/exp_prop_02/bootstrap_ci_summary.csv,READY_VERIFIED,TASK_10; TASK_11,Keep confirmatory B3-A negative result transparent
+Error_Segment_Dashboard_Tables,artifacts/error_analysis/advanced/segment_error_metrics.csv,READY_DASHBOARD_SCHEMA,TASK_11,Display denominator flags & sample sizes
+Threshold_WhatIf_Simulation_Contract,artifacts/sensitivity/threshold_sensitivity_test.csv; artifacts/whatif/whatif_score_change_summary.csv,READY_SIMULATION_ONLY,TASK_11,Simulators MUST NEVER overwrite locked threshold or canonical predictions

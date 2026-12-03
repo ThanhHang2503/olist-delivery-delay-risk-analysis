@@ -1,0 +1,3 @@
+Feature_Set,Total_Feature_Columns,Blacklist_Overlap_Count,Target_Or_Review_Keyword_Count,Post_Delivery_Leakage_Keyword_Count,Audit_Status,Details
+Feature_Set_A,66,0,0,0,PASS,Zero forbidden/target/post-delivery columns
+Feature_Set_B,93,0,0,0,PASS,Zero forbidden/target/post-delivery columns

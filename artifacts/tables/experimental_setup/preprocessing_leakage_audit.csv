@@ -1,0 +1,11 @@
+Feature_Set,Column,Fitted_Imputer_Median,Exact_Eff_Train_Median,Eff_Val_Median,Matches_Train_Only,Status
+A,purchase_month,6.0,6.0,5.0,True,PASS
+A,purchase_day_of_week,3.0,3.0,3.0,True,PASS
+A,purchase_hour,15.0,15.0,15.0,True,PASS
+A,approved_hour,13.0,13.0,14.0,True,PASS
+A,approved_day_of_week,3.0,3.0,2.0,True,PASS
+B,purchase_month,6.0,6.0,5.0,True,PASS
+B,purchase_day_of_week,3.0,3.0,3.0,True,PASS
+B,purchase_hour,15.0,15.0,15.0,True,PASS
+B,approved_hour,13.0,13.0,14.0,True,PASS
+B,approved_day_of_week,3.0,3.0,2.0,True,PASS

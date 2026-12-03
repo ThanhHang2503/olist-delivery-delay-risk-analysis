@@ -1,0 +1,5 @@
+Model_ID,Feature_Set,Training_Stage,Candidate_ID,Outer_N_Iter,Outer_Converged,Outer_Convergence_Warnings,Best_Config_CV_Folds,Best_Config_CV_Warnings,Action_Taken
+logistic_regression_a_before_tuning,A,BEFORE_TUNING,REF_LOGISTIC_A,1000.0,False,1,5,-1,DOCUMENTED_PRESERVED_NO_RETRAIN (DEC-037/W45)
+logistic_regression_b_before_tuning,B,BEFORE_TUNING,REF_LOGISTIC_B,1000.0,False,1,5,-1,DOCUMENTED_PRESERVED_NO_RETRAIN (DEC-037/W45)
+logistic_regression_a_after_tuning,A,AFTER_TUNING,LOGI_A_01_1e030c,920.0,True,0,5,0,DOCUMENTED_PRESERVED_NO_RETRAIN (DEC-037/W45)
+logistic_regression_b_after_tuning,B,AFTER_TUNING,LOGI_B_01_1e030c,1000.0,False,1,5,0,DOCUMENTED_PRESERVED_NO_RETRAIN (DEC-037/W45)

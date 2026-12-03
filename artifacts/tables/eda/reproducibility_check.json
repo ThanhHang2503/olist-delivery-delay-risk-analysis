@@ -1,0 +1,11 @@
+{
+  "run1_sec": 220.934,
+  "run2_sec": 191.524,
+  "run1_mem_mb": 904.98,
+  "run2_mem_mb": 903.51,
+  "csv_checked": 55,
+  "identical_csv_count": 55,
+  "diff_files": [],
+  "raw_ok": true,
+  "interim_ok": true
+}

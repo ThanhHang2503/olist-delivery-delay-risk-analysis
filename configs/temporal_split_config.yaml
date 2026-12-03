@@ -1,0 +1,41 @@
+temporal_split:
+  version: "1.0"
+  dec_reference: "DEC-022"
+  sort_column: "prediction_timestamp"
+  source_column: "order_approved_at"
+  previous_registered_column: "order_purchase_timestamp"
+  target_ratios:
+    train: 0.70
+    validation: 0.15
+    test: 0.15
+  shuffle: false
+  random_seed: 42
+  timestamp_tie_policy:
+    keep_same_timestamp_together: true
+    tie_break_rule: "closest_cumulative_ratio_prefer_earlier_if_equidistant"
+    never_sort_or_assign_business_rank_by_order_id: true
+  label_availability_purging:
+    dec_reference: "DEC-023"
+    enabled: true
+    rule: "prediction_timestamp < Cutoff AND label_available_at < Cutoff"
+    apply_on_outer_train_fit: true
+    apply_on_outer_validation_selection: true
+    apply_on_cv_folds: true
+    apply_on_refit_candidates: true
+    fixed_buffer_days: null
+    notes: "Direct Label Availability Purging per DEC-023; no mandatory fixed 30-day buffer."
+
+cross_validation:
+  version: "1.0"
+  strategy: "expanding_window"
+  scope: "nominal_train_only"
+  n_splits: 5
+  init_train_fraction_of_nominal_train: 0.35
+  val_block_fraction_of_nominal_train: 0.13
+  min_train_effective_samples: 5000
+  min_val_effective_samples: 1000
+  min_positive_samples_per_split: 100
+  timestamp_tie_policy: "keep_same_timestamp_together"
+  fold_train_purging: true
+  fold_val_purging_cutoff: "outer_val_start_or_next_fold_start"
+  allow_outer_validation_or_test_in_cv: false

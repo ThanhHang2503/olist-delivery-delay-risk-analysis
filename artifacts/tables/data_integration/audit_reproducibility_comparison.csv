@@ -1,0 +1,16 @@
+Audit_Table,Baseline_Rows,Rerun_Rows,Columns_Match,Content_Logically_Equal,Status,Notes
+dataset_inventory.csv,9,9,True,True,PASS,Khớp 100% nội dung logic
+schema_profile.csv,52,52,True,True,PASS,Khớp 100% nội dung logic
+missing_values.csv,52,52,True,True,PASS,Khớp 100% nội dung logic
+duplicate_profile.csv,9,9,True,True,PASS,Khớp 100% nội dung logic
+primary_key_audit.csv,15,15,True,True,PASS,Khớp 100% nội dung logic
+foreign_key_audit.csv,9,9,True,True,PASS,Khớp 100% nội dung logic
+relationship_cardinality.csv,9,9,True,True,PASS,Khớp 100% nội dung logic
+invalid_values.csv,25,25,True,True,PASS,Khớp 100% nội dung logic
+statistical_outliers.csv,14,14,True,True,PASS,Khớp 100% nội dung logic
+datetime_quality.csv,8,8,True,True,PASS,Khớp 100% nội dung logic
+order_status_profile.csv,8,8,True,True,PASS,Khớp 100% nội dung logic
+review_score_profile.csv,5,5,True,True,PASS,Khớp 100% nội dung logic
+review_multiplicity.csv,9,9,True,True,PASS,Khớp 100% nội dung logic
+target_feasibility.csv,3,3,True,True,PASS,Khớp 100% nội dung logic
+delivery_data_availability.csv,25,25,True,True,PASS,Khớp 100% nội dung logic

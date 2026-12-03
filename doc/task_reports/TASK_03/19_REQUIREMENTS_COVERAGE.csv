@@ -1,0 +1,11 @@
+Requirement_ID,Description,Status,Evidence,Notes
+V1.4_SPEC,Phiên bản đặc tả V1.4 (bảo toàn V1.1-V1.3 + DEC-012..013 + W09-W14),PASS,doc/requirements/PROJECT_REQUIREMENTS_V1.4.md,Toàn bộ phạm vi EDA/Analytics tuân thủ V1.4
+DEC-012,Ngưỡng tháng ít mẫu (<500 total OR <500 KPI) giữ 26 tháng,PASS,artifacts/tables/eda/monthly_kpis.csv,"6 tháng biên gắn cờ Low_Sample_Flag=True, không tự xóa"
+DEC-013,"Chuẩn hóa thành phố ghép (state, city), không fuzzy match",PASS,artifacts/tables/eda/customer_city_analysis.csv,"4,310 cặp (state, city) duy nhất"
+W09,"Ánh xạ chuẩn Q01-Q28, Q03 đúng, Q22-Q28 PENDING_MODEL",PASS,data/metadata/business_question_analysis_v3.csv,28/28 câu khớp đặc tả gốc
+W10,Độ nhạy Geolocation loại 215 ZIP high dispersion,PASS,artifacts/tables/eda/geolocation_sensitivity.csv,"Scope A (112,095) vs Scope B (111,379) kết luận vững"
+W11,Kiểm soát kích thước mẫu nhóm nhỏ (thresholds 30/50/100),PASS,artifacts/tables/eda/seller_sample_quality.csv,Cờ Low_Sample_Flag & Wilson 95% CI cho mọi nhóm
+W12,Phân biệt Primary (không trùng) vs Bridge participation,PASS,artifacts/tables/eda/category_participation_analysis.csv; seller_performance.csv,"Primary cộng 96,447; Bridge giữ order_id unique trong nhóm"
+W13,Thống nhất Population Registry (15) & KPI Registry (30),PASS,data/metadata/population_registry.csv; kpi_registry.csv,Tử số/mẫu số nhất quán trên toàn hệ thống
+W14,Phân tích thiên lệch & độ nhạy 96 đơn xung đột review,PASS,artifacts/tables/eda/review_availability_bias.csv; business_sensitivity_summary.csv,7 bảng bias/sensitivity hoàn chỉnh
+AC_A_L,Acceptance Criteria A-K & 96 hạng mục kiểm thử A-L,PASS,tests/test_task03_eda.py; artifacts/tables/eda/reproducibility_check.json,55/55 pytest PASS; 55/55 CSV SHA-256 giống hệt giữa 2 lần chạy

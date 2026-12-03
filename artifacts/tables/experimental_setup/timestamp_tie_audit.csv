@@ -1,0 +1,8 @@
+Metric,Value,Notes
+Total Unique T1 Timestamps,86781,Across 94472 eligible orders
+Timestamps with >=2 Orders (Ties),6417,Same-second T1 approvals
+Total Orders Sharing a Tied T1,14108,14.93% of population
+Max Orders Sharing Single T1,9,Largest simultaneous approval batch
+Tie Group Size at Nominal 70% Timestamp,2,Timestamp=2018-04-12 15:35:24
+Tie Group Size at Nominal 85% Timestamp,1,Timestamp=2018-06-19 08:36:58
+Timestamps Split Across Boundaries,0,Strictly 0 guaranteed by W24 group-boundary logic

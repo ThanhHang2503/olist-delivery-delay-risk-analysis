@@ -1,0 +1,11 @@
+Feature_Group_ID,Group_Name,Feature_Sets,Count
+GRP_TIME_T0_T1,Time Features (T0 & T1),Feature_Set_A; Feature_Set_B,13
+GRP_PROMISED_SLA,Promised Delivery Window,Feature_Set_A; Feature_Set_B,3
+GRP_COMPLEXITY,Order Basket Complexity,Feature_Set_A; Feature_Set_B,6
+GRP_VALUE_FREIGHT,Price & Freight Features,Feature_Set_A; Feature_Set_B,9
+GRP_PAYMENT_T1,Payment Features (T1),Feature_Set_A; Feature_Set_B,7
+GRP_PRODUCT_PHYS,Product Physical & Category,Feature_Set_A; Feature_Set_B,14
+GRP_GEO_ROUTE,Geography & Haversine Distance,Feature_Set_A; Feature_Set_B,12
+GRP_INTERACTIONS,Domain Interactions,Feature_Set_A; Feature_Set_B,2
+GRP_SELLER_HIST,Historical Seller Features (PIT),Feature_Set_B,16
+GRP_ROUTE_HIST,Historical Route Features (PIT),Feature_Set_B,11

@@ -1,0 +1,2 @@
+Comparison,Set_A_Input_Features,Set_B_Input_Features,Fit_Time_Set_A_Sec,Fit_Time_Set_B_Sec,Max_Abs_Prediction_Diff,Exact_Array_Equal,Status,DEC_Reference
+Dummy_Prior_Set_A_vs_Set_B,66,93,0.5093001000059303,0.0537661999987904,0.0,True,PASS,DEC-031 single shared baseline

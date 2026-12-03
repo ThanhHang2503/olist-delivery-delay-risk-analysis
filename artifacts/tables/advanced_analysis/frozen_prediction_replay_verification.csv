@@ -1,0 +1,6 @@
+Model_ID,Pipeline_Path,Frozen_Prediction_Path,Replay_Max_Abs_Diff,Tolerance,Status
+dummy_prior,models/baseline/dummy_prior.joblib,artifacts/predictions/final_evaluation/dummy_prior_test_predictions.parquet,0.0,1e-12,PASS
+random_forest_a_after_tuning,models/trained/random_forest/feature_set_a/after_tuning/pipeline.joblib,artifacts/predictions/final_evaluation/random_forest_a_after_tuning_test_predictions.parquet,1.1102230246251565e-16,1e-12,PASS
+exp02_ablation_rf_b1,models/experiments/exp_prop_02/ablation_b1/pipeline.joblib,artifacts/predictions/final_evaluation/exp02_ablation_rf_b1_test_predictions.parquet,1.1102230246251565e-16,1e-12,PASS
+exp02_ablation_rf_b2,models/experiments/exp_prop_02/ablation_b2/pipeline.joblib,artifacts/predictions/final_evaluation/exp02_ablation_rf_b2_test_predictions.parquet,1.1102230246251565e-16,1e-12,PASS
+random_forest_b_after_tuning,models/trained/random_forest/feature_set_b/after_tuning/pipeline.joblib,artifacts/predictions/final_evaluation/random_forest_b_after_tuning_test_predictions.parquet,1.1102230246251565e-16,1e-12,PASS

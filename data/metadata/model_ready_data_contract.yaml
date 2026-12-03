@@ -1,0 +1,10 @@
+contract_version: '1.0'
+grain: order_id
+row_count: 94472
+feature_set_a_path: data/processed/feature_set_a.parquet
+feature_set_b_path: data/processed/feature_set_b.parquet
+targets_path: data/processed/model_targets.parquet
+eligibility_path: data/processed/model_eligibility.parquet
+preprocessing_status: UNFITTED_RAW_MODEL_READY_NO_LEAKAGE
+next_task_requirements: TASK 05 must split temporally (70/15/15) FIRST before fitting
+  SimpleImputer, StandardScaler, or Encoders on Train only.

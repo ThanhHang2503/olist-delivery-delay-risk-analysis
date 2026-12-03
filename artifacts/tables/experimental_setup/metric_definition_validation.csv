@@ -1,0 +1,4 @@
+Fixture_Case,Metric_Checked,Observed_Status,AP_Defined,Undefined_Handling_Pass
+FIXTURE_BINARY_STANDARD (Non-real synthetic test),AP & Precision+ & Recall+,DEFINED,True,True
+FIXTURE_ZERO_POSITIVE_PREDICTIONS (Non-real synthetic test),Precision+ (TP+FP==0 -> NaN),DEFINED,True,True
+FIXTURE_SINGLE_CLASS_ALL_NEGATIVE (Non-real synthetic test),AP & ROC-AUC (single class -> NaN),UNDEFINED_SINGLE_CLASS,True,True

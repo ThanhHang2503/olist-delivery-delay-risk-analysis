@@ -1,0 +1,8 @@
+W_ID,Check_Name,Status,Pip_Check_OK,Pytest_Regression_OK,Details
+W43,Regression Pytest & Pip Check Before Test Unlock,PASS,True,True,pip_check=No broken requirements found. | pytest=83 passed in 33.59s
+W44,"TASK 07 Fit Budget Reconciliation (888 vs 992 vs 1,002)",PASS,True,True,DEC-035=888 (expected 888); Logged=992 (expected 992); Reproducibility_Replays=10; Total_Fits=1002 (expected 1002)
+W45,Logistic Regression Convergence Audit (No Retrain),PASS,True,True,LR CV fits=160 (114 search warnings; 0 warnings on LOGI_A_01 & LOGI_B_01); LR_B_After outer n_iter=1000 converged=False (preserved untouched)
+W46,Unrounded Validation Ranking & Tie-Break Verification (W32),PASS,True,True,#1=random_forest_a_after_tuning (Val_AP=0.2160085351015884) > #2=random_forest_b_after_tuning (Val_AP=0.2078900836647251); margin=0.0081184514
+W47,Controlled Ablation A/B1/B2/B3 Protocol Readiness,PASS,True,True,Ready for Option A fit of B1 (82) & B2 (77) + lock before Test unlock
+W48,Set A Confusion Matrix Supplement & Plot Coverage Rule,PASS,True,True,"Generated fig05_groupC_confusion_matrices_setA.png (246,863 bytes) without retraining"
+W49,Immutable Hash Verification & Git Read-Only Audit,PASS,True,True,"Verified 17/17 artifacts (dummy + 16 models), HEAD=ref: refs/heads/main, logs/HEAD=False"

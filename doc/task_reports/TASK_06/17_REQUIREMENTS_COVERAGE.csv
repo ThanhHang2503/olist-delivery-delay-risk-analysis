@@ -1,0 +1,13 @@
+Item_ID,Topic,Status,Evidence
+DEC-029,Final Refit Strategy Option A,COVERED_PASS,configs/evaluation_config.yaml; models/baseline/dummy_prior.joblib
+DEC-030,Threshold Reference 0.50 + Max F1+ Tie-Break,COVERED_PASS,src/evaluation/threshold_selection.py; artifacts/tables/baseline/baseline_threshold_analysis.csv
+DEC-031,Single Official Baseline strategy='prior',COVERED_PASS,configs/baseline_config.yaml; artifacts/tables/baseline/baseline_feature_set_invariance.csv
+DEC-032,Keep 5-Fold CV & Natural Distribution,COVERED_PASS,src/training/baseline_cv.py; artifacts/metrics/baseline/baseline_cv_fold_metrics.csv
+DEC-033,"AP Primary, Bootstrap CI 95% & Test Lock",COVERED_PASS,artifacts/tables/baseline/baseline_test_lock_audit.csv; doc/logs/TEST_ACCESS_LOG.csv
+W31,Transparent Reporting of Fold 5 (39.15% Purge),COVERED_PASS,artifacts/metrics/baseline/baseline_cv_fold_metrics.csv
+W32,Standardized Model Selection Rules,LOCKED_FOR_TASK_07_08,configs/evaluation_config.yaml
+W33,Lock Final Refit A & Threshold,COVERED_PASS,data/metadata/baseline_reference_contract.yaml
+W34,Keep Tuning Budget 81/121/121/121 for TASK 07,DOCUMENTED_NO_TUNING_IN_TASK06,configs/model_config.yaml; doc/requirements/PROJECT_REQUIREMENTS_V1.7.md
+W35,Serialization Reload & Inference Contract Check,COVERED_PASS,artifacts/tables/baseline/baseline_serialization_validation.csv; baseline_w35_contract_check.csv
+REQ-009,Dummy Baseline Done; 4 Candidates NOT_TRAINED,IN_PROGRESS_TASK06_DONE,artifacts/metrics/model_comparison_registry.csv
+REQ-016,Pytest Suite & 2-Run Reproducibility,IN_PROGRESS_77_OF_77_PASS,tests/test_task06_baseline.py; artifacts/tables/baseline/baseline_reproducibility.csv

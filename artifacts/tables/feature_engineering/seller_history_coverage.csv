@@ -1,0 +1,5 @@
+Metric,Count,Rate
+Total Model-Eligible Orders,94472,1.0
+Seller Has Delivery History (>=1 completed before T1),89464,0.9469895842154289
+Seller Cold-Start (0 completed deliveries before T1),5008,0.05301041578457109
+Seller Low History (<5 completed deliveries before T1),14026,0.14846727072571766

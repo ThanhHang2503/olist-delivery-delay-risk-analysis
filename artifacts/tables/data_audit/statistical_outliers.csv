@@ -1,0 +1,15 @@
+Table_Name,Column_Name,Non_Null_Count,Min,P01,Q1,Median,Q3,P99,Max,IQR,Lower_Fence,Upper_Fence,IQR_Outlier_Count,IQR_Outlier_Rate,Zero_Count,Negative_Count
+olist_order_items_dataset.csv,price,112650,0.85,9.99,39.9,74.99,134.9,890.0,6735.0,95.0,-102.6,277.4,8427,0.074807,0,0
+olist_order_items_dataset.csv,freight_value,112650,0.0,4.4198,13.08,16.26,21.15,84.52,409.68,8.07,0.975,33.255,12134,0.107714,383,0
+olist_order_payments_dataset.csv,payment_installments,103886,0.0,1.0,1.0,1.0,4.0,10.0,24.0,3.0,-3.5,8.5,6313,0.060769,2,0
+olist_order_payments_dataset.csv,payment_value,103886,0.0,6.69,56.79,100.0,171.8375,1039.9165,13664.08,115.0475,-115.78125,344.40875,7981,0.076825,9,0
+olist_order_reviews_dataset.csv,review_score,99224,1.0,1.0,4.0,5.0,5.0,5.0,5.0,1.0,2.5,6.5,14575,0.14689,0,0
+olist_products_dataset.csv,product_name_lenght,32341,5.0,20.0,42.0,51.0,57.0,63.0,76.0,15.0,19.5,79.5,290,0.008967,0,0
+olist_products_dataset.csv,product_description_lenght,32341,4.0,84.0,339.0,595.0,972.0,3286.2,3992.0,633.0,-610.5,1921.5,2078,0.064253,0,0
+olist_products_dataset.csv,product_photos_qty,32341,1.0,1.0,1.0,1.0,3.0,8.0,20.0,2.0,-2.0,6.0,849,0.026252,0,0
+olist_products_dataset.csv,product_weight_g,32949,0.0,60.0,300.0,700.0,1900.0,22538.0,40425.0,1600.0,-2100.0,4300.0,4551,0.138123,4,0
+olist_products_dataset.csv,product_length_cm,32949,7.0,16.0,18.0,25.0,38.0,100.0,105.0,20.0,-12.0,68.0,1380,0.041883,0,0
+olist_products_dataset.csv,product_height_cm,32949,2.0,2.0,8.0,13.0,21.0,69.0,105.0,13.0,-11.5,40.5,1892,0.057422,0,0
+olist_products_dataset.csv,product_width_cm,32949,6.0,11.0,15.0,20.0,30.0,63.0,118.0,15.0,-7.5,52.5,912,0.027679,0,0
+olist_geolocation_dataset.csv,geolocation_lat,1000163,-36.605374,-30.104536,-23.603546,-22.919377,-19.97962,-2.501042,45.065933,3.623925,-29.039433,-14.543733,168240,0.168213,0,998827
+olist_geolocation_dataset.csv,geolocation_lng,1000163,-101.466766,-57.6507,-48.573172,-46.637879,-43.767709,-34.938641,121.105394,4.805463,-55.781367,-36.559514,42348,0.042341,0,1000160

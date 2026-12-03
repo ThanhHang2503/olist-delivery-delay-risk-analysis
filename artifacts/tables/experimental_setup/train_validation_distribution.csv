@@ -1,0 +1,7 @@
+Population,Order_Count,Positive_Count,Negative_Count,Positive_Rate,Imbalance_Ratio_Neg_Per_Pos,Mean_Label_Delay_Days,Median_Label_Delay_Days,Conflict_Order_Count
+Train Nominal,66130,9241,56889,0.13974,6.1562,16.3138,14.0337,80
+Train Effective (Purged),62654,8505,54149,0.135746,6.3667,15.863,13.904,77
+Train Purged Only,3476,736,2740,0.211738,3.7228,24.4389,18.2478,3
+Validation Nominal,14171,1541,12630,0.108743,8.196,13.6172,11.754,5
+Validation Effective (Purged),11560,1260,10300,0.108997,8.1746,12.961,11.3346,5
+Validation Purged Only,2611,281,2330,0.107622,8.2918,16.5228,13.4044,0

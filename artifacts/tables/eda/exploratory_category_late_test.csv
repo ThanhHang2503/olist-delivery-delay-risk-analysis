@@ -1,0 +1,2 @@
+Test_ID,Hypothesis_ID,Population,Sample_Size_n,Categories_Tested,Chi2,DF,p_Value,Min_Expected,Cramers_V,Note
+T13,H08_EXPLORATORY,POP_DELIVERY_KPI & has_items (categories >=30 grouped vs OTHER_SMALL_LT30),96447,64,151.615029103132,63,2.873426954080628e-09,2.371146847491368,0.039648500326790015,Exploratory order-level primary category heterogeneity test (W19); not confirmatory independent evidence.

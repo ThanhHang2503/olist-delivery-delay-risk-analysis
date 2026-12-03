@@ -1,0 +1,5 @@
+Check_Name,Max_Abs_Diff,Status
+Weighted_vs_Explicit_Replication_Parity_10_Reps,0.0,PASS
+Same_Score_Zero_Delta,0.0,PASS
+Requested_Equals_Completed_Replicates,0.0,PASS
+Zero_Invalid_Single_Class_Replicates,0.0,PASS

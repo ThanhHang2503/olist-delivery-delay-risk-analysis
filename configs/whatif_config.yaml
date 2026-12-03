@@ -1,0 +1,13 @@
+whatif:
+  random_seed: 42
+  n_representative_cases: 8
+  case_selection_status: "POST_HOC_EXPLORATORY"
+  allowed_variables_at_t1:
+    - "total_freight_delta_pct"
+    - "total_price_delta_pct"
+    - "promised_lead_time_delta_days"
+    - "payment_installments_override"
+    - "n_items_multiplier"
+  magnitudes_pct: [-20, -10, 10, 20]
+  lead_time_delta_days: [-5, -3, 3, 5]
+  forbidden_causal_claim: true

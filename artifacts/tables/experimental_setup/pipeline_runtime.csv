@@ -1,0 +1,11 @@
+Step,Runtime_Seconds
+01_Revalidate_Inputs_And_Test_Policy,3.6654
+02_W22_W25_W30_Corrections,34.907
+03_Expanded_27Feature_PIT_Validation,331.8895
+04_Temporal_Split_And_Label_Purging,13.8476
+05_Expanding_Window_CV,17.3709
+06_Training_Serving_Parity_W27,70.5705
+07_Preprocessing_Fit_And_Validation,22.0531
+08_Model_Metric_Protocol_Lock,1.0774
+09_Generate_14_Figures,29.0695
+TOTAL_EXPERIMENTAL_SETUP,524.5464

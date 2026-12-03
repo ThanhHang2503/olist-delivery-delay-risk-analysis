@@ -1,0 +1,3 @@
+Rule_Component,Rule_Expression,Source,User_Approved,Governance_Status,Notes
+Official_Binary_Decision,score >= 0.1547673640213468 -> HAS_LOW_REVIEW_ALERT (1) else NO_LOW_REVIEW_ALERT (0),DEC-030 / DEC-041 / models/main_model/threshold_config.json,True,APPROVED_OFFICIAL_BINARY_POLICY,Only threshold authorized for binary alert classification on Validation & Test.
+Provisional_3Tier_Risk_Band,"HIGH_RISK (>=0.15476736), MEDIUM_RISK (>=0.15476736*0.65 = 0.10059879), LOW_RISK (<0.10059879)",src/inference/prediction_service.py::_assign_risk_band,False,PROVISIONAL_NOT_APPROVED_FOR_OFFICIAL_POLICY,Must NOT replace binary alerts; labeled provisional until explicit user approval prior to TASK 11.

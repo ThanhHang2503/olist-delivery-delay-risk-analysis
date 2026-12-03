@@ -1,0 +1,5 @@
+Feature_Category,Imputation_Strategy,Fit_Scope,Justification
+Numeric Continuous & Ratios,SimpleImputer(strategy='median'),Effective Train / Fold Train,Giữ nguyên cold-start/missing flags; không gán 0% cho rate thiếu
+Historical Counts,Zero already real (<T1 count=0); fallback median,Effective Train / Fold Train,0 phản ánh đúng chưa có sự kiện trước T1
+Historical Rates,NaN in processed Parquet; median in fitted imputer paired with cold_start_flag,Effective Train / Fold Train,Tránh hiểu nhầm NaN thành 0% giao trễ
+Categorical Features,"SimpleImputer(strategy='constant', fill_value='__MISSING__') + OHE(handle_unknown='ignore')",Effective Train / Fold Train,Không gộp category mới/chưa thấy thành giá trị giả

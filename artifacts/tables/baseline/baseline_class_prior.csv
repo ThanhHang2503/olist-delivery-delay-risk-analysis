@@ -1,0 +1,3 @@
+Class_Label,Meaning,Effective_Train_Count,Effective_Train_Prior
+0,Non-low review (score > 2),54149,0.864254476968749
+1,"Low review (score <= 2, Positive Target)",8505,0.135745523031251

@@ -1,0 +1,13 @@
+Split_Scope,Window_Days,Observed_Within_Window,Total_In_Scope,Share
+Train Nominal,7,6956,66130,0.105187
+Train Nominal,14,32888,66130,0.497323
+Train Nominal,30,61799,66130,0.934508
+Train Nominal,45,65425,66130,0.989339
+Train Nominal,60,65765,66130,0.994481
+Train Nominal,90,65912,66130,0.996703
+Validation Nominal,7,2454,14171,0.173171
+Validation Nominal,14,8892,14171,0.627479
+Validation Nominal,30,13625,14171,0.961471
+Validation Nominal,45,14094,14171,0.994566
+Validation Nominal,60,14137,14171,0.997601
+Validation Nominal,90,14157,14171,0.999012

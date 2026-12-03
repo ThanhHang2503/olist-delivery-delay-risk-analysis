@@ -1,0 +1,22 @@
+{
+  "Model_ID": "exp02_ablation_rf_b1",
+  "Variant": "B1",
+  "Hyperparameters": {
+    "n_estimators": 300,
+    "max_depth": 16,
+    "min_samples_leaf": 20,
+    "min_samples_split": 10,
+    "max_features": "sqrt",
+    "class_weight": null,
+    "n_jobs": 4,
+    "random_state": 42
+  },
+  "Training_Population": "Effective Train (62,654 orders)",
+  "Locked_Threshold": 0.18313834750837987,
+  "Fit_Runtime_Sec": 56.23426629998721,
+  "Peak_RSS_MB": 516.22,
+  "Model_Size_Bytes": 28349675,
+  "SHA256": "8ec679f1a602a774f3af64bc4608afd1a202d006b310db367f87a93bbd50defd",
+  "Reload_Max_Abs_Diff": 1.1102230246251565e-16,
+  "Created_At": "2026-12-04T02:02:04"
+}

@@ -1,0 +1,50 @@
+Feature_Name,Source_Kind,Status,Reason
+customer_state_clean,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Bang khách hàng chuẩn hóa; giả định địa chỉ giao cố định từ lúc đặt hàng (snapshot)
+customer_has_valid_geo,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Cờ tọa độ ZIP hợp lệ ở bảng tra geolocation tĩnh
+customer_geo_high_dispersion,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Cờ ZIP phân tán cao (>0.5 độ); dùng kiểm soát độ nhạy tọa độ
+n_items,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,"Số mặt hàng trong đơn (snapshot giỏ hàng, giả định không đổi sau T1)"
+n_distinct_products,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Số sản phẩm khác nhau (snapshot giỏ hàng)
+n_distinct_sellers,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Số seller khác nhau trong đơn (snapshot giỏ hàng)
+n_distinct_categories,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Số danh mục xác định khác nhau (snapshot)
+total_price,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Tổng giá sản phẩm (snapshot giỏ hàng)
+total_freight,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Tổng phí vận chuyển (snapshot giỏ hàng)
+mean_item_price,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Giá trung bình/item (snapshot)
+min_item_price,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Giá item thấp nhất (snapshot)
+max_item_price,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Giá item cao nhất (snapshot)
+total_product_weight_g,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Tổng khối lượng quan sát (kết hợp weight_coverage_rate & missing_weight_flag)
+max_product_weight_g,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Khối lượng item lớn nhất (snapshot danh mục sản phẩm)
+total_product_volume_cm3,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Tổng thể tích quan sát (kết hợp volume_coverage_rate & missing_volume_flag)
+max_product_volume_cm3,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Thể tích item lớn nhất (snapshot danh mục sản phẩm)
+valid_weight_item_count,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Số item có trọng lượng hợp lệ (snapshot sản phẩm)
+missing_weight_item_count,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Số item thiếu trọng lượng (snapshot sản phẩm)
+zero_weight_item_count,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Số item trọng lượng = 0 (snapshot sản phẩm)
+valid_volume_item_count,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Số item có kích thước hợp lệ (snapshot sản phẩm)
+missing_volume_item_count,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Số item thiếu kích thước (snapshot sản phẩm)
+min_seller_customer_distance_km,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Khoảng cách Haversine tối thiểu (ZIP centroid proxy)
+max_seller_customer_distance_km,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Khoảng cách Haversine tối đa (ZIP centroid proxy)
+mean_seller_customer_distance_km,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Khoảng cách Haversine trung bình theo item (ZIP centroid proxy)
+valid_distance_item_count,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Số item tính được khoảng cách ZIP
+missing_distance_item_count,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Số item thiếu tọa độ ZIP
+mean_unique_seller_distance_km,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Khoảng cách Haversine trung bình theo seller duy nhất
+weight_coverage_rate,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Tỷ lệ item có khối lượng hợp lệ trong đơn
+volume_coverage_rate,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Tỷ lệ item có thể tích hợp lệ trong đơn
+has_complete_weight,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Cờ đủ 100% khối lượng các item
+has_complete_volume,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Cờ đủ 100% thể tích các item
+is_multi_seller,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Cờ đơn đa người bán (snapshot giỏ hàng)
+is_multi_category,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Cờ đơn đa danh mục (snapshot giỏ hàng)
+primary_category_english,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Danh mục tiếng Anh của item đại diện (snapshot danh mục)
+primary_seller_state,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Bang của seller đại diện (snapshot seller)
+primary_seller_distance_km,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Khoảng cách Haversine seller đại diện -> khách (ZIP centroid proxy)
+primary_item_price,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Giá item đại diện (snapshot)
+total_payment_value,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Tổng thanh toán ghi nhận; giả định giao dịch đã chốt khi duyệt thanh toán T1
+payment_count,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Số bút toán thanh toán (snapshot tại T1)
+n_distinct_payment_types,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Số loại hình thanh toán (snapshot tại T1)
+max_payment_installments,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Số kỳ trả góp tối đa (snapshot tại T1)
+has_voucher,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Cờ có dùng voucher (snapshot tại T1)
+is_multi_payment_type,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Cờ dùng nhiều hình thức thanh toán (snapshot tại T1)
+primary_payment_type,CLEAN_ORDERS_T1,ALLOWED_WITH_CONDITIONS,Phương thức thanh toán giá trị cao nhất (snapshot tại T1)
+approval_time_hours,CLEAN_ORDERS_T1,ALLOWED_AT_T1,"Thời lượng xác nhận đơn = T1 - T0, hoàn toàn xác định tại T1"
+estimated_delivery_window_days,CLEAN_ORDERS_T1,ALLOWED_AT_T1,Cửa sổ hứa giao (estimated - purchase) hiển thị lúc đặt hàng
+purchase_month,CLEAN_ORDERS_T1,ALLOWED_AT_T1,Tháng đặt hàng (biểu diễn mùa vụ; kiểm tra drift ở TASK 05)
+purchase_day_of_week,CLEAN_ORDERS_T1,ALLOWED_AT_T1,Thứ trong tuần lúc đặt hàng
+purchase_hour,CLEAN_ORDERS_T1,ALLOWED_AT_T1,Giờ đặt hàng

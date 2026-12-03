@@ -1,0 +1,127 @@
+Column_Name,Data_Type,Nullable,Missing_Count,Missing_Rate,Unique_Count,Unit,Source_Table,Earliest_Availability,Leakage_Risk,Description
+order_id,str,False,0,0.0,99441,ID,olist_orders_dataset.csv,AVAILABLE_AT_PURCHASE,IDENTIFIER,"Định danh đơn hàng, không dùng làm feature số."
+customer_id,str,False,0,0.0,99441,ID,olist_customers_dataset.csv,AVAILABLE_AT_PURCHASE,IDENTIFIER,Định danh khách hàng; thống kê lịch sử chỉ dùng quá khứ ở TASK 04.
+order_status,string,False,0,0.0,8,Category/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Trạng thái cuối phản ánh kết quả giao/hủy hậu nghiệm (W07).
+order_purchase_timestamp,datetime64[us],False,0,0.0,98875,Timestamp/Calendar,olist_orders_dataset.csv,AVAILABLE_AT_PURCHASE,NONE,Có sẵn tại thời điểm đặt hàng; cờ ổn định thời gian chỉ dùng tổ chức/lọc Dashboard.
+order_approved_at,datetime64[us],True,160,0.001609,90733,Timestamp/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_APPROVAL,MEDIUM,Chỉ hợp lệ nếu cutoff đặt sau bước duyệt thanh toán.
+order_delivered_carrier_date,datetime64[us],True,1783,0.01793,81018,Timestamp/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_HANDOFF,HIGH,Chỉ có sau khi bàn giao vận chuyển; cấm ở dự báo lúc đặt hàng (W07).
+order_delivered_customer_date,datetime64[us],True,2965,0.029817,95664,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+order_estimated_delivery_date,datetime64[us],False,0,0.0,459,Timestamp/Days,olist_orders_dataset.csv,AVAILABLE_AT_PURCHASE,NONE,Ngày giao dự kiến được hiển thị cho khách lúc đặt đơn.
+order_status_raw,string,False,0,0.0,8,Category/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Trạng thái cuối phản ánh kết quả giao/hủy hậu nghiệm (W07).
+customer_unique_id,str,False,0,0.0,96096,ID,olist_customers_dataset.csv,AVAILABLE_AT_PURCHASE,IDENTIFIER,Định danh khách hàng; thống kê lịch sử chỉ dùng quá khứ ở TASK 04.
+customer_zip_code_prefix,string,False,0,0.0,14994,Geo/Category/Bool,olist_customers_dataset.csv + geolocation_by_zip,AVAILABLE_AT_PURCHASE,NONE,Địa chỉ khách hàng có sẵn khi đặt đơn.
+customer_city,str,False,0,0.0,4119,Geo/Category/Bool,olist_customers_dataset.csv + geolocation_by_zip,AVAILABLE_AT_PURCHASE,NONE,Địa chỉ khách hàng có sẵn khi đặt đơn.
+customer_state,str,False,0,0.0,27,Geo/Category/Bool,olist_customers_dataset.csv + geolocation_by_zip,AVAILABLE_AT_PURCHASE,NONE,Địa chỉ khách hàng có sẵn khi đặt đơn.
+customer_city_clean,string,False,0,0.0,4119,Geo/Category/Bool,olist_customers_dataset.csv + geolocation_by_zip,AVAILABLE_AT_PURCHASE,NONE,Địa chỉ khách hàng có sẵn khi đặt đơn.
+customer_state_clean,string,False,0,0.0,27,Geo/Category/Bool,olist_customers_dataset.csv + geolocation_by_zip,AVAILABLE_AT_PURCHASE,NONE,Địa chỉ khách hàng có sẵn khi đặt đơn.
+customer_lat,float64,True,279,0.002806,14835,Geo/Category/Bool,olist_customers_dataset.csv + geolocation_by_zip,AVAILABLE_AT_PURCHASE,NONE,Địa chỉ khách hàng có sẵn khi đặt đơn.
+customer_lng,float64,True,279,0.002806,14836,Geo/Category/Bool,olist_customers_dataset.csv + geolocation_by_zip,AVAILABLE_AT_PURCHASE,NONE,Địa chỉ khách hàng có sẵn khi đặt đơn.
+customer_has_valid_geo,bool,False,0,0.0,2,Geo/Category/Bool,olist_customers_dataset.csv + geolocation_by_zip,AVAILABLE_AT_PURCHASE,NONE,Địa chỉ khách hàng có sẵn khi đặt đơn.
+customer_geo_high_dispersion,bool,False,0,0.0,2,Geo/Category/Bool,olist_customers_dataset.csv + geolocation_by_zip,AVAILABLE_AT_PURCHASE,NONE,Địa chỉ khách hàng có sẵn khi đặt đơn.
+customer_geo_quality_flag,str,False,0,0.0,4,Geo/Category/Bool,olist_customers_dataset.csv + geolocation_by_zip,AVAILABLE_AT_PURCHASE,NONE,Địa chỉ khách hàng có sẵn khi đặt đơn.
+n_items,int64,False,0,0.0,18,Count/Category/Bool,order_items_enriched + products_enriched + sellers_enriched,UNKNOWN,LOW,Tổng hợp giá trị/số lượng mặt hàng trong đơn; xác minh tại TASK 04.
+n_distinct_products,int64,False,0,0.0,9,Count/Category/Bool,order_items_enriched + products_enriched + sellers_enriched,UNKNOWN,LOW,Tổng hợp giá trị/số lượng mặt hàng trong đơn; xác minh tại TASK 04.
+n_distinct_sellers,int64,False,0,0.0,6,Count/Category/Bool,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+n_distinct_categories,int64,False,0,0.0,4,Flag/Category,olist_orders_dataset.csv,UNKNOWN,LOW_OR_UNKNOWN,Cần kiểm tra thời điểm cắt dự báo tại TASK 04.
+n_distinct_raw_categories,int64,False,0,0.0,4,Flag/Category,olist_orders_dataset.csv,UNKNOWN,LOW_OR_UNKNOWN,Cần kiểm tra thời điểm cắt dự báo tại TASK 04.
+total_price,float64,True,775,0.007794,7759,BRL,order_items_enriched + products_enriched + sellers_enriched,UNKNOWN,LOW,Tổng hợp giá trị/số lượng mặt hàng trong đơn; xác minh tại TASK 04.
+total_freight,float64,True,775,0.007794,8012,BRL,order_items_enriched + products_enriched + sellers_enriched,UNKNOWN,LOW,Tổng hợp giá trị/số lượng mặt hàng trong đơn; xác minh tại TASK 04.
+mean_item_price,float64,True,775,0.007794,7155,BRL,order_items_enriched + products_enriched + sellers_enriched,UNKNOWN,LOW,Tổng hợp giá trị/số lượng mặt hàng trong đơn; xác minh tại TASK 04.
+min_item_price,float64,True,775,0.007794,5876,BRL,order_items_enriched + products_enriched + sellers_enriched,UNKNOWN,LOW,Tổng hợp giá trị/số lượng mặt hàng trong đơn; xác minh tại TASK 04.
+max_item_price,float64,True,775,0.007794,5887,BRL,order_items_enriched + products_enriched + sellers_enriched,UNKNOWN,LOW,Tổng hợp giá trị/số lượng mặt hàng trong đơn; xác minh tại TASK 04.
+total_product_weight_g,float64,True,791,0.007954,2897,gram,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+max_product_weight_g,float64,True,791,0.007954,2192,gram,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+total_product_volume_cm3,float64,True,791,0.007954,6349,cm3,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+max_product_volume_cm3,float64,True,791,0.007954,4496,cm3,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+valid_weight_item_count,int64,False,0,0.0,18,gram,order_items_enriched + products_enriched + sellers_enriched,AVAILABLE_AT_PURCHASE,IDENTIFIER,Mã sản phẩm/người bán không đưa trực tiếp dạng raw ID.
+missing_weight_item_count,int64,False,0,0.0,3,gram,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+zero_weight_item_count,int64,False,0,0.0,3,gram,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+valid_volume_item_count,int64,False,0,0.0,18,cm3,order_items_enriched + products_enriched + sellers_enriched,AVAILABLE_AT_PURCHASE,IDENTIFIER,Mã sản phẩm/người bán không đưa trực tiếp dạng raw ID.
+missing_volume_item_count,int64,False,0,0.0,3,cm3,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+min_seller_customer_distance_km,float64,True,1265,0.012721,92275,km (estimated Haversine),order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+max_seller_customer_distance_km,float64,True,1265,0.012721,92260,km (estimated Haversine),order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+mean_seller_customer_distance_km,float64,True,1265,0.012721,92376,km (estimated Haversine),order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+valid_distance_item_count,int64,False,0,0.0,18,km (estimated Haversine),order_items_enriched + products_enriched + sellers_enriched,AVAILABLE_AT_PURCHASE,IDENTIFIER,Mã sản phẩm/người bán không đưa trực tiếp dạng raw ID.
+missing_distance_item_count,int64,False,0,0.0,6,km (estimated Haversine),order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+min_shipping_limit_date,datetime64[us],True,775,0.007794,92989,Timestamp/Bool,olist_order_items_dataset.csv,UNKNOWN,LOW_CONDITIONAL,Cần kiểm chứng ở TASK 04 thời điểm thiết lập shipping_limit_date.
+max_shipping_limit_date,datetime64[us],True,775,0.007794,93018,Timestamp/Bool,olist_order_items_dataset.csv,UNKNOWN,LOW_CONDITIONAL,Cần kiểm chứng ở TASK 04 thời điểm thiết lập shipping_limit_date.
+mean_unique_seller_distance_km,float64,True,1265,0.012721,92356,km (estimated Haversine),order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+weight_coverage_rate,float64,True,775,0.007794,2,gram,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+volume_coverage_rate,float64,True,775,0.007794,2,cm3,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+has_complete_weight,bool,False,0,0.0,2,gram,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+has_complete_volume,bool,False,0,0.0,2,cm3,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+is_multi_seller,bool,False,0,0.0,2,Count/Category/Bool,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+is_multi_category,bool,False,0,0.0,2,Count/Category/Bool,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+is_multi_raw_category,bool,False,0,0.0,2,Count/Category/Bool,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+primary_order_item_id,float64,True,775,0.007794,9,ID,order_items_enriched + products_enriched + sellers_enriched,AVAILABLE_AT_PURCHASE,IDENTIFIER,Mã sản phẩm/người bán không đưa trực tiếp dạng raw ID.
+primary_product_id,str,True,775,0.007794,31864,ID,order_items_enriched + products_enriched + sellers_enriched,AVAILABLE_AT_PURCHASE,IDENTIFIER,Mã sản phẩm/người bán không đưa trực tiếp dạng raw ID.
+primary_seller_id,str,True,775,0.007794,3086,ID,order_items_enriched + products_enriched + sellers_enriched,AVAILABLE_AT_PURCHASE,IDENTIFIER,Mã sản phẩm/người bán không đưa trực tiếp dạng raw ID.
+primary_category_original,string,True,2190,0.022023,73,Count/Category/Bool,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+primary_category_english,string,True,775,0.007794,74,Count/Category/Bool,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+primary_seller_state,string,True,775,0.007794,23,Count/Category/Bool,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+primary_seller_city,string,True,775,0.007794,608,Count/Category/Bool,order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+primary_seller_distance_km,float64,True,1265,0.012721,92264,km (estimated Haversine),order_items_enriched + products_enriched + sellers_enriched,STATIC_REFERENCE,LOW,Thuộc tính tham chiếu sản phẩm/người bán tại thời điểm đặt đơn.
+primary_item_price,float64,True,775,0.007794,5887,BRL,order_items_enriched + products_enriched + sellers_enriched,UNKNOWN,LOW,Tổng hợp giá trị/số lượng mặt hàng trong đơn; xác minh tại TASK 04.
+total_payment_value,float64,True,1,1e-05,27979,BRL/Count/Category/Bool,olist_order_payments_dataset.csv,UNKNOWN,LOW_CONDITIONAL,Cần xác minh ở TASK 04 xem thanh toán có hoàn tất trước cutoff hay không.
+payment_count,int64,False,0,0.0,21,BRL/Count/Category/Bool,olist_order_payments_dataset.csv,UNKNOWN,LOW_CONDITIONAL,Cần xác minh ở TASK 04 xem thanh toán có hoàn tất trước cutoff hay không.
+n_distinct_payment_types,int64,False,0,0.0,3,BRL/Count/Category/Bool,olist_order_payments_dataset.csv,UNKNOWN,LOW_CONDITIONAL,Cần xác minh ở TASK 04 xem thanh toán có hoàn tất trước cutoff hay không.
+max_payment_installments,float64,True,1,1e-05,24,BRL/Count/Category/Bool,olist_order_payments_dataset.csv,UNKNOWN,LOW_CONDITIONAL,Cần xác minh ở TASK 04 xem thanh toán có hoàn tất trước cutoff hay không.
+has_voucher,bool,False,0,0.0,2,BRL/Count/Category/Bool,olist_order_payments_dataset.csv,UNKNOWN,LOW_CONDITIONAL,Cần xác minh ở TASK 04 xem thanh toán có hoàn tất trước cutoff hay không.
+zero_payment_value_count,int64,False,0,0.0,3,BRL/Count/Category/Bool,olist_order_payments_dataset.csv,UNKNOWN,LOW_CONDITIONAL,Cần xác minh ở TASK 04 xem thanh toán có hoàn tất trước cutoff hay không.
+zero_installment_count,int64,False,0,0.0,2,BRL/Count/Category/Bool,olist_order_payments_dataset.csv,UNKNOWN,LOW_CONDITIONAL,Cần xác minh ở TASK 04 xem thanh toán có hoàn tất trước cutoff hay không.
+is_multi_payment_type,bool,False,0,0.0,2,BRL/Count/Category/Bool,olist_order_payments_dataset.csv,UNKNOWN,LOW_CONDITIONAL,Cần xác minh ở TASK 04 xem thanh toán có hoàn tất trước cutoff hay không.
+primary_payment_type,string,True,1,1e-05,5,BRL/Count/Category/Bool,olist_order_payments_dataset.csv,UNKNOWN,LOW_CONDITIONAL,Cần xác minh ở TASK 04 xem thanh toán có hoàn tất trước cutoff hay không.
+review_count,int64,False,0,0.0,4,Score/Timestamp/Count/Bool,olist_order_reviews_dataset.csv,AVAILABLE_AFTER_REVIEW,CRITICAL_TARGET_LEAKAGE,Liên quan trực tiếp đến Target (review_score <= 2); cấm dùng làm feature (W07).
+has_multi_review,bool,False,0,0.0,2,Score/Timestamp/Count/Bool,olist_order_reviews_dataset.csv,AVAILABLE_AFTER_REVIEW,CRITICAL_TARGET_LEAKAGE,Liên quan trực tiếp đến Target (review_score <= 2); cấm dùng làm feature (W07).
+has_review_score_conflict,bool,False,0,0.0,2,Score/Timestamp/Count/Bool,olist_order_reviews_dataset.csv,AVAILABLE_AFTER_REVIEW,CRITICAL_TARGET_LEAKAGE,Liên quan trực tiếp đến Target (review_score <= 2); cấm dùng làm feature (W07).
+has_review_binary_conflict,bool,False,0,0.0,2,Score/Timestamp/Count/Bool,olist_order_reviews_dataset.csv,AVAILABLE_AFTER_REVIEW,CRITICAL_TARGET_LEAKAGE,Liên quan trực tiếp đến Target (review_score <= 2); cấm dùng làm feature (W07).
+review_time_tie_or_missing_flag,bool,False,0,0.0,1,Score/Timestamp/Count/Bool,olist_order_reviews_dataset.csv,AVAILABLE_AFTER_REVIEW,CRITICAL_TARGET_LEAKAGE,Liên quan trực tiếp đến Target (review_score <= 2); cấm dùng làm feature (W07).
+selected_review_id,str,True,768,0.007723,98101,Score/Timestamp/Count/Bool,olist_order_reviews_dataset.csv,AVAILABLE_AFTER_REVIEW,CRITICAL_TARGET_LEAKAGE,Liên quan trực tiếp đến Target (review_score <= 2); cấm dùng làm feature (W07).
+selected_review_score,float64,True,768,0.007723,5,Score/Timestamp/Count/Bool,olist_order_reviews_dataset.csv,AVAILABLE_AFTER_REVIEW,CRITICAL_TARGET_LEAKAGE,Liên quan trực tiếp đến Target (review_score <= 2); cấm dùng làm feature (W07).
+selected_review_creation_date,datetime64[us],True,768,0.007723,636,Score/Timestamp/Count/Bool,olist_order_reviews_dataset.csv,AVAILABLE_AFTER_REVIEW,CRITICAL_TARGET_LEAKAGE,Liên quan trực tiếp đến Target (review_score <= 2); cấm dùng làm feature (W07).
+selected_review_answer_timestamp,datetime64[us],True,768,0.007723,97939,Score/Timestamp/Count/Bool,olist_order_reviews_dataset.csv,AVAILABLE_AFTER_REVIEW,CRITICAL_TARGET_LEAKAGE,Liên quan trực tiếp đến Target (review_score <= 2); cấm dùng làm feature (W07).
+has_review_comment,bool,False,0,0.0,2,Score/Timestamp/Count/Bool,olist_order_reviews_dataset.csv,AVAILABLE_AFTER_REVIEW,CRITICAL_TARGET_LEAKAGE,Liên quan trực tiếp đến Target (review_score <= 2); cấm dùng làm feature (W07).
+review_score,float64,True,768,0.007723,5,Score/Timestamp/Count/Bool,olist_order_reviews_dataset.csv,AVAILABLE_AFTER_REVIEW,CRITICAL_TARGET_LEAKAGE,Liên quan trực tiếp đến Target (review_score <= 2); cấm dùng làm feature (W07).
+has_items,bool,False,0,0.0,2,Count/Category/Bool,order_items_enriched + products_enriched + sellers_enriched,UNKNOWN,LOW,Tổng hợp giá trị/số lượng mặt hàng trong đơn; xác minh tại TASK 04.
+has_payment_record,bool,False,0,0.0,2,BRL/Count/Category/Bool,olist_order_payments_dataset.csv,UNKNOWN,LOW_CONDITIONAL,Cần xác minh ở TASK 04 xem thanh toán có hoàn tất trước cutoff hay không.
+has_review,bool,False,0,0.0,2,Score/Timestamp/Count/Bool,olist_order_reviews_dataset.csv,AVAILABLE_AFTER_REVIEW,CRITICAL_TARGET_LEAKAGE,Liên quan trực tiếp đến Target (review_score <= 2); cấm dùng làm feature (W07).
+order_items_total_amount,float64,True,775,0.007794,31057,BRL,order_items_enriched + products_enriched + sellers_enriched,UNKNOWN,LOW,Tổng hợp giá trị/số lượng mặt hàng trong đơn; xác minh tại TASK 04.
+payment_vs_order_value_diff,float64,True,776,0.007804,308,BRL/Count/Category/Bool,olist_order_payments_dataset.csv,UNKNOWN,LOW_CONDITIONAL,Cần xác minh ở TASK 04 xem thanh toán có hoàn tất trước cutoff hay không.
+is_delivered,bool[pyarrow],False,0,0.0,2,Category/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Trạng thái cuối phản ánh kết quả giao/hủy hậu nghiệm (W07).
+is_canceled,bool[pyarrow],False,0,0.0,2,Category/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Trạng thái cuối phản ánh kết quả giao/hủy hậu nghiệm (W07).
+has_actual_delivery_date,bool,False,0,0.0,2,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+has_estimated_delivery_date,bool,False,0,0.0,1,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+has_delivery_date_pair,bool,False,0,0.0,2,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+delivery_delay_days,Int64,True,2965,0.029817,198,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+is_late,Int64,True,2965,0.029817,2,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+late_days,Int64,True,2965,0.029817,116,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+early_days,Int64,True,2965,0.029817,83,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+approval_before_purchase,bool,False,0,0.0,1,Timestamp/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_APPROVAL,MEDIUM,Chỉ hợp lệ nếu cutoff đặt sau bước duyệt thanh toán.
+carrier_before_approval,bool,False,0,0.0,2,Timestamp/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_HANDOFF,HIGH,Chỉ có sau khi bàn giao vận chuyển; cấm ở dự báo lúc đặt hàng (W07).
+carrier_before_purchase,bool,False,0,0.0,2,Timestamp/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_HANDOFF,HIGH,Chỉ có sau khi bàn giao vận chuyển; cấm ở dự báo lúc đặt hàng (W07).
+delivery_before_carrier,bool,False,0,0.0,2,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+delivery_before_purchase,bool,False,0,0.0,1,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+estimated_before_purchase,bool,False,0,0.0,1,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+shipping_limit_anomaly,bool,False,0,0.0,2,Timestamp/Bool,olist_order_items_dataset.csv,UNKNOWN,LOW_CONDITIONAL,Cần kiểm chứng ở TASK 04 thời điểm thiết lập shipping_limit_date.
+invalid_approval_duration,bool,False,0,0.0,1,Timestamp/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_APPROVAL,MEDIUM,Chỉ hợp lệ nếu cutoff đặt sau bước duyệt thanh toán.
+invalid_processing_duration,bool,False,0,0.0,2,Timestamp/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_HANDOFF,HIGH,Chỉ có sau khi bàn giao vận chuyển; cấm ở dự báo lúc đặt hàng (W07).
+invalid_transit_duration,bool,False,0,0.0,2,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+invalid_total_delivery_duration,bool,False,0,0.0,1,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+approval_time_hours,float64,True,160,0.001609,33475,Timestamp/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_APPROVAL,MEDIUM,Chỉ hợp lệ nếu cutoff đặt sau bước duyệt thanh toán.
+processing_time_hours,float64,True,1949,0.0196,88191,Timestamp/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_HANDOFF,HIGH,Chỉ có sau khi bàn giao vận chuyển; cấm ở dự báo lúc đặt hàng (W07).
+transit_time_hours,float64,True,2989,0.030058,92216,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+total_delivery_time_hours,float64,True,2965,0.029817,93809,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+estimated_delivery_window_days,Int64,False,0,0.0,104,Timestamp/Days,olist_orders_dataset.csv,AVAILABLE_AT_PURCHASE,NONE,Ngày giao dự kiến được hiển thị cho khách lúc đặt đơn.
+eligible_for_delivery_kpi,bool,False,0,0.0,2,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+eligible_for_processing_kpi,bool,False,0,0.0,2,Timestamp/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_HANDOFF,HIGH,Chỉ có sau khi bàn giao vận chuyển; cấm ở dự báo lúc đặt hàng (W07).
+eligible_for_transit_kpi,bool,False,0,0.0,2,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+eligible_for_post_delivery_review_analysis,bool,False,0,0.0,2,Timestamp/Days/Hours/Bool,olist_orders_dataset.csv,AVAILABLE_AFTER_DELIVERY,CRITICAL,Biến hậu nghiệm sau giao hàng — cấm tuyệt đối cho dự báo sớm (W07).
+purchase_year,int64,False,0,0.0,3,Timestamp/Calendar,olist_orders_dataset.csv,AVAILABLE_AT_PURCHASE,NONE,Có sẵn tại thời điểm đặt hàng; cờ ổn định thời gian chỉ dùng tổ chức/lọc Dashboard.
+purchase_month,int64,False,0,0.0,12,Timestamp/Calendar,olist_orders_dataset.csv,AVAILABLE_AT_PURCHASE,NONE,Có sẵn tại thời điểm đặt hàng; cờ ổn định thời gian chỉ dùng tổ chức/lọc Dashboard.
+purchase_year_month,string,False,0,0.0,25,Timestamp/Calendar,olist_orders_dataset.csv,AVAILABLE_AT_PURCHASE,NONE,Có sẵn tại thời điểm đặt hàng; cờ ổn định thời gian chỉ dùng tổ chức/lọc Dashboard.
+purchase_quarter,string,False,0,0.0,10,Timestamp/Calendar,olist_orders_dataset.csv,AVAILABLE_AT_PURCHASE,NONE,Có sẵn tại thời điểm đặt hàng; cờ ổn định thời gian chỉ dùng tổ chức/lọc Dashboard.
+purchase_day_of_week,int64,False,0,0.0,7,Timestamp/Calendar,olist_orders_dataset.csv,AVAILABLE_AT_PURCHASE,NONE,Có sẵn tại thời điểm đặt hàng; cờ ổn định thời gian chỉ dùng tổ chức/lọc Dashboard.
+purchase_hour,int64,False,0,0.0,24,Timestamp/Calendar,olist_orders_dataset.csv,AVAILABLE_AT_PURCHASE,NONE,Có sẵn tại thời điểm đặt hàng; cờ ổn định thời gian chỉ dùng tổ chức/lọc Dashboard.
+is_stable_analysis_period,bool,False,0,0.0,2,Timestamp/Calendar,olist_orders_dataset.csv,AVAILABLE_AT_PURCHASE,NONE,Có sẵn tại thời điểm đặt hàng; cờ ổn định thời gian chỉ dùng tổ chức/lọc Dashboard.
+boundary_period_flag,bool,False,0,0.0,2,Timestamp/Calendar,olist_orders_dataset.csv,AVAILABLE_AT_PURCHASE,NONE,Có sẵn tại thời điểm đặt hàng; cờ ổn định thời gian chỉ dùng tổ chức/lọc Dashboard.
+low_sample_period_flag,bool,False,0,0.0,2,Timestamp/Calendar,olist_orders_dataset.csv,AVAILABLE_AT_PURCHASE,NONE,Có sẵn tại thời điểm đặt hàng; cờ ổn định thời gian chỉ dùng tổ chức/lọc Dashboard.

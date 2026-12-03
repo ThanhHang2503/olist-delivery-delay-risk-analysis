@@ -1,0 +1,18 @@
+{
+  "run1_sec": 573.9113,
+  "run2_sec": 524.5464,
+  "run1_peak_rss_mb": 1029.86,
+  "run2_peak_rss_mb": 1002.7,
+  "run1_tracemalloc_mb": 610.61,
+  "run2_tracemalloc_mb": 609.3,
+  "deterministic_files_checked": 65,
+  "deterministic_sha256_identical": 65,
+  "deterministic_diff_files": [],
+  "joblib_files_checked": 4,
+  "joblib_sha256_identical": 4,
+  "logical_preprocessor_medians_match": true,
+  "logical_preprocessor_scales_match": true,
+  "logical_ohe_categories_match": true,
+  "split_hashes_match": true,
+  "cv_hashes_match": true
+}

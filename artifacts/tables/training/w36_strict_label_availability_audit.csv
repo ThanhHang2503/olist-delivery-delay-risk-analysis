@@ -1,0 +1,14 @@
+Scope,Effective_Count,Cutoff_Timestamp,Count_Strictly_LT,Count_Equal_Cutoff,Count_GT_Cutoff,Count_Missing_Label_Time,Illegal_Included_Count,Status
+Outer_Effective_Train,62654,2018-04-12 15:35:25,62654,0,0,0,0,PASS
+Outer_Effective_Validation,11560,2018-06-19 08:56:46,11560,0,0,0,0,PASS
+CV_Fold_1_Train_Effective,21244,2017-09-10 18:45:15,21244,0,0,0,0,PASS
+CV_Fold_1_Val_Effective,8588,2018-04-12 15:35:25,8588,0,0,0,0,PASS
+CV_Fold_2_Train_Effective,29679,2017-11-09 19:07:00,29679,0,0,0,0,PASS
+CV_Fold_2_Val_Effective,8590,2018-04-12 15:35:25,8590,0,0,0,0,PASS
+CV_Fold_3_Train_Effective,35472,2017-12-12 10:50:34,35472,0,0,0,0,PASS
+CV_Fold_3_Val_Effective,8571,2018-04-12 15:35:25,8571,0,0,0,0,PASS
+CV_Fold_4_Train_Effective,45174,2018-01-26 01:13:41,45174,0,0,0,0,PASS
+CV_Fold_4_Val_Effective,8541,2018-04-12 15:35:25,8541,0,0,0,0,PASS
+CV_Fold_5_Train_Effective,53214,2018-03-04 19:15:27,53214,0,0,0,0,PASS
+CV_Fold_5_Val_Effective,5231,2018-04-12 15:35:25,5231,0,0,0,0,PASS
+Technical_Fixture_4_Cases,1,2018-04-12 15:35:25,1,0,0,0,0,PASS

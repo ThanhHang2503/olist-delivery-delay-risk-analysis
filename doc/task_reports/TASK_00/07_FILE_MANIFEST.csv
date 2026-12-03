@@ -1,0 +1,31 @@
+File_Path,Action,Purpose,Size_Bytes,Status,Notes
+.gitignore,CREATED,Loại trừ .venv cache secrets dữ liệu/model/video lớn khỏi Git,1123,ACTIVE,TASK 00.7
+README.md,CREATED,Tài liệu giới thiệu tổng quan cấu trúc cài đặt và trạng thái thực tế,6202,ACTIVE,TASK 00.7
+requirements.txt,CREATED,Danh sách 19 thư viện cốt lõi ghim phiên bản chính xác,309,ACTIVE,TASK 00.3
+requirements-lock.txt,CREATED,Khóa toàn bộ cây phụ thuộc xuất từ pip freeze,2570,ACTIVE,TASK 00.3
+main.py,CREATED,Entry point kiểm tra nền tảng cấu hình thư mục và import thư viện,4810,ACTIVE,TASK 00.8
+configs/project_config.yaml,CREATED,Cấu hình đề tài đường dẫn dataset target và phạm vi Streamlit,2885,ACTIVE,TASK 00.5
+configs/experiment_config.yaml,CREATED,Cấu hình temporal split 70/15/15 seed=42 leakage control và metrics,1235,ACTIVE,TASK 00.5
+configs/model_config.yaml,CREATED,Cấu hình Baseline và 4 mô hình ứng viên không chọn trước winner,1247,ACTIVE,TASK 00.5
+src/__init__.py,CREATED,Đánh dấu gói Python src,70,ACTIVE,TASK 00.4
+src/utils/__init__.py,CREATED,Xuất tiện ích quản lý đường dẫn và nạp YAML,323,ACTIVE,TASK 00.5
+src/utils/paths.py,CREATED,Quản lý đường dẫn động bằng pathlib,524,ACTIVE,TASK 00.5
+src/utils/config_loader.py,CREATED,Đọc và kiểm tra tính hợp lệ cơ bản của các tệp YAML cấu hình,1139,ACTIVE,TASK 00.5
+tests/test_project_foundation.py,CREATED,Bộ kiểm thử pytest cho cấu trúc đường dẫn config imports và main.py,5153,ACTIVE,TASK 00.8
+doc/requirements/PROJECT_REQUIREMENTS_V1.1.md,CREATED,Bản đặc tả yêu cầu chính thức V1.1 (mục A-J),12402,ACTIVE,TASK 00.6
+doc/requirements/REQUIREMENTS_TRACEABILITY_MATRIX.csv,CREATED,Ma trận truy vết 18 nhóm yêu cầu (REQ-001..REQ-018),6372,ACTIVE,TASK 00.6
+doc/requirements/WORKING_RULES.md,CREATED,Quy định làm việc trung thực khoa học và kiểm soát Git,3315,ACTIVE,TASK 00.6
+doc/requirements/PROJECT_ROADMAP.md,CREATED,Lộ trình 15 task (TASK 00..TASK 14),13834,ACTIVE,TASK 00.6
+doc/requirements/PROJECT_STATUS.csv,CREATED,Bảng theo dõi trạng thái 15 task,3296,ACTIVE,TASK 00.6
+doc/logs/AI_USE_LOG.csv,CREATED,Nhật ký sử dụng AI có kiểm chứng,910,ACTIVE,TASK 00.8
+doc/logs/CONTRIBUTION_LOG.csv,CREATED,Nhật ký đóng góp thực tế,1017,ACTIVE,TASK 00.8
+doc/logs/DECISION_LOG.md,CREATED,Nhật ký quyết định kỹ thuật,1955,ACTIVE,TASK 00.8
+doc/task_reports/TASK_00/00_PRE00_AND_REPOSITORY_CHECK.md,CREATED,Báo cáo kiểm tra thư mục Git remote nhánh và GitHub visibility,4264,ACTIVE,TASK 00.9
+doc/task_reports/TASK_00/01_HARDWARE_AND_ENVIRONMENT_AUDIT.md,CREATED,Báo cáo phần cứng phần mềm và khuyến nghị cấu hình CPU,3911,ACTIVE,TASK 00.2
+doc/task_reports/TASK_00/02_DEPENDENCY_SETUP_REPORT.md,CREATED,Báo cáo cài đặt 19 thư viện pip check và import,2867,ACTIVE,TASK 00.3
+doc/task_reports/TASK_00/03_PROJECT_STRUCTURE.md,CREATED,Báo cáo cấu trúc thư mục và quyết định kỹ thuật,5314,ACTIVE,TASK 00.4
+doc/task_reports/TASK_00/04_CONFIGURATION_REPORT.md,CREATED,Báo cáo cấu hình trung tâm YAML,4661,ACTIVE,TASK 00.5
+doc/task_reports/TASK_00/05_REQUIREMENTS_COVERAGE.csv,CREATED,Đối chiếu mức độ bao phủ đặc tả V1.1,4147,ACTIVE,TASK 00.6
+doc/task_reports/TASK_00/06_TEST_RESULTS.md,CREATED,Báo cáo kết quả kiểm thử 24 hạng mục và pytest,4237,ACTIVE,TASK 00.9
+doc/task_reports/TASK_00/07_FILE_MANIFEST.csv,CREATED,Bảng kê các tệp tạo mới trong TASK 00,N/A,ACTIVE,TASK 00.9
+doc/task_reports/TASK_00/08_TASK_00_FINAL_REPORT.md,CREATED,Báo cáo tổng hợp cuối TASK 00 và Acceptance Criteria,6270,ACTIVE,TASK 00.9

@@ -1,0 +1,4 @@
+Scope_Level,Total_Count,Positive_Count_le_2,Negative_Count_gt_2,Positive_Rate,Unlabeled_Orders,Notes
+Record-level (all review rows),99224,14575,84649,0.14689,768,Thống kê thô cấp bản ghi review (không dùng làm tỷ lệ target cấp order_id chính thức).
+Order-level preliminary (keep latest review),98673,14495,84178,0.146899,768,Thống kê sơ bộ cấp order_id nếu giữ bản ghi đánh giá mới nhất.
+Order-level preliminary (keep earliest review),98673,14475,84198,0.146697,768,Thống kê sơ bộ cấp order_id nếu giữ bản ghi đánh giá đầu tiên.

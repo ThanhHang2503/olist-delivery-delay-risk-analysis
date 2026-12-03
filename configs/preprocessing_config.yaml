@@ -1,0 +1,30 @@
+preprocessing:
+  version: "1.0"
+  fit_scope_policy: "EFFECTIVE_TRAIN_ONLY_OR_FOLD_TRAIN_ONLY"
+  random_seed: 42
+  numerical:
+    continuous_imputation: "median"
+    historical_rate_imputation: "median"
+    historical_count_imputation: "median_or_keep_zero"
+    scaling_for_linear: "StandardScaler(with_mean=False)"
+    scaling_for_tree: "none"
+    add_missing_indicator_to_avoid_duplicates: false
+    notes: "Existing missing_weight_flag, missing_volume_flag, missing_distance_flag, seller_cold_start_flag, route_cold_start_flag already encode cold-start/missingness without distorting historical rates to 0%."
+  categorical:
+    columns:
+      - "customer_state_clean"
+      - "primary_seller_state"
+      - "route_pair"
+      - "primary_category_english"
+      - "primary_payment_type"
+    missing_strategy: "constant"
+    missing_fill_value: "__MISSING__"
+    encoder: "OneHotEncoder"
+    handle_unknown: "ignore"
+    sparse_output: true
+    rare_category_min_frequency: null
+    notes: "OHE preserves interpretability and prevents unseen category failures; high cardinality (route_pair/category) monitored on Train categories."
+  pipelines:
+    LINEAR_PREPROCESSOR: "Median Impute + StandardScaler(with_mean=False) on continuous/count + OHE(handle_unknown=ignore) on categorical + passthrough binary"
+    TREE_PREPROCESSOR: "Median Impute on numerical + OHE(handle_unknown=ignore) on categorical + passthrough binary (no unnecessary scaling)"
+    DUMMY_PREPROCESSOR: "Constant/passthrough representation aligned on identical population without target/metadata leakage"

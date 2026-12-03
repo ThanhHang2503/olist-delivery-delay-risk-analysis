@@ -1,0 +1,26 @@
+Table_Name,Column_Name,Rule_Name,Comparable_Rows,Invalid_Or_Flagged_Count,Rate,Notes
+olist_orders_dataset.csv,timestamps,order_approved_at < order_purchase_timestamp,99281,0,0.0,Mốc thời gian có thứ tự bất hợp lý
+olist_orders_dataset.csv,timestamps,order_delivered_carrier_date < order_approved_at (negative processing after approval),97644,1359,0.013918,Mốc thời gian có thứ tự bất hợp lý
+olist_orders_dataset.csv,timestamps,order_delivered_carrier_date < order_purchase_timestamp (negative processing time),97658,166,0.0017,Mốc thời gian có thứ tự bất hợp lý
+olist_orders_dataset.csv,timestamps,order_delivered_customer_date < order_delivered_carrier_date (negative transit time),96475,23,0.000238,Mốc thời gian có thứ tự bất hợp lý
+olist_orders_dataset.csv,timestamps,order_delivered_customer_date < order_purchase_timestamp (delivered before purchase),96476,0,0.0,Mốc thời gian có thứ tự bất hợp lý
+olist_orders_dataset.csv,timestamps,order_estimated_delivery_date < order_purchase_timestamp (invalid estimated date),99441,0,0.0,Mốc thời gian có thứ tự bất hợp lý
+olist_order_items_dataset.csv,price,price <= 0,112650,0,0.0,Giá sản phẩm <= 0 không hợp lệ về thương mại
+olist_order_items_dataset.csv,freight_value,freight_value < 0,112650,0,0.0,Phí vận chuyển âm
+olist_order_items_dataset.csv,freight_value,freight_value == 0 (free shipping candidate),112650,383,0.0034,"Phí vận chuyển bằng 0 (cần xem xét miễn phí vận chuyển, không mặc định là lỗi)"
+olist_order_payments_dataset.csv,payment_value,payment_value < 0,103886,0,0.0,Giá trị thanh toán âm
+olist_order_payments_dataset.csv,payment_value,payment_value == 0,103886,9,8.7e-05,Giá trị thanh toán bằng 0 (ví dụ voucher/không xác định)
+olist_order_payments_dataset.csv,payment_installments,payment_installments <= 0,103886,2,1.9e-05,Số kỳ trả góp <= 0 bất thường
+olist_order_reviews_dataset.csv,review_score,review_score not in [1..5],99224,0,0.0,"Điểm đánh giá ngoài miền [1, 5]"
+olist_order_reviews_dataset.csv,review_answer_timestamp,answer < creation,99224,0,0.0,Thời điểm trả lời đánh giá sớm hơn ngày tạo đánh giá
+olist_products_dataset.csv,product_weight_g,product_weight_g < 0,32949,0,0.0,Kích thước/khối lượng âm
+olist_products_dataset.csv,product_weight_g,product_weight_g == 0,32949,4,0.000121,Kích thước/khối lượng bằng 0 không hợp lý với hàng vật lý
+olist_products_dataset.csv,product_length_cm,product_length_cm < 0,32949,0,0.0,Kích thước/khối lượng âm
+olist_products_dataset.csv,product_length_cm,product_length_cm == 0,32949,0,0.0,Kích thước/khối lượng bằng 0 không hợp lý với hàng vật lý
+olist_products_dataset.csv,product_height_cm,product_height_cm < 0,32949,0,0.0,Kích thước/khối lượng âm
+olist_products_dataset.csv,product_height_cm,product_height_cm == 0,32949,0,0.0,Kích thước/khối lượng bằng 0 không hợp lý với hàng vật lý
+olist_products_dataset.csv,product_width_cm,product_width_cm < 0,32949,0,0.0,Kích thước/khối lượng âm
+olist_products_dataset.csv,product_width_cm,product_width_cm == 0,32949,0,0.0,Kích thước/khối lượng bằng 0 không hợp lý với hàng vật lý
+olist_geolocation_dataset.csv,geolocation_lat,"lat outside [-90, 90]",1000163,0,0.0,Vĩ độ ngoài phạm vi Trái Đất
+olist_geolocation_dataset.csv,geolocation_lng,"lng outside [-180, 180]",1000163,0,0.0,Kinh độ ngoài phạm vi Trái Đất
+olist_geolocation_dataset.csv,geolocation_lat/lng,outside approximate Brazil bounding box,1000163,31,3.1e-05,"Tọa độ nằm ngoài khung địa lý Brazil ([-34, 6] lat, [-74.5, -28] lng)"

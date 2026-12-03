@@ -1,0 +1,5 @@
+Metric,Count,Rate
+Total Model-Eligible Orders,94472,1.0
+Route Has Delivery History (>=1 completed before T1),93746,0.9923151833347447
+Route Cold-Start (0 completed deliveries before T1),726,0.007684816665255314
+Route Low History (<5 completed deliveries before T1),2025,0.021434922516724533

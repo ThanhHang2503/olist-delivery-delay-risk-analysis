@@ -1,0 +1,106 @@
+File_Path,Action,Purpose,Size_Bytes,SHA256_If_Applicable,Status,Notes
+configs/eda_config.yaml,CREATED,TASK 03 code/config/metadata/artifact,1937,ea21fcf9f2b208f3eeda2c6218f486320cda987ff079fa9b8a7102b06679d958,VERIFIED,Generated/verified in TASK 03
+configs/project_config.yaml,UPDATED,TASK 03 code/config/metadata/artifact,2881,32e27cb614011d865c93580730bc236a3af09b87cf593b875fea216896b3e178,VERIFIED,Generated/verified in TASK 03
+src/business_analysis/__init__.py,CREATED,Reusable TASK 03 analytics/EDA Python module,111,576fb71422a82577a63fd17b6aba3da52cfbeb6ca652f5fffd5c1e38bce8e2a8,VERIFIED,Generated/verified in TASK 03
+src/business_analysis/bias_analysis.py,CREATED,Reusable TASK 03 analytics/EDA Python module,17432,8047b6ca48d7d8310dde1e99ace0e8a5fc7df6975757a44f983a99af37209674,VERIFIED,Generated/verified in TASK 03
+src/business_analysis/contribution_analysis.py,CREATED,Reusable TASK 03 analytics/EDA Python module,16882,58aa1e996c0a6a0d0fba7fdd033ea9355596fe3e3ac71aafe57115ef264e9e59,VERIFIED,Generated/verified in TASK 03
+src/business_analysis/customer_experience.py,CREATED,Reusable TASK 03 analytics/EDA Python module,8016,a0f5144445c7ed930304d7148d50168cbeea71ff6148d86ffc6e34c5769e1c3b,VERIFIED,Generated/verified in TASK 03
+src/business_analysis/geographic_analysis.py,CREATED,Reusable TASK 03 analytics/EDA Python module,11811,d58a3f1469f57d02749308f22b67c7dffac9ca977a1031782f9c65738b93cf02,VERIFIED,Generated/verified in TASK 03
+src/business_analysis/insight_generator.py,CREATED,Reusable TASK 03 analytics/EDA Python module,59734,63e5d85e18d397a018ed1b1b425fa45cf5323b951bbf309ef4affc9aca77935d,VERIFIED,Generated/verified in TASK 03
+src/business_analysis/kpi.py,CREATED,Reusable TASK 03 analytics/EDA Python module,18699,0797cc82aa55b0d1edaaf8cde4c57bfdb1db0ac4c481a14114255b4dbdf2d3d0,VERIFIED,Generated/verified in TASK 03
+src/business_analysis/population.py,CREATED,Reusable TASK 03 analytics/EDA Python module,13055,413fb0860caa6d1d2a6ade9edad6f4f483a958fd563effb363575f1290281d85,VERIFIED,Generated/verified in TASK 03
+src/business_analysis/product_analysis.py,CREATED,Reusable TASK 03 analytics/EDA Python module,10188,2a0bd783af867ae9a934c8cf3e3adc4c38467152497c188c56496d412bac7459,VERIFIED,Generated/verified in TASK 03
+src/business_analysis/seller_analysis.py,CREATED,Reusable TASK 03 analytics/EDA Python module,8835,ee8de9409943a7d6ce819a9b53e7a535deaea2b1cc8af1d0e40da7609a116e27,VERIFIED,Generated/verified in TASK 03
+src/business_analysis/statistical_tests.py,CREATED,Reusable TASK 03 analytics/EDA Python module,32371,2cde202db5ec224a3d0d732ab8c95dc97cc68cb25c2720473c7a26f0a91af0ed,VERIFIED,Generated/verified in TASK 03
+src/business_analysis/temporal_analysis.py,CREATED,Reusable TASK 03 analytics/EDA Python module,10213,a9db2cfa8fd5cb8cacdfc52ac8f471d002c0adec287a1a873f2a599e384080b8,VERIFIED,Generated/verified in TASK 03
+src/eda/__init__.py,CREATED,Reusable TASK 03 analytics/EDA Python module,87,05519c4aa1c958b8bdfd2ce9cd45199c06b9dca0f82cc8ca6be57e84332031e7,VERIFIED,Generated/verified in TASK 03
+src/eda/descriptive_statistics.py,CREATED,Reusable TASK 03 analytics/EDA Python module,8274,d3182d58321ec1b529c6b399ea3db298cfaf4072832e944f7edeeac0ae4adb33,VERIFIED,Generated/verified in TASK 03
+src/eda/run_eda.py,CREATED,Reusable TASK 03 analytics/EDA Python module,5776,96428f6f0d796de9de54f517be258b2ebeeb9506775e72e1ee22d32b0e1a89e5,VERIFIED,Generated/verified in TASK 03
+src/eda/univariate_bivariate_multivariate.py,CREATED,Reusable TASK 03 analytics/EDA Python module,13926,4e06f055a9d8cc7d6cd1f56d44f1e22b63ee37a4ff89c18e7852e7f94c40ff5d,VERIFIED,Generated/verified in TASK 03
+src/eda/visualization.py,CREATED,Reusable TASK 03 analytics/EDA Python module,32009,87e3fda7667853ad3f14e256a98ba02aa1f4f07f1cb08aff10a9b7d61163c93a,VERIFIED,Generated/verified in TASK 03
+tests/test_task03_eda.py,CREATED,TASK 03 code/config/metadata/artifact,16297,f44adf193229e1c98b33e65863c6abf16417a84a5f5bc3976d1dca2e374aaef9,VERIFIED,Generated/verified in TASK 03
+data/metadata/business_question_analysis_v3.csv,CREATED,"Registry, canonical Q01-Q28, contract, or feature candidate notes",16465,f3942a9cefa726769cf4e463def2c37458447e170e9fe94c52cad2130b797e72,VERIFIED,Generated/verified in TASK 03
+data/metadata/dashboard_analytics_contract.yaml,CREATED,"Registry, canonical Q01-Q28, contract, or feature candidate notes",2903,474127ae90a8d60b8709d9d4618b81725400e52cbfd1aaef27be50736af6801b,VERIFIED,Generated/verified in TASK 03
+data/metadata/feature_candidate_notes.csv,CREATED,"Registry, canonical Q01-Q28, contract, or feature candidate notes",2924,bed7388bf825ff7fa3347a00058b30eb233d39e5adc293e44d9e12ac2d0bb82d,VERIFIED,Generated/verified in TASK 03
+data/metadata/kpi_registry.csv,CREATED,"Registry, canonical Q01-Q28, contract, or feature candidate notes",11111,60f48031a5259b38f4c59109dc982c093033942b8146805fd209498497df7678,VERIFIED,Generated/verified in TASK 03
+data/metadata/population_registry.csv,CREATED,"Registry, canonical Q01-Q28, contract, or feature candidate notes",3932,08ea8e8a8772c37a64e2e5bde1975270b05bb02998940db0bc9ef325e6d54c1c,VERIFIED,Generated/verified in TASK 03
+artifacts/business_insights/business_insight_registry.csv,CREATED,Business insight registry / actions / case studies,15934,af3c032bbe2f798c11c84c67ef02f58006aa93bebbff41c8c44637770bd37691,VERIFIED,Generated/verified in TASK 03
+artifacts/business_insights/business_insights.md,CREATED,Business insight registry / actions / case studies,15560,62eee64010dd7afbef896bb3b818ba5da260896201fa773cd663a9fe4b95a813,VERIFIED,Generated/verified in TASK 03
+artifacts/business_insights/monthly_diagnostic_case_studies.md,CREATED,Business insight registry / actions / case studies,8816,36e75b754a3d0bcb635c0518a44792cead3e5b73670f519cfa3f67b2febd12f2,VERIFIED,Generated/verified in TASK 03
+artifacts/business_insights/recommended_actions.csv,CREATED,Business insight registry / actions / case studies,4397,8c23f22d5c5747ebdbf4edd2076edacade9e3c345faa890a88f69b93ab01953d,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/business_sensitivity_summary.csv,CREATED,EDA / Statistical / Bias output table,3009,69ec77ecaacb677e1bd4de46e0b2110bdc0596037e213d0b4b1cb3fa0b204747,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/categorical_summary.csv,CREATED,EDA / Statistical / Bias output table,4067,cfd34b638134f847f9e7164528a1a8daf9384f71bea00597183c345371ef44ba,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/category_pareto_analysis.csv,CREATED,EDA / Statistical / Bias output table,11623,4dfa180fb444ad07006c5fbd32f9b52b5e2a40e0693160bc74e02b718d1acf0e,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/category_participation_analysis.csv,CREATED,EDA / Statistical / Bias output table,23053,7260822d71ddeec7bad23a86e9d093c19b869088d24f014b9920c247ef76a6a1,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/contingency_tables.csv,CREATED,EDA / Statistical / Bias output table,1622,5b8ee34fe66a9051adaf59a531fefb8e92f6601f5a3d238b554c8c282bd7b33f,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/correlation_matrix.csv,CREATED,EDA / Statistical / Bias output table,9867,3380962d59ae1161a14ededc34a61abf2933b93fbca13eb2e60299fd21d1479d,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/customer_city_analysis.csv,CREATED,EDA / Statistical / Bias output table,887015,8cf75e4c7cff0517614d7984c68e32f1b8723b87bb1f678bd66263acfe8b3ba3,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/customer_experience_segments.csv,CREATED,EDA / Statistical / Bias output table,4270,3095e16c1a798431fdd1b4f13233d4de5af9eec87121e80f7685fd4d564cd688,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/customer_state_analysis.csv,CREATED,EDA / Statistical / Bias output table,6667,5ebaf753635b015d6e67085144c0e52046bd983119e3105bf576d55eaf61465c,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/dataset_overview.csv,CREATED,EDA / Statistical / Bias output table,997,cdb176536a7b357372d20d00bd45396a87bf15591288f970a786a378bd71efae,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/delay_severity_vs_low_review.csv,CREATED,EDA / Statistical / Bias output table,1843,f79c03b2377cebf1c454a9130a99b0bc259bf68bd1ebf422a61190de6e651a4a,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/delay_vs_review.csv,CREATED,EDA / Statistical / Bias output table,1366,d9e12130778e537c0bbdac7bbd4c45a6be05b7c767d75903cb90c7289ab0b480,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/delivery_delay_distribution.csv,CREATED,EDA / Statistical / Bias output table,1389,fa72a95b6d5a1a634277c8bc0b14c6a95200282efb9d70fa621371e5c50f6aa3,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/delivery_eligibility_bias.csv,CREATED,EDA / Statistical / Bias output table,1309,74be0487fae7b50c1e7b8c835591f225ce059658020f7a38b6f198d15d4d6e93,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/delivery_route_analysis.csv,CREATED,EDA / Statistical / Bias output table,95376,a478c77f0906d9d299fb35783ddaf63fcfaf514a1ec694629daaaf4b031852c7,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/delivery_severity_analysis.csv,CREATED,EDA / Statistical / Bias output table,1548,6939c0a40ee9d43fae2c495e87353ef340bee9c6621421dfaa2b84cc72b0b4df,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/delivery_status_summary.csv,CREATED,EDA / Statistical / Bias output table,837,eda47a04b11bd4c687ebf70f8c3ce2abf1a66595ccb9870e07a272bf01f88f17,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/descriptive_statistics.csv,CREATED,EDA / Statistical / Bias output table,7875,187e15f111900b9676724f767a25dbd1cdc16be18a7af96ca6fb1c9c454f0bb5,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/distance_analysis.csv,CREATED,EDA / Statistical / Bias output table,1666,05ed4608feef58060d5819b53330691ec7900d970078e25f95b8ee1ef459846f,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/distribution_summary.csv,CREATED,EDA / Statistical / Bias output table,8537,e1ebdde25ba4cd5e1d5ca64b56747ef6fee5adfaa3a6dcfd61075d2cd4264c20,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/eda_run_summary.json,CREATED,EDA / Statistical / Bias output table,2514,715f32378c9d8d43f1e90024a66e1237dfb716d693db95b8ca0c3fb166a1c014,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/effect_size_summary.csv,CREATED,EDA / Statistical / Bias output table,1966,99528bbeca5428406efbc251befef2e454de74a89b664d9101063d99733512b8,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/geographic_coverage_bias.csv,CREATED,EDA / Statistical / Bias output table,1316,92958f314ab24208add111ea7330a0df4b39befed19e140bcee79245512ec220,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/geolocation_sensitivity.csv,CREATED,EDA / Statistical / Bias output table,506,fbab63af54f05dfe61ce59b4a3c1a64591a21837d902d50dab0be1a01606b4c4,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/missing_analysis.csv,CREATED,EDA / Statistical / Bias output table,6999,c90f2bd26abee2c03c5ea00027cde1ff4070a324eacb7548639d3e405b6a9d7f,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/monthly_anomaly_candidates.csv,CREATED,EDA / Statistical / Bias output table,2665,c4346bce6e1cefdfc965a370129dd579f82d084ee88483ca513a08353121771e,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/monthly_change_summary.csv,CREATED,EDA / Statistical / Bias output table,3657,714dfe08f3424d1fd6b2befc44bb562de80bd73589cbd637f70be090000b90e0,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/monthly_composition_effect.csv,CREATED,EDA / Statistical / Bias output table,71298,b4772460e89454d86f28155c9c75822fe9fc35986b8845a0e6710921b94bb359,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/monthly_group_contribution.csv,CREATED,EDA / Statistical / Bias output table,677173,49a5ca7e32979026de3aa0c8f3643cce49319076d6f5b903a0357d7ebaca7dc3,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/monthly_kpi_comparison.csv,CREATED,EDA / Statistical / Bias output table,7072,002389771592e2a5da39a34be0ab9ea83c1b5c545130a731bd7395680ebac978,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/monthly_kpis.csv,CREATED,EDA / Statistical / Bias output table,11731,69de80bfd43525ec330febbd57246637406efcabe9abf9bf1927645eb91d2ca3,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/monthly_kpis_by_delivery_month.csv,CREATED,EDA / Statistical / Bias output table,11705,01bb84ffb2fb4350e65cf56c37ab84a94a73d5f9afbd69749b395100a1409a22,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/monthly_kpis_by_review_month.csv,CREATED,EDA / Statistical / Bias output table,11180,6028a9af2eae9200e961a3507494599c461f387857726ba286f1456cb2b60c96,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/monthly_rate_effect.csv,CREATED,EDA / Statistical / Bias output table,71364,432255f58be50ba6ba06454bc33da9d324b4cbc99d9e4d54186764bc58bfd6cd,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/multi_seller_analysis.csv,CREATED,EDA / Statistical / Bias output table,538,8b25da0bb3af234e28f837a6aa6c60a792ee0581ed851278c3c8e2d8c0343752,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/population_bias_comparison.csv,CREATED,EDA / Statistical / Bias output table,2840,94e9365c6ffb71e931615f10b515de0e8df6b1c9db8771634834d47cee8938c0,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/primary_category_analysis.csv,CREATED,EDA / Statistical / Bias output table,18787,65a0ab003c8afe153af5b382f6c7ba2e332275e28de305e0abe328b445bee7bb,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/processing_time_summary.csv,CREATED,EDA / Statistical / Bias output table,2186,af55102ea68d63fe30ae4f2316308ee3ff16e1844fd2f8021f887e6681536213,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/product_characteristic_analysis.csv,CREATED,EDA / Statistical / Bias output table,3649,542154351a93d921eed9144dffd659a5e414ee4473025396df4b874c8c6c2b66,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/quarterly_kpis.csv,CREATED,EDA / Statistical / Bias output table,1233,aa3c0e1187601ded9370457cdec6a281b9ce24d97359bba93d322e5bdb24d094,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/reproducibility_check.json,CREATED,EDA / Statistical / Bias output table,218,9637397269bfab439c236e10109c3c57a260dca1f90e33bc70fb8f16f6263c7c,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/review_availability_bias.csv,CREATED,EDA / Statistical / Bias output table,1287,3da769be840c7a7001fc3867f9bb829a3f890dedf24f0a40df9206f6c70ffa1d,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/review_conflict_sensitivity.csv,CREATED,EDA / Statistical / Bias output table,894,3cdb92a6e9e33446943eba8f5108da5c1d4eb1390bc0afdbe6e4c31e2a2c7d92,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/review_distribution.csv,CREATED,EDA / Statistical / Bias output table,1327,c41e7ad028a37d5be27c27ac29c44fcf3fbf219bfe8749c66e74a870ec0012b5,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/seller_performance.csv,CREATED,EDA / Statistical / Bias output table,853752,3ff87cbc5a208825f3b547059fa2c8ebf170970e5188dfddc71d5bfe1a9b4829,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/seller_sample_quality.csv,CREATED,EDA / Statistical / Bias output table,439,86e4dfdd2ce28c6f685d4ff19b797874dbb12c02e7654afdecbe09bfb3ccb955,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/seller_state_analysis.csv,CREATED,EDA / Statistical / Bias output table,12529,7d6cfe93d8d683612177d26cef3db5dd8f6bf2981f3a045535f53499af25a350,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/seller_volume_segments.csv,CREATED,EDA / Statistical / Bias output table,586,403af3638370158e3e0fec723bd20f632dfbfd20ce45f665317751a62e4818ba,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/statistical_assumption_checks.csv,CREATED,EDA / Statistical / Bias output table,1913,dc8999e746c79427c0ba1f3567f95fa3198ad4376914ddda14dc6874e90fab87,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/statistical_test_results.csv,CREATED,EDA / Statistical / Bias output table,3195,3f454a553c80e78dce2457b8ddb4a7c772d431856441b7ca4a2c31abf1f50c91,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/stratified_analysis.csv,CREATED,EDA / Statistical / Bias output table,4349,f214e84a40dcfe45340a45bc57f863e90f1022438f5d6372a54d516068a9fd4b,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/table_manifest.csv,CREATED,EDA / Statistical / Bias output table,16968,869b0a782e2f297a23afb294bd02f2bf2d7597a00f85568d8a1e56dd444c7142,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/temporal_coverage_bias.csv,CREATED,EDA / Statistical / Bias output table,1160,e4fb32f4d67d2c0982b11e2b44ef575baf65d3d669bb8329921c599e550841b5,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/transit_time_summary.csv,CREATED,EDA / Statistical / Bias output table,1806,0af2efaf5cb64ac009a1f5b30296242ee22258af90fdccdbe2696d975aef0961,VERIFIED,Generated/verified in TASK 03
+artifacts/tables/eda/yearly_kpis.csv,CREATED,EDA / Statistical / Bias output table,414,1d9c2ace113d81d9bb8cb5718f93b31af216c4bf1a143dab30c1c732d15a217c,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/contribution/peak_month_driver_contribution.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,162123,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/correlation/numeric_correlation_heatmap.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,455003,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/customer_experience/delay_severity_curve.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,227076,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/customer_experience/delay_vs_low_review.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,131573,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/customer_experience/on_time_low_review_segments.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,365606,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/delivery/delivery_delay_histogram.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,123442,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/delivery/processing_vs_transit_time.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,153149,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/distributions/categorical_overview.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,129845,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/distributions/numeric_distributions.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,263546,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/figure_manifest.csv,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,4825,33cc59168a159412ba237555d48905a65e872b58466f4947a42b10530641467f,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/geographic/distance_vs_late_rate.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,118793,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/geographic/interstate_vs_intrastate.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,106311,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/geographic/state_late_rate_vs_volume.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,180469,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/overview/kpi_summary_banner.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,225152,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/product/top_categories_late_rate.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,236458,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/product/weight_volume_vs_delay.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,114420,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/seller/seller_late_rate_vs_volume.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,319148,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/sensitivity/population_bias_comparison.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,177535,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/statistics/hypothesis_effect_sizes.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,209074,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/temporal/monthly_late_rate_trend.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,381685,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03
+artifacts/figures/eda/temporal/monthly_order_volume.png,CREATED,300 DPI Vietnamese EDA visualization or figure manifest,170351,IMAGE_BINARY,VERIFIED,Generated/verified in TASK 03

@@ -1,0 +1,140 @@
+{
+  "manifest_version": "1.0",
+  "gate_status": "PRE_TEST_GATE_PASS",
+  "locked_at": "2026-12-04T02:06:11",
+  "dataset_version": "Olist_v2_FE_v1",
+  "split_version": "SPLIT_T1_V1",
+  "cv_version": "EXPANDING_5FOLD_V1",
+  "main_model": {
+    "model_id": "random_forest_a_after_tuning",
+    "main_model_sha256": "8130bbb59c1e856ed11362e2e469301ddf7a312647f0f8adbc803c812e6cdf0c",
+    "locked_threshold": 0.1547673640213468,
+    "feature_schema_sha16": "1aee02907855f81e"
+  },
+  "ablation_lock_sha256": "6806f726cae71ff5fab2d9228c9a1279d0c8bc317657d824fc325af59f1b279f",
+  "pre_test_registry_sha256": "0eb1ab0ca9ac837c4104e521826348c0a194a534ea55ed0bf2a2e377196b113d",
+  "processed_parquets_sha256": {
+    "data/processed/feature_set_a.parquet": "2e10f43814d95599864dc74c3991ceada674b55bebf78b0005513db28d4a3238",
+    "data/processed/feature_set_b.parquet": "b82eb8c64e4cfed3ce8d0ddf41e5a625116090be2a5a99ede8a9ea4f40f7724e",
+    "data/processed/model_eligibility.parquet": "77b6435f8b7d29de37869665c8d07cd8636207183a8f2d7256bd4a8e256459f2",
+    "data/processed/model_targets.parquet": "fb9163437fd09954a2049f183871101581e534cddd25d2145b71f0f64c227022",
+    "data/processed/route_historical_features.parquet": "6e6e113bcf13130eafde8bd963bce9c2ebb42e17d67b767344de64c37f0289c4",
+    "data/processed/seller_historical_features.parquet": "b6b925ad8768a867285a0e3b82ce106c840b73322fa77e00a7655d4d5c05a3c2"
+  },
+  "registered_models": [
+    {
+      "Model_ID": "dummy_prior",
+      "Pipeline_Path": "models/baseline/dummy_prior.joblib",
+      "Pipeline_SHA256": "e248bd347c17382b4b0b3164a951bde43092544cb6bc0a67ba220262d187f14c",
+      "Locked_Opt_Threshold": 0.135745523031251
+    },
+    {
+      "Model_ID": "logistic_regression_a_before_tuning",
+      "Pipeline_Path": "models/trained/logistic_regression/feature_set_a/before_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "8639ea97bcd1daa34ce256ef83bed4fd3791d7390dda8dd24b6c5556d2874ecd",
+      "Locked_Opt_Threshold": 0.14926335480628913
+    },
+    {
+      "Model_ID": "decision_tree_a_before_tuning",
+      "Pipeline_Path": "models/trained/decision_tree/feature_set_a/before_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "e6434297586e4a970e0accde1ede6937db9da2e28dc02c58fda584c9b17e92de",
+      "Locked_Opt_Threshold": 0.0
+    },
+    {
+      "Model_ID": "random_forest_a_before_tuning",
+      "Pipeline_Path": "models/trained/random_forest/feature_set_a/before_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "c70b083ff59bb14b7d95cc4ed66ec84c9350b3801bca9ac3b553f2925e5e7ed0",
+      "Locked_Opt_Threshold": 0.18
+    },
+    {
+      "Model_ID": "lightgbm_a_before_tuning",
+      "Pipeline_Path": "models/trained/lightgbm/feature_set_a/before_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "1ae8fd1c9f398c40d757244e944e4dd153f43bc938f8f4d8aa0cc4c13601aad2",
+      "Locked_Opt_Threshold": 0.13877575876392867
+    },
+    {
+      "Model_ID": "logistic_regression_b_before_tuning",
+      "Pipeline_Path": "models/trained/logistic_regression/feature_set_b/before_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "9850a321ae6e9a1e0b98348b53969a8ebf7ce23c9dc1f9c8ef5be94e54209b46",
+      "Locked_Opt_Threshold": 0.17902826202028932
+    },
+    {
+      "Model_ID": "decision_tree_b_before_tuning",
+      "Pipeline_Path": "models/trained/decision_tree/feature_set_b/before_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "0c14836f86db05427ce0a72479ff11a3c65c259eceb21ba5abe992fcccbc9374",
+      "Locked_Opt_Threshold": 0.0
+    },
+    {
+      "Model_ID": "random_forest_b_before_tuning",
+      "Pipeline_Path": "models/trained/random_forest/feature_set_b/before_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "048c870f247bb9a170580918bf90f15f5e33178fb36d9960afa8ba6d54b5a35b",
+      "Locked_Opt_Threshold": 0.255
+    },
+    {
+      "Model_ID": "lightgbm_b_before_tuning",
+      "Pipeline_Path": "models/trained/lightgbm/feature_set_b/before_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "bf07d6b81984198627463a05a6ec249aa8f8be8f4d4137a5fbef08c58e882c72",
+      "Locked_Opt_Threshold": 0.12756133080600743
+    },
+    {
+      "Model_ID": "logistic_regression_a_after_tuning",
+      "Pipeline_Path": "models/trained/logistic_regression/feature_set_a/after_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "c635f09630e2d5c5b3b6f93ca8053c3e7bfd1d79371ceac9346ac1492a9a7d31",
+      "Locked_Opt_Threshold": 0.1512479822974165
+    },
+    {
+      "Model_ID": "logistic_regression_b_after_tuning",
+      "Pipeline_Path": "models/trained/logistic_regression/feature_set_b/after_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "834290e5af91ebac441edb37af23fbd264b06356dda13c564e3c733e4ed04f8d",
+      "Locked_Opt_Threshold": 0.1891542220810855
+    },
+    {
+      "Model_ID": "decision_tree_a_after_tuning",
+      "Pipeline_Path": "models/trained/decision_tree/feature_set_a/after_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "9cdafef9584bfcb7761710ef863703cec8abaf48c39d3470ac83814fa0985e6c",
+      "Locked_Opt_Threshold": 0.4948209610578309
+    },
+    {
+      "Model_ID": "decision_tree_b_after_tuning",
+      "Pipeline_Path": "models/trained/decision_tree/feature_set_b/after_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "763503967e2a0bcfeb3ab1fa81dc84e70eb97f3f978aafaccd7232329034ee96",
+      "Locked_Opt_Threshold": 0.5563255196959205
+    },
+    {
+      "Model_ID": "random_forest_a_after_tuning",
+      "Pipeline_Path": "models/trained/random_forest/feature_set_a/after_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "8130bbb59c1e856ed11362e2e469301ddf7a312647f0f8adbc803c812e6cdf0c",
+      "Locked_Opt_Threshold": 0.1547673640213468
+    },
+    {
+      "Model_ID": "random_forest_b_after_tuning",
+      "Pipeline_Path": "models/trained/random_forest/feature_set_b/after_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "1699d3245c4ba7281fe07de811d6b60534b9f40d4b6041b12e5e8d150c888d3e",
+      "Locked_Opt_Threshold": 0.2004172577580538
+    },
+    {
+      "Model_ID": "lightgbm_a_after_tuning",
+      "Pipeline_Path": "models/trained/lightgbm/feature_set_a/after_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "9be502fc30a896978b254c8c17e0c493f89ea5999c9a9877b9dc60244c7cb6e1",
+      "Locked_Opt_Threshold": 0.1374491896916239
+    },
+    {
+      "Model_ID": "lightgbm_b_after_tuning",
+      "Pipeline_Path": "models/trained/lightgbm/feature_set_b/after_tuning/pipeline.joblib",
+      "Pipeline_SHA256": "8455ec1da4057c0a6c5be61cc102a0953f2178e4ff2cdd78920a98fe4e01d12c",
+      "Locked_Opt_Threshold": 0.5031585293511454
+    },
+    {
+      "Model_ID": "exp02_ablation_rf_b1",
+      "Pipeline_Path": "models/experiments/exp_prop_02/ablation_b1/pipeline.joblib",
+      "Pipeline_SHA256": "8ec679f1a602a774f3af64bc4608afd1a202d006b310db367f87a93bbd50defd",
+      "Locked_Opt_Threshold": 0.18313834750837987
+    },
+    {
+      "Model_ID": "exp02_ablation_rf_b2",
+      "Pipeline_Path": "models/experiments/exp_prop_02/ablation_b2/pipeline.joblib",
+      "Pipeline_SHA256": "b5195885e69385e6ac04cbb0a504873a4ae94f359267135fbfb08fa656ee6923",
+      "Locked_Opt_Threshold": 0.19403584579459932
+    }
+  ]
+}

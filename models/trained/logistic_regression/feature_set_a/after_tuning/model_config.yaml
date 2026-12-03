@@ -1,0 +1,13 @@
+model_id: logistic_regression_a_after_tuning
+model_family: logistic_regression
+feature_set: A
+training_stage: AFTER_TUNING
+hyperparameters:
+  C: 0.01
+  class_weight: null
+  max_iter: 1000
+  random_state: 42
+  solver: lbfgs
+weighting_mode: unweighted
+reference_threshold: 0.5
+optimized_threshold: 0.1512479822974165

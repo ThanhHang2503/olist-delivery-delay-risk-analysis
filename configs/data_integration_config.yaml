@@ -1,0 +1,85 @@
+integration:
+  version: "1.0"
+  grain: "order_id"
+  central_table: "olist_orders_dataset.csv"
+  baseline_order_count: 99441
+  baseline_raw_total_bytes: 126186995
+  baseline_raw_total_rows: 1550922
+
+paths:
+  raw_data_dir: "data/raw_data"
+  interim_dir: "data/interim"
+  metadata_dir: "data/metadata"
+  audit_baseline_dir: "artifacts/tables/data_audit"
+  audit_revalidation_dir: "artifacts/tables/data_audit_revalidation"
+  integration_tables_dir: "artifacts/tables/data_integration"
+  clean_orders_parquet: "data/interim/clean_orders.parquet"
+  clean_orders_csv: "data/interim/clean_orders.csv"
+
+zip_normalization:
+  length: 5
+  pad_char: "0"
+  invalid_to_null: true
+
+geolocation:
+  deduplicate_exact: true
+  deduplicate_zip_lat_lng: true
+  brazil_bounding_box:
+    lat_min: -34.0
+    lat_max: 6.0
+    lng_min: -74.5
+    lng_max: -28.0
+  aggregation_method: "median"
+  high_dispersion_std_threshold: 0.5
+  tie_breaker: "alphabetical_asc"
+
+products:
+  missing_category_label: "unknown"
+  zero_weight_to_null_in_valid_calc: false
+  keep_raw_values_and_flag: true
+
+order_items:
+  representative_rule:
+    sort_by: ["price", "order_item_id"]
+    ascending: [false, true]
+  keep_detail_table: true
+  keep_bridge_tables: true
+
+payments:
+  representative_rule:
+    sort_by: ["payment_value", "payment_sequential"]
+    ascending: [false, true]
+  missing_payment_keep_null: true
+
+reviews:
+  selection_rule: "latest"
+  sort_by: ["review_creation_date", "review_answer_timestamp", "review_id"]
+  ascending: [true, true, true]
+  keep_last: true
+  keep_conflict_orders_in_interim: true
+  do_not_average_scores: true
+
+delivery_metrics:
+  use_calendar_day_normalization: true
+  keep_negative_durations_raw_in_trace: true
+  set_negative_durations_to_null_for_valid_analysis: true
+  kpi_eligibility_rule: "order_status == 'delivered' and has_delivery_date_pair and not delivery_before_purchase and not delivery_before_carrier"
+
+time_coverage:
+  full_start_month: "2016-09"
+  full_end_month: "2018-10"
+  dashboard_default_start_month: "2017-01"
+  dashboard_default_end_month: "2018-08"
+  low_sample_order_threshold: 500
+  boundary_months:
+    - "2016-09"
+    - "2016-10"
+    - "2016-11"
+    - "2016-12"
+    - "2018-09"
+    - "2018-10"
+
+validation:
+  float_tolerance: 0.01
+  strict_row_count_match: true
+  disallow_many_to_many_at_order_level: true

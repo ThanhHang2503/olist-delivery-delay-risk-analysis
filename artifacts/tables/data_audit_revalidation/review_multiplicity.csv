@@ -1,0 +1,10 @@
+Metric,Value,Notes
+Total review rows,99224,Số dòng trong olist_order_reviews_dataset.csv
+Distinct review_id,98410,Số review_id duy nhất
+Distinct order_id in reviews,98673,Số đơn hàng có ít nhất 1 đánh giá
+Orders without any review,768,Số đơn trong olist_orders_dataset không có bản ghi đánh giá
+Orders with exactly 1 review,98126,Không có xung đột đa bản ghi
+Orders with >1 review,547,Chiếm 1098 dòng review
+Multi-review orders with identical review_score,345,Nhiều bản ghi nhưng cùng điểm số
+Multi-review orders with conflicting review_score,202,Điểm số khác nhau giữa các lần đánh giá
+Multi-review orders with binary target conflict (<=2 vs >2),96,Xung đột trực tiếp đến nhãn nhị phân review_score <= 2

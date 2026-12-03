@@ -1,0 +1,14 @@
+Metric,Value
+Original geolocation rows,1000163
+Exact duplicate rows removed (working table),261831
+Rows after exact deduplication,738332
+"Additional repeated (zip, lat, lng) tuples removed (W01)",18178
+"Unique (zip, lat, lng) coordinate tuples",720154
+Excluded out-of-Brazil raw records,31
+Excluded out-of-Brazil unique coordinate tuples,27
+Unique ZIP prefixes in geolocation_by_zip,19015
+ZIP prefixes with valid coordinates,19011
+ZIP prefixes with zero valid coordinates,4
+ZIP prefixes with high dispersion (std > 0.5 deg),215
+ZIP prefixes spanning >1 state,8
+ZIP prefixes spanning >1 city name spelling,8555

@@ -1,0 +1,6 @@
+Fold_ID,Strict_Timestamp_Order,Zero_Order_Overlap,Train_Labels_Before_Val_Start,Val_Labels_Before_Outer_Val_Start,Both_Classes_Sufficient,AP_And_ROC_AUC_Defined,Status
+1,True,True,True,True,True,True,PASS
+2,True,True,True,True,True,True,PASS
+3,True,True,True,True,True,True,PASS
+4,True,True,True,True,True,True,PASS
+5,True,True,True,True,True,True,PASS

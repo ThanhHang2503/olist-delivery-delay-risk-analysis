@@ -1,0 +1,70 @@
+evaluation:
+  version: '1.0'
+  positive_label: 1
+  negative_label: 0
+  primary_metric: average_precision
+  primary_metric_display: PR-AUC (Average Precision / AP)
+  primary_metric_function: sklearn.metrics.average_precision_score
+  priority_supporting_metrics:
+  - recall_positive
+  - f1_positive
+  - precision_positive
+  secondary_metrics:
+  - accuracy
+  - balanced_accuracy
+  - macro_f1
+  - roc_auc
+  - brier_score
+  - specificity
+  - false_positive_rate
+  - false_negative_rate
+  - training_time_sec
+  - inference_time_sec
+  - model_size_bytes
+  - peak_rss_mb
+  undefined_metric_policy: return_nan_with_explicit_undefined_status_no_fabrication
+  probability_extraction: predict_proba(X)[:, positive_class_index] verified via model.classes_
+  model_selection_protocol:
+    dec_reference: DEC-029; W32
+    selection_population: CV folds & Effective Outer Validation ONLY (Test strictly
+      locked)
+    use_unrounded_metrics_for_ranking: true
+    ranking_priority:
+    - average_precision
+    - recall_positive
+    - f1_positive
+    - brier_score
+    - cv_ap_stability
+    - complexity_and_runtime
+    deterministic_tie_breaker:
+    - higher_effective_validation_ap
+    - higher_recall_positive
+    - higher_f1_positive
+    - lower_brier_score
+    - lower_cv_ap_std
+    - simpler_interpretability_and_lower_runtime
+    disallow_exp02_delta_as_cross_family_tiebreaker: true
+    test_access_policy: TEST_LOCKED_FOR_MODEL_SELECTION
+  threshold_protocol:
+    dec_reference: DEC-030
+    decision_rule: y_pred = (positive_class_probability >= threshold).astype(int)
+    reference_threshold: 0.5
+    primary_selection_criterion: validation_max_f1_positive
+    tie_break_order:
+    - highest_f1_positive
+    - highest_recall_positive
+    - highest_precision_positive
+    - highest_threshold
+    candidate_strategies:
+    - reference_0.5
+    - validation_max_f1_positive
+    - hypothetical_cost_sensitive_fp_fn_sensitivity
+    lock_before_test: true
+    selected_threshold: 0.1547673640213468
+  refit_protocol:
+    dec_reference: DEC-029
+    approved_option: Option A — Train strictly on Effective Train (62,654); evaluate/select
+      model and threshold on Effective Validation (11,560); NO refit on Train + Validation;
+      Test evaluated in TASK 08 using locked artifacts.
+    option_b_metadata_only: Refit on 77,642 Train+Val candidates preserved ONLY as
+      investigated metadata, disallowed in primary protocol.

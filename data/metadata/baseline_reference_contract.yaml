@@ -1,0 +1,14 @@
+contract_version: '1.0'
+model_id: dummy_prior
+artifact_path: models/baseline/dummy_prior.joblib
+artifact_sha256: e248bd347c17382b4b0b3164a951bde43092544cb6bc0a67ba220262d187f14c
+reference_benchmarks_effective_validation:
+  average_precision_floor: 0.10899653979238755
+  roc_auc_floor: 0.5
+  brier_score_floor: 0.09783180220998702
+  log_loss_floor: 0.34764991041921234
+  f1_positive_naive_all_positive_floor: 0.19656786271450857
+  reference_threshold_050_accuracy: 0.8910034602076125
+threshold_status: BASELINE_THRESHOLD_ONLY
+selected_main_model_lock: null
+selected_threshold_lock: null

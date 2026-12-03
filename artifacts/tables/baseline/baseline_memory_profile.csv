@@ -1,0 +1,9 @@
+Stage,Process_RSS_MB,Running_Peak_RSS_MB,Tracemalloc_Current_MB,Tracemalloc_Peak_MB,Scope_Note
+01_Data_Load_And_Audit,588.86,588.86,98.09,213.73,Single-process Python RSS via psutil (distinct from tracemalloc Python heap)
+02_Fit_Dummy_Baseline,695.29,695.29,228.0,296.34,Single-process Python RSS via psutil (distinct from tracemalloc Python heap)
+03_Predict_Effective_Train,695.38,695.38,228.5,296.34,Single-process Python RSS via psutil (distinct from tracemalloc Python heap)
+04_Predict_Effective_Validation,695.38,695.38,228.6,296.34,Single-process Python RSS via psutil (distinct from tracemalloc Python heap)
+05_Outer_Metrics_Serialization_W35,724.97,724.97,231.95,296.34,Single-process Python RSS via psutil (distinct from tracemalloc Python heap)
+06_5Fold_Expanding_CV,541.6,724.97,43.13,296.34,Single-process Python RSS via psutil (distinct from tracemalloc Python heap)
+07_Generate_12_Figures_300DPI,563.59,724.97,49.21,296.34,Single-process Python RSS via psutil (distinct from tracemalloc Python heap)
+08_Experiment_Tracking_And_Registries,498.7,724.97,49.25,296.34,Single-process Python RSS via psutil (distinct from tracemalloc Python heap)

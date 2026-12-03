@@ -1,0 +1,5 @@
+Feature_Set,Pipeline,Relative_Path,Size_Bytes,Fit_Scope,Status
+A,LINEAR_PREPROCESSOR,artifacts/preprocessing/feature_set_a/linear_preprocessor.joblib,35090,EFFECTIVE_TRAIN_ONLY,PREPROCESSOR_ONLY
+A,TREE_PREPROCESSOR,artifacts/preprocessing/feature_set_a/tree_preprocessor.joblib,33554,EFFECTIVE_TRAIN_ONLY,PREPROCESSOR_ONLY
+B,LINEAR_PREPROCESSOR,artifacts/preprocessing/feature_set_b/linear_preprocessor.joblib,39346,EFFECTIVE_TRAIN_ONLY,PREPROCESSOR_ONLY
+B,TREE_PREPROCESSOR,artifacts/preprocessing/feature_set_b/tree_preprocessor.joblib,37330,EFFECTIVE_TRAIN_ONLY,PREPROCESSOR_ONLY

@@ -1,0 +1,13 @@
+Metric,Value,Notes
+Total Orders (clean_orders),99441,Primary order_id grain (unique=True)
+Total Columns,126,Schema from TASK 02 clean_orders.parquet
+Date Range (Purchase Timestamp Min),2016-09-04 21:15:19,Includes boundary months
+Date Range (Purchase Timestamp Max),2018-10-17 17:30:18,Includes boundary months
+Stable Window Orders (2017-01..2018-08),99092,20 continuous full months per DEC-012
+Delivered Orders (POP_DELIVERED),96478,order_status == 'delivered'
+Eligible Delivery KPI Orders (POP_DELIVERY_KPI),96447,Excludes non-delivered & 29 delivered edge cases
+Reviewed Orders (POP_HAS_REVIEW),98673,Missing review on 768 orders
+Eligible Delivery + Review (POP_DELIVERY_REVIEW),95801,Primary hypothesis population H01-H03
+Unique Customers (customer_unique_id),96096,Repeat customer share measurable
+Unique Primary Sellers,3086,Full seller participation requires order_seller_bridge
+Unique Primary Categories (English),74,Full category participation requires order_category_bridge

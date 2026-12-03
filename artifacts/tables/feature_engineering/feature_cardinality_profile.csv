@@ -1,0 +1,6 @@
+Feature_Name,Feature_Set,Unique_Categories,Top_Category,Top_Category_Share,High_Cardinality_Flag_Gt_50
+route_pair,Feature_Set_A_and_B,408,SP -> SP,0.3187187738165806,True
+primary_category_english,Feature_Set_A_and_B,74,bed_bath_table,0.0947582352443052,True
+customer_state_clean,Feature_Set_A_and_B,27,SP,0.4202091625031755,False
+primary_seller_state,Feature_Set_A_and_B,22,SP,0.7088767042086545,False
+primary_payment_type,Feature_Set_A_and_B,5,credit_card,0.7553454991955288,False

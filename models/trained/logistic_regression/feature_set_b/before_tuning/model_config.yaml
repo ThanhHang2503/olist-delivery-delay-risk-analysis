@@ -1,0 +1,12 @@
+model_id: logistic_regression_b_before_tuning
+model_family: logistic_regression
+feature_set: B
+training_stage: BEFORE_TUNING
+hyperparameters:
+  solver: lbfgs
+  max_iter: 1000
+  random_state: 42
+  class_weight: null
+weighting_mode: unweighted
+reference_threshold: 0.5
+optimized_threshold: 0.17902826202028932

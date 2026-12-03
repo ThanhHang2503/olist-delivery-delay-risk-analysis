@@ -1,0 +1,12 @@
+model_id: random_forest_a_before_tuning
+model_family: random_forest
+feature_set: A
+training_stage: BEFORE_TUNING
+hyperparameters:
+  n_estimators: 200
+  n_jobs: 4
+  random_state: 42
+  class_weight: null
+weighting_mode: unweighted
+reference_threshold: 0.5
+optimized_threshold: 0.18

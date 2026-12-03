@@ -1,0 +1,7 @@
+Scope_ID,Row_Count,Independent_Fit_Verified,Sample_Median_Distance_Km,Transformed_Cols_B_Tree,Status
+Outer_Effective_Train,62654,True,444.6858737875393,590,PASS
+CV_Fold_1_Train,21244,True,447.9547539542544,500,PASS
+CV_Fold_2_Train,29679,True,454.917648700532,531,PASS
+CV_Fold_3_Train,35472,True,446.5381484509274,540,PASS
+CV_Fold_4_Train,45174,True,447.8500565658317,551,PASS
+CV_Fold_5_Train,53214,True,443.62264619332626,572,PASS

@@ -1,0 +1,7 @@
+Scenario_ID,Scenario_Name,Cost_FP_Unit,Cost_FN_Unit,Cost_Ratio_FN_Over_FP,Registration_Status,Unit_Disclaimer
+COST_1_1,Equal cost,1.0,1.0,1.0,POST_HOC_EXPLORATORY,"Relative assumed cost units only (Cost_FP, Cost_FN); NOT actual Olist currency/financial data"
+COST_1_2,Mild FN priority,1.0,2.0,2.0,PRE_REGISTERED_DESCRIPTIVE,"Relative assumed cost units only (Cost_FP, Cost_FN); NOT actual Olist currency/financial data"
+COST_1_3,Moderate FN priority,1.0,3.0,3.0,PRE_REGISTERED_DESCRIPTIVE,"Relative assumed cost units only (Cost_FP, Cost_FN); NOT actual Olist currency/financial data"
+COST_1_5,High FN priority,1.0,5.0,5.0,PRE_REGISTERED_DESCRIPTIVE,"Relative assumed cost units only (Cost_FP, Cost_FN); NOT actual Olist currency/financial data"
+COST_1_10,Very high FN priority,1.0,10.0,10.0,POST_HOC_EXPLORATORY,"Relative assumed cost units only (Cost_FP, Cost_FN); NOT actual Olist currency/financial data"
+COST_1_20,Extreme FN priority,1.0,20.0,20.0,POST_HOC_EXPLORATORY,"Relative assumed cost units only (Cost_FP, Cost_FN); NOT actual Olist currency/financial data"

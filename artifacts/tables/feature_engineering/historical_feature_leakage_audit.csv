@@ -1,0 +1,7 @@
+Check_Item,Violation_Count,Status,Notes
+Future purchase/approval events in seller/route history,0,PASS,Enforced via side='left' strict < prediction_timestamp
+Future delivery outcome events in seller/route history,0,PASS,Available_At = order_delivered_customer_date < T1
+Future review events used in Feature Set B,0,PASS,Review history excluded from Feature Set B per Section 14.2
+Same-timestamp events allowed into history,0,PASS,Conservative strict inequality < rejects Available_At == T1
+Self-inclusion (Source_Order_ID == Current_Order_ID),0,PASS,"Verified across all 94,472 orders"
+Global dataset seller/route aggregation,0,PASS,Zero global groupby joins; expanding & 30d/90d rolling as-of only

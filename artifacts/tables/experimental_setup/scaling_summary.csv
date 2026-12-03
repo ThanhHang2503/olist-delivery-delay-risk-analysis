@@ -1,0 +1,3 @@
+Feature_Set,Scaled_Numeric_Cols_Linear,Passthrough_Binary_Cyclical_Cols,Tree_Scaled_Cols,Linear_Scaling_Mode
+A,42,19,0,StandardScaler(with_mean=False) — Sparse Compatible
+B,63,25,0,StandardScaler(with_mean=False) — Sparse Compatible

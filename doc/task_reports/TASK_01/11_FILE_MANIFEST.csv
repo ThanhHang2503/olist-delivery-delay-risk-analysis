@@ -1,0 +1,68 @@
+File_Path,Action,Purpose,Size_Bytes,SHA256_If_Applicable,Status,Notes
+artifacts/figures/data_audit/dataset_erd.png,CREATED,Data audit diagram/figure,246048,N/A,ACTIVE,TASK 01
+artifacts/figures/data_audit/delivery_availability_by_month.png,CREATED,Data audit diagram/figure,61894,N/A,ACTIVE,TASK 01
+artifacts/figures/data_audit/order_status_and_review_audit.png,CREATED,Data audit diagram/figure,66925,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/dataset_inventory.csv,CREATED,Data quality audit table,5267,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/datetime_quality.csv,CREATED,Data quality audit table,1083,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/delivery_data_availability.csv,CREATED,Data quality audit table,1730,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/duplicate_profile.csv,CREATED,Data quality audit table,1477,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/foreign_key_audit.csv,CREATED,Data quality audit table,3358,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/invalid_values.csv,CREATED,Data quality audit table,3830,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/missing_values.csv,CREATED,Data quality audit table,8574,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/order_status_profile.csv,CREATED,Data quality audit table,408,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/primary_key_audit.csv,CREATED,Data quality audit table,1675,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/relationship_cardinality.csv,CREATED,Data quality audit table,1979,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/review_multiplicity.csv,CREATED,Data quality audit table,795,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/review_score_profile.csv,CREATED,Data quality audit table,225,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/schema_profile.csv,CREATED,Data quality audit table,5324,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/statistical_outliers.csv,CREATED,Data quality audit table,2033,N/A,ACTIVE,TASK 01
+artifacts/tables/data_audit/target_feasibility.csv,CREATED,Data quality audit table,595,N/A,ACTIVE,TASK 01
+configs/project_config.yaml,MODIFIED,Project config / doc / test update,2881,N/A,ACTIVE,TASK 01
+data/metadata/business_question_feasibility.csv,CREATED,Dataset metadata / ERD / Plan,9836,N/A,ACTIVE,TASK 01
+data/metadata/data_card.md,CREATED,Dataset metadata / ERD / Plan,8781,N/A,ACTIVE,TASK 01
+data/metadata/data_dictionary.csv,CREATED,Dataset metadata / ERD / Plan,13196,N/A,ACTIVE,TASK 01
+data/metadata/data_dictionary.md,CREATED,Dataset metadata / ERD / Plan,10939,N/A,ACTIVE,TASK 01
+data/metadata/dataset_erd.mmd,CREATED,Dataset metadata / ERD / Plan,2896,N/A,ACTIVE,TASK 01
+data/metadata/dataset_source.json,CREATED,Dataset metadata / ERD / Plan,1018,N/A,ACTIVE,TASK 01
+data/metadata/integration_plan.csv,CREATED,Dataset metadata / ERD / Plan,3071,N/A,ACTIVE,TASK 01
+data/metadata/raw_data_manifest.csv,CREATED,Dataset metadata / ERD / Plan,2507,N/A,ACTIVE,TASK 01
+data/raw_data/olist_customers_dataset.csv,CREATED,Raw Olist CSV dataset,9033957,983a422239e1712ded753b3bf9ecf47dc73f144d306029dcfa99e70a226883d2,ACTIVE,TASK 01
+data/raw_data/olist_geolocation_dataset.csv,CREATED,Raw Olist CSV dataset,61273883,b514f6fc991b9566aeba02aa5d67e2c3630f034b60a0e05aa0d082a3b66d88d6,ACTIVE,TASK 01
+data/raw_data/olist_order_items_dataset.csv,CREATED,Raw Olist CSV dataset,15438671,0bc4d068c4fe38cbb01bd90e8746e3c613fe7b4baef75fab7b0e329701c3e279,ACTIVE,TASK 01
+data/raw_data/olist_order_payments_dataset.csv,CREATED,Raw Olist CSV dataset,5777138,4f713964f2815dbbaa40b9488268c55aac3627bfce5aa96cf58d1f3616de3cc0,ACTIVE,TASK 01
+data/raw_data/olist_order_reviews_dataset.csv,CREATED,Raw Olist CSV dataset,14451670,012b61c7593e34f51fa614efdf802b9c7056ce6aae5307ddb93236e7cfc797d7,ACTIVE,TASK 01
+data/raw_data/olist_orders_dataset.csv,CREATED,Raw Olist CSV dataset,17654914,8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf,ACTIVE,TASK 01
+data/raw_data/olist_products_dataset.csv,CREATED,Raw Olist CSV dataset,2379446,3e6569628a17fbc75fd206ee357b59e20364b9afa90f5b6cd5b4d624c58aa9cc,ACTIVE,TASK 01
+data/raw_data/olist_sellers_dataset.csv,CREATED,Raw Olist CSV dataset,174703,1f643d2b950373b85735e7794b20986f528d7a000432e7c6f9bcbb44d0846a0e,ACTIVE,TASK 01
+data/raw_data/product_category_name_translation.csv,CREATED,Raw Olist CSV dataset,2613,a81f0d1f27b27e7293f761bc79e3ce8f348ee39c4b3ed3e49bde38f478586278,ACTIVE,TASK 01
+doc/logs/AI_USE_LOG.csv,MODIFIED,Project config / doc / test update,1478,N/A,ACTIVE,TASK 01
+doc/logs/CONTRIBUTION_LOG.csv,MODIFIED,Project config / doc / test update,1829,N/A,ACTIVE,TASK 01
+doc/logs/DECISION_LOG.md,MODIFIED,Project config / doc / test update,2347,N/A,ACTIVE,TASK 01
+doc/requirements/PROJECT_REQUIREMENTS_V1.2.md,CREATED,Project config / doc / test update,12457,N/A,ACTIVE,TASK 01
+doc/requirements/PROJECT_STATUS.csv,MODIFIED,Project config / doc / test update,3758,N/A,ACTIVE,TASK 01
+doc/requirements/REQUIREMENTS_TRACEABILITY_MATRIX.csv,MODIFIED,Project config / doc / test update,6694,N/A,ACTIVE,TASK 01
+doc/task_reports/TASK_01/00_TASK_00_APPROVAL_AND_REQUIREMENTS_UPDATE.md,CREATED,TASK 01 report,2233,N/A,ACTIVE,TASK 01
+doc/task_reports/TASK_01/01_DATA_ACQUISITION_REPORT.md,CREATED,TASK 01 report,3253,N/A,ACTIVE,TASK 01
+doc/task_reports/TASK_01/02_DATASET_INVENTORY.csv,CREATED,TASK 01 report,5257,N/A,ACTIVE,TASK 01
+doc/task_reports/TASK_01/03_SCHEMA_AND_DATA_DICTIONARY_REPORT.md,CREATED,TASK 01 report,3490,N/A,ACTIVE,TASK 01
+doc/task_reports/TASK_01/04_DATA_QUALITY_AUDIT.md,CREATED,TASK 01 report,6147,N/A,ACTIVE,TASK 01
+doc/task_reports/TASK_01/05_KEY_INTEGRITY_AND_RELATIONSHIP_REPORT.md,CREATED,TASK 01 report,3748,N/A,ACTIVE,TASK 01
+doc/task_reports/TASK_01/06_TARGET_FEASIBILITY_REPORT.md,CREATED,TASK 01 report,3722,N/A,ACTIVE,TASK 01
+doc/task_reports/TASK_01/07_DELIVERY_DATA_FEASIBILITY_REPORT.md,CREATED,TASK 01 report,4170,N/A,ACTIVE,TASK 01
+doc/task_reports/TASK_01/08_BUSINESS_QUESTION_FEASIBILITY_REPORT.md,CREATED,TASK 01 report,2651,N/A,ACTIVE,TASK 01
+doc/task_reports/TASK_01/09_DATA_INTEGRATION_AND_CLEANING_PLAN.md,CREATED,TASK 01 report,6059,N/A,ACTIVE,TASK 01
+doc/task_reports/TASK_01/10_TEST_RESULTS.md,CREATED,TASK 01 report,4249,N/A,ACTIVE,TASK 01
+doc/task_reports/TASK_01/12_TASK_01_FINAL_REPORT.md,CREATED,TASK 01 report,4837,N/A,ACTIVE,TASK 01
+README.md,MODIFIED,Project config / doc / test update,7113,N/A,ACTIVE,TASK 01
+requirements-lock.txt,MODIFIED,Project config / doc / test update,2607,N/A,ACTIVE,TASK 01
+requirements.txt,MODIFIED,Project config / doc / test update,327,N/A,ACTIVE,TASK 01
+src/data_ingestion/__init__.py,CREATED,TASK 01 ingestion/audit module,70,N/A,ACTIVE,TASK 01
+src/data_ingestion/acquire.py,CREATED,TASK 01 ingestion/audit module,6163,N/A,ACTIVE,TASK 01
+src/data_ingestion/inventory.py,CREATED,TASK 01 ingestion/audit module,8960,N/A,ACTIVE,TASK 01
+src/data_ingestion/keys_and_relationships.py,CREATED,TASK 01 ingestion/audit module,20904,N/A,ACTIVE,TASK 01
+src/data_ingestion/metadata_generator.py,CREATED,TASK 01 ingestion/audit module,42040,N/A,ACTIVE,TASK 01
+src/data_ingestion/run_audit.py,CREATED,TASK 01 ingestion/audit module,3639,N/A,ACTIVE,TASK 01
+src/data_ingestion/schema_and_quality.py,CREATED,TASK 01 ingestion/audit module,23090,N/A,ACTIVE,TASK 01
+src/data_ingestion/target_and_delivery.py,CREATED,TASK 01 ingestion/audit module,15279,N/A,ACTIVE,TASK 01
+tests/test_task01_data_audit.py,CREATED,Project config / doc / test update,5561,N/A,ACTIVE,TASK 01
+doc/task_reports/TASK_01/11_FILE_MANIFEST.csv,CREATED,TASK 01 file manifest,N/A,N/A,ACTIVE,TASK 01

@@ -1,0 +1,13 @@
+Metric,Value
+Total order_items rows,112650.0
+Unique orders with items,98666.0
+Total item price (BRL),13591643.7
+Total freight value (BRL),2251909.54
+Orders with >1 item,9803.0
+Orders with >1 seller (is_multi_seller),1278.0
+Orders with >1 clean category (is_multi_category),786.0
+Orders with >1 raw non-null category (TASK 01 baseline=727),727.0
+Items with valid Haversine distance,112095.0
+Items missing Haversine distance,555.0
+Order-seller bridge rows,100010.0
+Order-category bridge rows,99470.0

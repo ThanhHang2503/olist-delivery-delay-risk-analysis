@@ -1,0 +1,10 @@
+Step,Process_RSS_MB,Running_Peak_RSS_MB,Tracemalloc_Current_MB,Tracemalloc_Peak_MB,Measurement_Scope
+01_Revalidate_Inputs_And_Test_Policy,747.25,749.09,10.06,82.97,Single-process Python RSS via psutil (distinct from tracemalloc heap)
+02_W22_W25_W30_Corrections,1002.7,1002.7,10.15,609.3,Single-process Python RSS via psutil (distinct from tracemalloc heap)
+03_Expanded_27Feature_PIT_Validation,936.96,1002.7,13.24,609.3,Single-process Python RSS via psutil (distinct from tracemalloc heap)
+04_Temporal_Split_And_Label_Purging,736.93,1002.7,18.21,609.3,Single-process Python RSS via psutil (distinct from tracemalloc heap)
+05_Expanding_Window_CV,754.87,1002.7,18.13,609.3,Single-process Python RSS via psutil (distinct from tracemalloc heap)
+06_Training_Serving_Parity_W27,822.43,1002.7,33.55,609.3,Single-process Python RSS via psutil (distinct from tracemalloc heap)
+07_Preprocessing_Fit_And_Validation,833.59,1002.7,33.63,609.3,Single-process Python RSS via psutil (distinct from tracemalloc heap)
+08_Model_Metric_Protocol_Lock,868.95,1002.7,33.7,609.3,Single-process Python RSS via psutil (distinct from tracemalloc heap)
+09_Generate_14_Figures,861.89,1002.7,42.31,609.3,Single-process Python RSS via psutil (distinct from tracemalloc heap)

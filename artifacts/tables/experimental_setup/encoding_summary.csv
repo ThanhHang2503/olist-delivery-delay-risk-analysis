@@ -1,0 +1,11 @@
+Feature_Set,Column,Train_Unique_Categories,Val_Unique_Categories,Unseen_Categories_In_Val,Sample_Unseen
+A,primary_payment_type,5,4,0,
+A,primary_category_english,73,70,1,portateis_cozinha_e_preparadores_de_alimentos
+A,customer_state_clean,27,27,0,
+A,primary_seller_state,22,18,0,
+A,route_pair,375,233,14,CE -> MA; GO -> AC; MA -> CE; MA -> MS; MA -> PA
+B,primary_payment_type,5,4,0,
+B,primary_category_english,73,70,1,portateis_cozinha_e_preparadores_de_alimentos
+B,customer_state_clean,27,27,0,
+B,primary_seller_state,22,18,0,
+B,route_pair,375,233,14,CE -> MA; GO -> AC; MA -> CE; MA -> MS; MA -> PA

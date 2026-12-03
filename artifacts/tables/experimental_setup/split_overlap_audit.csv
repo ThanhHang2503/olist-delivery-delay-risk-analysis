@@ -1,0 +1,7 @@
+Check,Overlap_Count,Status
+Train vs Validation order_id overlap,0,PASS
+Validation vs Test order_id overlap,0,PASS
+Train vs Test order_id overlap,0,PASS
+Train max T1 < Validation min T1,0,PASS
+Validation max T1 < Test min T1,0,PASS
+Union equals exact eligible population,0,PASS

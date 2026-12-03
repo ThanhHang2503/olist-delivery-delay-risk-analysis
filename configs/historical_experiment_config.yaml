@@ -1,0 +1,42 @@
+historical_experiment:
+  experiment_id: "EXP-02-HISTORICAL-FEATURES"
+  proposal_id: "EXP-PROP-02"
+  version: "2.0-LOCKED-IN-TASK05"
+  status: "PROTOCOL_LOCKED_READY_FOR_TASK_09"
+  dec_references: ["DEC-024", "DEC-025", "DEC-026", "DEC-027", "DEC-028"]
+  primary_metric: "average_precision"
+  practical_improvement_threshold_delta_ap: 0.005
+  supporting_metrics: ["recall_positive", "f1_positive", "roc_auc", "brier_score"]
+  ablation_sets:
+    A:
+      description: "Base Features at T1"
+      feature_count: 66
+    B1:
+      description: "Base + Seller Historical Features"
+      feature_count: 82
+    B2:
+      description: "Base + Route Historical Features"
+      feature_count: 77
+    B3:
+      description: "Base + Seller + Route Historical Features"
+      feature_count: 93
+  paired_bootstrap:
+    n_replicates: 2000
+    ci_level: 0.95
+    ci_method: "percentile_paired_bootstrap"
+    resampling_unit: "temporal_block_prediction_date"
+    fallback_single_class_replicate: "skip_and_log_invalid_replicate_count"
+    random_seed: 42
+  history_segments:
+    seller:
+      cold_start: "seller_hist_completed_delivery_count == 0"
+      thin_history: "1 <= seller_hist_completed_delivery_count <= 4"
+      sufficient_history: "seller_hist_completed_delivery_count >= 5"
+    route:
+      cold_start: "route_hist_completed_delivery_count == 0"
+      thin_history: "1 <= route_hist_completed_delivery_count <= 4"
+      sufficient_history: "route_hist_completed_delivery_count >= 5"
+    multi_seller: "is_multi_seller == 1"
+  rolling_vs_frozen_history:
+    primary: "rolling_asof_history (< T1, DEC-024)"
+    sensitivity: "frozen_history_at_train_cutoff (TASK 09)"

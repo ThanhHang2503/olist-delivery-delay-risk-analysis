@@ -1,0 +1,14 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "cpu_physical_cores": 4,
+  "cpu_logical_threads": 8,
+  "total_ram_gb": 23.69,
+  "available_ram_gb": 11.35,
+  "gpu_detected": false,
+  "execution_device": "cpu",
+  "max_n_jobs_policy": 4,
+  "python_version": "3.12.0rc3",
+  "scikit_learn_version": "1.9.1",
+  "lightgbm_version": "4.7.0"
+}

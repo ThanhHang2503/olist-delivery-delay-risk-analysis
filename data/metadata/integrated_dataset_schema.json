@@ -1,0 +1,890 @@
+{
+  "dataset_name": "clean_orders",
+  "grain": "order_id",
+  "row_count": 99441,
+  "column_count": 126,
+  "columns": [
+    {
+      "name": "order_id",
+      "dtype": "str",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 99441
+    },
+    {
+      "name": "customer_id",
+      "dtype": "str",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 99441
+    },
+    {
+      "name": "order_status",
+      "dtype": "string",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 8
+    },
+    {
+      "name": "order_purchase_timestamp",
+      "dtype": "datetime64[us]",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 98875
+    },
+    {
+      "name": "order_approved_at",
+      "dtype": "datetime64[us]",
+      "nullable": true,
+      "missing_count": 160,
+      "unique_count": 90733
+    },
+    {
+      "name": "order_delivered_carrier_date",
+      "dtype": "datetime64[us]",
+      "nullable": true,
+      "missing_count": 1783,
+      "unique_count": 81018
+    },
+    {
+      "name": "order_delivered_customer_date",
+      "dtype": "datetime64[us]",
+      "nullable": true,
+      "missing_count": 2965,
+      "unique_count": 95664
+    },
+    {
+      "name": "order_estimated_delivery_date",
+      "dtype": "datetime64[us]",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 459
+    },
+    {
+      "name": "order_status_raw",
+      "dtype": "string",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 8
+    },
+    {
+      "name": "customer_unique_id",
+      "dtype": "str",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 96096
+    },
+    {
+      "name": "customer_zip_code_prefix",
+      "dtype": "string",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 14994
+    },
+    {
+      "name": "customer_city",
+      "dtype": "str",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 4119
+    },
+    {
+      "name": "customer_state",
+      "dtype": "str",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 27
+    },
+    {
+      "name": "customer_city_clean",
+      "dtype": "string",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 4119
+    },
+    {
+      "name": "customer_state_clean",
+      "dtype": "string",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 27
+    },
+    {
+      "name": "customer_lat",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 279,
+      "unique_count": 14835
+    },
+    {
+      "name": "customer_lng",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 279,
+      "unique_count": 14836
+    },
+    {
+      "name": "customer_has_valid_geo",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "customer_geo_high_dispersion",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "customer_geo_quality_flag",
+      "dtype": "str",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 4
+    },
+    {
+      "name": "n_items",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 18
+    },
+    {
+      "name": "n_distinct_products",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 9
+    },
+    {
+      "name": "n_distinct_sellers",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 6
+    },
+    {
+      "name": "n_distinct_categories",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 4
+    },
+    {
+      "name": "n_distinct_raw_categories",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 4
+    },
+    {
+      "name": "total_price",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 7759
+    },
+    {
+      "name": "total_freight",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 8012
+    },
+    {
+      "name": "mean_item_price",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 7155
+    },
+    {
+      "name": "min_item_price",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 5876
+    },
+    {
+      "name": "max_item_price",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 5887
+    },
+    {
+      "name": "total_product_weight_g",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 791,
+      "unique_count": 2897
+    },
+    {
+      "name": "max_product_weight_g",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 791,
+      "unique_count": 2192
+    },
+    {
+      "name": "total_product_volume_cm3",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 791,
+      "unique_count": 6349
+    },
+    {
+      "name": "max_product_volume_cm3",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 791,
+      "unique_count": 4496
+    },
+    {
+      "name": "valid_weight_item_count",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 18
+    },
+    {
+      "name": "missing_weight_item_count",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 3
+    },
+    {
+      "name": "zero_weight_item_count",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 3
+    },
+    {
+      "name": "valid_volume_item_count",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 18
+    },
+    {
+      "name": "missing_volume_item_count",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 3
+    },
+    {
+      "name": "min_seller_customer_distance_km",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 1265,
+      "unique_count": 92275
+    },
+    {
+      "name": "max_seller_customer_distance_km",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 1265,
+      "unique_count": 92260
+    },
+    {
+      "name": "mean_seller_customer_distance_km",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 1265,
+      "unique_count": 92376
+    },
+    {
+      "name": "valid_distance_item_count",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 18
+    },
+    {
+      "name": "missing_distance_item_count",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 6
+    },
+    {
+      "name": "min_shipping_limit_date",
+      "dtype": "datetime64[us]",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 92989
+    },
+    {
+      "name": "max_shipping_limit_date",
+      "dtype": "datetime64[us]",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 93018
+    },
+    {
+      "name": "mean_unique_seller_distance_km",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 1265,
+      "unique_count": 92356
+    },
+    {
+      "name": "weight_coverage_rate",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 2
+    },
+    {
+      "name": "volume_coverage_rate",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 2
+    },
+    {
+      "name": "has_complete_weight",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "has_complete_volume",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "is_multi_seller",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "is_multi_category",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "is_multi_raw_category",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "primary_order_item_id",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 9
+    },
+    {
+      "name": "primary_product_id",
+      "dtype": "str",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 31864
+    },
+    {
+      "name": "primary_seller_id",
+      "dtype": "str",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 3086
+    },
+    {
+      "name": "primary_category_original",
+      "dtype": "string",
+      "nullable": true,
+      "missing_count": 2190,
+      "unique_count": 73
+    },
+    {
+      "name": "primary_category_english",
+      "dtype": "string",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 74
+    },
+    {
+      "name": "primary_seller_state",
+      "dtype": "string",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 23
+    },
+    {
+      "name": "primary_seller_city",
+      "dtype": "string",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 608
+    },
+    {
+      "name": "primary_seller_distance_km",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 1265,
+      "unique_count": 92264
+    },
+    {
+      "name": "primary_item_price",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 5887
+    },
+    {
+      "name": "total_payment_value",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 1,
+      "unique_count": 27979
+    },
+    {
+      "name": "payment_count",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 21
+    },
+    {
+      "name": "n_distinct_payment_types",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 3
+    },
+    {
+      "name": "max_payment_installments",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 1,
+      "unique_count": 24
+    },
+    {
+      "name": "has_voucher",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "zero_payment_value_count",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 3
+    },
+    {
+      "name": "zero_installment_count",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "is_multi_payment_type",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "primary_payment_type",
+      "dtype": "string",
+      "nullable": true,
+      "missing_count": 1,
+      "unique_count": 5
+    },
+    {
+      "name": "review_count",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 4
+    },
+    {
+      "name": "has_multi_review",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "has_review_score_conflict",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "has_review_binary_conflict",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "review_time_tie_or_missing_flag",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 1
+    },
+    {
+      "name": "selected_review_id",
+      "dtype": "str",
+      "nullable": true,
+      "missing_count": 768,
+      "unique_count": 98101
+    },
+    {
+      "name": "selected_review_score",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 768,
+      "unique_count": 5
+    },
+    {
+      "name": "selected_review_creation_date",
+      "dtype": "datetime64[us]",
+      "nullable": true,
+      "missing_count": 768,
+      "unique_count": 636
+    },
+    {
+      "name": "selected_review_answer_timestamp",
+      "dtype": "datetime64[us]",
+      "nullable": true,
+      "missing_count": 768,
+      "unique_count": 97939
+    },
+    {
+      "name": "has_review_comment",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "review_score",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 768,
+      "unique_count": 5
+    },
+    {
+      "name": "has_items",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "has_payment_record",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "has_review",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "order_items_total_amount",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 775,
+      "unique_count": 31057
+    },
+    {
+      "name": "payment_vs_order_value_diff",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 776,
+      "unique_count": 308
+    },
+    {
+      "name": "is_delivered",
+      "dtype": "bool[pyarrow]",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "is_canceled",
+      "dtype": "bool[pyarrow]",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "has_actual_delivery_date",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "has_estimated_delivery_date",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 1
+    },
+    {
+      "name": "has_delivery_date_pair",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "delivery_delay_days",
+      "dtype": "Int64",
+      "nullable": true,
+      "missing_count": 2965,
+      "unique_count": 198
+    },
+    {
+      "name": "is_late",
+      "dtype": "Int64",
+      "nullable": true,
+      "missing_count": 2965,
+      "unique_count": 2
+    },
+    {
+      "name": "late_days",
+      "dtype": "Int64",
+      "nullable": true,
+      "missing_count": 2965,
+      "unique_count": 116
+    },
+    {
+      "name": "early_days",
+      "dtype": "Int64",
+      "nullable": true,
+      "missing_count": 2965,
+      "unique_count": 83
+    },
+    {
+      "name": "approval_before_purchase",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 1
+    },
+    {
+      "name": "carrier_before_approval",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "carrier_before_purchase",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "delivery_before_carrier",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "delivery_before_purchase",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 1
+    },
+    {
+      "name": "estimated_before_purchase",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 1
+    },
+    {
+      "name": "shipping_limit_anomaly",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "invalid_approval_duration",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 1
+    },
+    {
+      "name": "invalid_processing_duration",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "invalid_transit_duration",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "invalid_total_delivery_duration",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 1
+    },
+    {
+      "name": "approval_time_hours",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 160,
+      "unique_count": 33475
+    },
+    {
+      "name": "processing_time_hours",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 1949,
+      "unique_count": 88191
+    },
+    {
+      "name": "transit_time_hours",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 2989,
+      "unique_count": 92216
+    },
+    {
+      "name": "total_delivery_time_hours",
+      "dtype": "float64",
+      "nullable": true,
+      "missing_count": 2965,
+      "unique_count": 93809
+    },
+    {
+      "name": "estimated_delivery_window_days",
+      "dtype": "Int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 104
+    },
+    {
+      "name": "eligible_for_delivery_kpi",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "eligible_for_processing_kpi",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "eligible_for_transit_kpi",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "eligible_for_post_delivery_review_analysis",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "purchase_year",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 3
+    },
+    {
+      "name": "purchase_month",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 12
+    },
+    {
+      "name": "purchase_year_month",
+      "dtype": "string",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 25
+    },
+    {
+      "name": "purchase_quarter",
+      "dtype": "string",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 10
+    },
+    {
+      "name": "purchase_day_of_week",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 7
+    },
+    {
+      "name": "purchase_hour",
+      "dtype": "int64",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 24
+    },
+    {
+      "name": "is_stable_analysis_period",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "boundary_period_flag",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    {
+      "name": "low_sample_period_flag",
+      "dtype": "bool",
+      "nullable": false,
+      "missing_count": 0,
+      "unique_count": 2
+    }
+  ]
+}

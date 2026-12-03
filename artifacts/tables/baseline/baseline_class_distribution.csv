@@ -1,0 +1,3 @@
+Population,Total_Orders,Positive_Count_LowReview,Negative_Count_NonLowReview,Positive_Rate,Negative_Rate,Imbalance_Ratio_Neg_to_Pos
+Effective_Train,62654,8505,54149,0.135745523031251,0.864254476968749,6.366725455614344
+Effective_Validation,11560,1260,10300,0.10899653979238755,0.8910034602076125,8.174603174603174

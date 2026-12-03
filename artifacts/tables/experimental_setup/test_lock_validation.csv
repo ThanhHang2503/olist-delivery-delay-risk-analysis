@@ -1,0 +1,7 @@
+Control_Item,Status,Evidence
+test_access_policy.yaml Exists,PASS,data/metadata/test_access_policy.yaml
+TEST_ACCESS_LOG.csv Initialized,PASS,doc/logs/TEST_ACCESS_LOG.csv
+selected_main_model Remains Null,PASS,configs/model_config.yaml
+selected_threshold Remains Null,PASS,configs/evaluation_config.yaml
+Zero Model Training or Metrics Created,PASS,models/ & artifacts/metrics/ empty
+Test Excluded From All Preprocessing Fit & CV,PASS,Fit scope strictly Effective Train / Fold Train

@@ -1,0 +1,8 @@
+Availability_Metric,Order_Count,Notes
+Total reviewed orders,98673,selected_review_answer_timestamp non-null 100%
+Answer timestamp < Creation date,0,Verified 0 cases
+Eligible model orders with T1 < label_available_at,94472,Strictly after T1
+Eligible orders with T1_to_Label <= 7 days,12897,Fast responses
+Eligible orders with T1_to_Label <= 30 days,89396,30-day maturity
+Eligible orders with T1_to_Label <= 60 days,94055,60-day maturity
+Eligible orders with T1_to_Label > 60 days,417,Long tail / right-censoring risk at end of dataset

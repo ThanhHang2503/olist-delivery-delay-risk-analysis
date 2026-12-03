@@ -1,0 +1,6 @@
+Property,Feature_Set_A,Feature_Set_B,Match_Verified
+Row Count,94472,94472,True
+Total Feature Columns (excl. order_id),66,93,True
+Order_ID Exact Sequence & Identity Match,94472,94472,True
+All Shared Base Features Identical,66,66,True
+Historical Features Added (Seller + Route),0,27,True

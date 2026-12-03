@@ -1,0 +1,14 @@
+contract_version: '2.0'
+prediction_cutoff: T1 (order_approved_at)
+shared_offline_online_engine: src.inference.feature_builder.build_inference_features_from_payload
+historical_lookup_engine: src.inference.historical_lookup.lookup_order_historical_features
+supported_feature_sets:
+  Feature_Set_A: 66
+  Feature_Set_B: 93
+  Ablation_B1_Seller_Only: 82
+  Ablation_B2_Route_Only: 77
+payload_contract_reference: data/metadata/raw_input_schema.json
+batch_contract_reference: data/metadata/batch_inference_schema.json
+parity_evidence: artifacts/tables/experimental_setup/training_serving_parity_results.csv
+inference_freshness_limitation: Olist dataset ends 2018-10; seller/route lookup reflects
+  historical 2016-2018 Olist operations, not post-2018 live seller SLAs.

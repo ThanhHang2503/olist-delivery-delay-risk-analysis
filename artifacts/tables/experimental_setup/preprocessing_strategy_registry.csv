@@ -1,0 +1,4 @@
+Pipeline_ID,Target_Models,Transformations,Fit_Scope
+LINEAR_PREPROCESSOR,Logistic Regression,Median Impute + StandardScaler(with_mean=False) on continuous/count; passthrough flags/cyclical; OHE(handle_unknown=ignore) on categorical,Effective Train ONLY / Fold Train ONLY
+TREE_PREPROCESSOR,"Decision Tree, Random Forest, LightGBM",Median Impute on numeric (zero scaling); OHE(handle_unknown=ignore) on categorical,Effective Train ONLY / Fold Train ONLY
+DUMMY_PREPROCESSOR,Dummy Classifier,Single-flag median passthrough without target/metadata leakage,Effective Train ONLY

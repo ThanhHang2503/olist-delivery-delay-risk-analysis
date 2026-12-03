@@ -1,0 +1,24 @@
+# LỊCH SỬ ĐÍNH CHÍNH INSIGHT THEO W17 (INSIGHT REVISION HISTORY)
+
+Báo cáo lịch sử TASK 03 trong `doc/task_reports/TASK_03/` được giữ nguyên bảo toàn; các artifact dùng cho Dashboard (`business_insight_registry.csv`, `business_insights.md`) đã được đính chính để phân tách rạch ròi kết quả quan sát/công thức với quan hệ nhân quả.
+
+## INS-01 — `Explanation`
+- **Trước đính chính:** [Liên hệ thống kê quan sát] Đơn giao trễ gắn với tỷ lệ đánh giá <=2 sao cao hơn +53.15 pp; tuy nhiên trong dữ liệu quan sát vẫn tồn tại các yếu tố đồng biến khác nên chưa thể khẳng định quan hệ nhân quả độc lập.
+- **Sau đính chính (W17):** [Liên hệ thống kê quan sát] Đơn giao trễ gắn với tỷ lệ đánh giá <=2 sao cao hơn +53.15 pp; tuy nhiên trong dữ liệu quan sát vẫn tồn tại các yếu tố đồng biến khác nên chưa thể khẳng định quan hệ nhân quả độc lập.
+
+## INS-03 — `Explanation & Limitations`
+- **Trước đính chính:** [Kết quả quan sát & Liên hệ thống kê] Hai giai đoạn tăng tỷ lệ trễ nổi bật xảy ra tại 2017-11 (tháng có khối lượng đơn cao nhất 7,544 đơn và thời gian xử lý trung vị 75.9h) và 2018-02..03 (tỷ lệ trễ nội nhóm tăng rộng kèm median transit tăng và cửa sổ dự kiến thu hẹp). Dataset không có dữ liệu khuyến mãi hay sự kiện vận tải nên không khẳng định Black Friday hay đình công là nguyên nhân nhân quả.
+- **Sau đính chính (W17):** [Kết quả quan sát & Liên hệ thống kê] Hai giai đoạn tăng tỷ lệ trễ nổi bật xảy ra tại 2017-11 (tháng có khối lượng đơn cao nhất 7,544 đơn và thời gian xử lý trung vị 75.9h) và 2018-02..03 (tỷ lệ trễ nội nhóm tăng rộng kèm median transit tăng và cửa sổ dự kiến thu hẹp). Dataset không có dữ liệu khuyến mãi hay sự kiện vận tải nên không khẳng định Black Friday hay đình công là nguyên nhân nhân quả.
+
+## INS-04 — `Explanation`
+- **Trước đính chính:** [Quan hệ cấu thành theo công thức Kitagawa] So với 2018-02 (tỷ lệ trễ 14.13%, n=6,555), tháng 2018-03 có tỷ lệ trễ 18.96% (n=7,003), tăng 4.84 điểm phần trăm. Theo phân rã Kitagawa trên chiều `customer_state_clean`, hiệu ứng cơ cấu (Composition Effect) đóng góp -0.48 pp và hiệu ứng tỷ lệ nội nhóm (Within-group Rate Effect) đóng góp +5.31 pp. Các nhóm đóng góp lớn nhất: MG (đóng góp +1.49 pp; tỷ lệ 8.35% -> 20.44%, n=856); SP (đóng góp +1.05 pp; tỷ lệ 7.33% -> 9.42%, n=2,971); ES (đóng góp +0.51 pp; tỷ lệ 12.08% -> 41.35%, n=133). Cùng giai đoạn, trung vị thời gian xử lý thay đổi -3.6 giờ, thời gian vận chuyển thay đổi -27.4 giờ và cửa sổ giao dự kiến thay đổi -3.0 ngày. Giới hạn: đây là bằng chứng phân rã thống kê trong dữ liệu Olist, chưa xác nhận tác động ngoại sinh (thời tiết, hãng vận chuyển, khuyến mãi). Lưu ý [W17]: Phân rã Kitagawa là đồng nhất thức kế toán thống kê trên các nhóm quan sát được, không phải bằng chứng nhân quả.
+- **Sau đính chính (W17):** [Quan hệ cấu thành theo công thức Kitagawa] [Quan hệ cấu thành theo công thức Kitagawa] So với 2018-02 (tỷ lệ trễ 14.13%, n=6,555), tháng 2018-03 có tỷ lệ trễ 18.96% (n=7,003), tăng 4.84 điểm phần trăm. Theo phân rã Kitagawa trên chiều `customer_state_clean`, hiệu ứng cơ cấu (Composition Effect) đóng góp -0.48 pp và hiệu ứng tỷ lệ nội nhóm (Within-group Rate Effect) đóng góp +5.31 pp. Các nhóm đóng góp lớn nhất: MG (đóng góp +1.49 pp; tỷ lệ 8.35% -> 20.44%, n=856); SP (đóng góp +1.05 pp; tỷ lệ 7.33% -> 9.42%, n=2,971); ES (đóng góp +0.51 pp; tỷ lệ 12.08% -> 41.35%, n=133). Cùng giai đoạn, trung vị thời gian xử lý thay đổi -3.6 giờ, thời gian vận chuyển thay đổi -27.4 giờ và cửa sổ giao dự kiến thay đổi -3.0 ngày. Giới hạn: đây là bằng chứng phân rã thống kê trong dữ liệu Olist, chưa xác nhận tác động ngoại sinh (thời tiết, hãng vận chuyển, khuyến mãi). Lưu ý [W17]: Phân rã Kitagawa là đồng nhất thức kế toán thống kê trên các nhóm quan sát được, không phải bằng chứng nhân quả. Lưu ý [W17]: Phân rã Kitagawa là đồng nhất thức kế toán thống kê trên các nhóm quan sát được, không phải bằng chứng nhân quả.
+
+## INS-06 — `Explanation`
+- **Trước đính chính:** [Quan hệ cấu thành thời lượng] Theo công thức cộng tổng thời gian giao hàng = processing + transit, phần chênh lệch thời gian lớn nhất ở đơn trễ rơi vào transit_time_hours. Đây là mô tả cấu trúc thời lượng hậu kiểm, không phải suy diễn lỗi vận hành của riêng một đối tác vận chuyển.
+- **Sau đính chính (W17):** [Quan hệ cấu thành thời lượng] Theo công thức cộng tổng thời gian giao hàng = processing + transit, phần chênh lệch thời gian lớn nhất ở đơn trễ rơi vào transit_time_hours. Đây là mô tả cấu trúc thời lượng hậu kiểm, không phải suy diễn lỗi vận hành của riêng một đối tác vận chuyển.
+
+
+## INS-09 — `Evidence_Metrics` (W22)
+- **Trước đính chính (TASK 03/04):** Not-late low_review=9.26%; Multi-seller overall low_review=47.31% vs Single=14.27%
+- **Sau đính chính (W22):** Not-late low_review=9.26%; Single-seller (13,296/96,653=13.76%) vs Multi-seller (598/1,264=47.31%); No-item/Unknown-seller tách riêng (601/756=79.50%) (tách 756 đơn không có item có review khỏi Single-seller)

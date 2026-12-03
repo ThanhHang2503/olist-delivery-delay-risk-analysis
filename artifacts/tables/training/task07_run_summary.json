@@ -1,0 +1,10 @@
+{
+  "stage": "evaluation",
+  "comparison_rows": 32,
+  "figures_generated": 9,
+  "resource_summary": {
+    "total_runtime_sec": 6.095098,
+    "peak_rss_mb": 270.75,
+    "tracemalloc_peak_mb": 0.0
+  }
+}

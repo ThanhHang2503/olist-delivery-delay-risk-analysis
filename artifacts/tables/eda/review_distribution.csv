@@ -1,0 +1,14 @@
+Scope,review_score,Order_Count,Rate,Target_Proxy_Group
+All Reviewed Orders (POP_HAS_REVIEW),1,11366,0.115189,Positive (<=2)
+All Reviewed Orders (POP_HAS_REVIEW),2,3129,0.031711,Positive (<=2)
+All Reviewed Orders (POP_HAS_REVIEW),3,8133,0.082424,Negative (>2)
+All Reviewed Orders (POP_HAS_REVIEW),4,19044,0.193001,Negative (>2)
+All Reviewed Orders (POP_HAS_REVIEW),5,57001,0.577676,Negative (>2)
+Order Status: approved,ALL_1_TO_5,2,0.5,Low review rate among reviewed (1/2); Missing review=0
+Order Status: canceled,ALL_1_TO_5,605,0.768595041322314,Low review rate among reviewed (465/605); Missing review=20
+Order Status: created,ALL_1_TO_5,3,0.6666666666666666,Low review rate among reviewed (2/3); Missing review=2
+Order Status: delivered,ALL_1_TO_5,95832,0.12806786877034812,Low review rate among reviewed (12273/95832); Missing review=646
+Order Status: invoiced,ALL_1_TO_5,309,0.8284789644012945,Low review rate among reviewed (256/309); Missing review=5
+Order Status: processing,ALL_1_TO_5,295,0.9288135593220339,Low review rate among reviewed (274/295); Missing review=6
+Order Status: shipped,ALL_1_TO_5,1032,0.6967054263565892,Low review rate among reviewed (719/1032); Missing review=75
+Order Status: unavailable,ALL_1_TO_5,595,0.8487394957983193,Low review rate among reviewed (505/595); Missing review=14

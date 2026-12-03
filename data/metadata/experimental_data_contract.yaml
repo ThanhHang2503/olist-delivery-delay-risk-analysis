@@ -1,0 +1,72 @@
+contract_version: '2.0'
+created_in_task: TASK_05
+experimental_population:
+  total_clean_orders: 99441
+  model_eligible_orders: 94472
+  excluded_orders: 4969
+  grain: order_id
+prediction_cutoff: T1 = order_approved_at (prediction_timestamp)
+target_definition:
+  column: target_low_review
+  positive_class: 1 (review_score in [1, 2])
+  negative_class: 0 (review_score in [3, 4, 5])
+  label_available_at: selected_review_answer_timestamp
+  proxy_disclaimer: Customer negative review signal; NOT actual physical return label
+feature_sets:
+  version: '1.0'
+  Feature_Set_A:
+    count: 66
+    schema: data/metadata/feature_set_a_schema.json
+  Feature_Set_B:
+    count: 93
+    schema: data/metadata/feature_set_b_schema.json
+  ablation_subsets:
+    A: 66
+    B1: 82
+    B2: 77
+    B3: 93
+  whitelist: data/metadata/feature_whitelist.csv
+  blacklist: data/metadata/feature_blacklist.csv
+  type_registry: data/metadata/model_feature_type_registry.csv
+data_separation:
+  X_rule: ONLY whitelisted model features (no order_id, no timestamps, no review metadata)
+  y_rule: ONLY target_low_review (int64 in {0, 1})
+  metadata_rule: order_id, prediction_timestamp, label_available_at, conflict/cold-start
+    flags kept strictly outside X
+split_strategy:
+  dec_reference: DEC-022
+  method: Temporal Split on prediction_timestamp (shuffle=False)
+  nominal_ratios:
+  - 0.7
+  - 0.15
+  - 0.15
+  timestamp_tie_policy: W24 — identical prediction_timestamp always kept on same side
+    of boundary
+  single_source_of_truth: data/processed/splits/split_registry.parquet
+label_availability_policy:
+  dec_reference: DEC-023
+  rule: prediction_timestamp < C AND label_available_at < C
+  observation_cutoff_snapshot:
+    max_order_purchase_timestamp: '2018-10-17 17:30:18'
+    max_order_approved_at: '2018-09-03 17:40:06'
+    max_order_delivered_customer_date: '2018-10-17 13:22:46'
+    max_selected_review_creation_date: '2018-08-31 00:00:00'
+    max_selected_review_answer_timestamp: '2018-10-29 12:27:35'
+cv_strategy:
+  method: Expanding Window 5-Fold Time-Aware CV inside Nominal Train ONLY
+  assignments_path: data/processed/splits/cv_fold_assignments.parquet
+  fold_preprocessing: Independent fresh clone fit per fold on Fold_Train_Effective
+    ONLY
+historical_update_policy: DEC-024 Rolling As-of History (< T1, Source_Order_ID !=
+  Current_Order_ID); Frozen History as TASK 09 sensitivity
+missing_handling: Preserved as NaN in data/processed/; Train-only median/constant
+  imputation inside sklearn ColumnTransformer
+test_access_policy: TEST_LOCKED_FOR_MODEL_SELECTION (data/metadata/test_access_policy.yaml)
+preprocessing_fit_scope: Effective Train ONLY / Fold Train ONLY — Test never participates
+  in fit
+metric_definitions: data/metadata/model_metric_registry.csv (Average Precision primary)
+experiment_tracking: data/metadata/experiment_registry.csv
+model_selection_protocol: CV & Effective Validation ONLY; deterministic tie-break;
+  locked in TASK 08
+threshold_selection_protocol: Selected on Effective Validation ONLY prior to unlocking
+  Test in TASK 08

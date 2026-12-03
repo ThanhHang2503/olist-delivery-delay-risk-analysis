@@ -1,0 +1,9 @@
+Metric,Value
+Total payment rows,103886.0
+Unique orders with payment rows,99440.0
+Total payment value (BRL),16008872.12
+Rows with payment_value == 0,9.0
+Rows with payment_installments == 0,2.0
+Orders with >1 payment row,2961.0
+Orders with >1 payment type,2246.0
+Orders using voucher,3866.0

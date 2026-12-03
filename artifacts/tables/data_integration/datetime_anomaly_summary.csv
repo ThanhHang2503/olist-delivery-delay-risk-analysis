@@ -1,0 +1,8 @@
+Anomaly_Flag,Count,Action
+approval_before_purchase,0,"Giữ timestamp gốc, đặt NaN ở approval_time_hours nếu < 0"
+carrier_before_approval,1359,Gắn cờ carrier_before_approval (lưu ý không tự xóa)
+carrier_before_purchase,166,Gắn cờ & đặt NaN processing_time_hours (min raw=-4109.1h)
+delivery_before_carrier,23,Gắn cờ & đặt NaN transit_time_hours (min raw=-386.31h)
+delivery_before_purchase,0,Gắn cờ & loại khỏi eligible_for_delivery_kpi
+estimated_before_purchase,0,Gắn cờ
+shipping_limit_anomaly,3,Gắn cờ các đơn có shipping_limit_date < purchase hoặc > 2019-12-31

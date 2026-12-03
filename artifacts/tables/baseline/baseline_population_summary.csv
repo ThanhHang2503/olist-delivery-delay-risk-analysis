@@ -1,0 +1,6 @@
+Population,Count,Purged_Count,Effective_Count,Role,Used_In_Baseline_Fit
+Nominal_Train,66130,3476.0,62654.0,Source for Train + 5-Fold CV,False
+Effective_Train,62654,0.0,62654.0,Official Baseline Fit (DEC-029 Option A),True
+Nominal_Validation,14171,2611.0,11560.0,Purged tail excluded for label maturity,False
+Effective_Validation,11560,0.0,11560.0,Official Validation Evaluation & Baseline Threshold,False
+Nominal_Test,14171,,,STRICTLY LOCKED UNTIL TASK 08,False

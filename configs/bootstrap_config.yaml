@@ -1,0 +1,23 @@
+bootstrap:
+  protocol_id: "EXP-PROP-02"
+  paired_predictions_path: "artifacts/predictions/final_evaluation/exp02_test_paired_predictions.parquet"
+  ablation_variants: ["A", "B1", "B2", "B3"]
+  primary_contrast: ["B3", "A"]
+  secondary_contrasts:
+    - ["B1", "A"]
+    - ["B2", "A"]
+    - ["B3", "B1"]
+    - ["B3", "B2"]
+  n_replicates: 2000
+  random_seed: 42
+  confidence_level: 0.95
+  ci_method: "percentile"
+  sampling_unit: "prediction_date"
+  sampling_scheme: "paired_day_cluster_bootstrap"
+  practical_improvement_threshold_delta_ap: 0.005
+  invalid_replicate_policy: "exclude_and_log_single_class_replicates"
+  exploratory_moving_block:
+    enabled: true
+    block_length_days: 7
+    n_replicates: 2000
+    status: "POST_HOC_EXPLORATORY"

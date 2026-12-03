@@ -1,0 +1,8 @@
+Edge_Case,Status,Observed
+Same_Timestamp_Delivery_Tie,PASS,O1 at exact tie excluded (<)
+Thin_History_Exactly_4_Deliveries,PASS,cnt=4
+Sufficient_History_Exactly_5_Deliveries,PASS,cnt=5
+Approved_Before_Cutoff_Delivered_After,PASS,"app=5, del=4"
+Self_Exclusion_Current_Order_ID,PASS,cnt=4
+New_Seller_And_New_Route_Cold_Start,PASS,cold_start_flag=1 & rate=None
+Rolling_30d_Window_Boundary,PASS,30d=3
