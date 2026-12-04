@@ -1,5 +1,9 @@
-contract_version: '2.0'
+contract_version: '2.1'
 prediction_cutoff: T1 (order_approved_at)
+official_risk_policy: BINARY_ALERT_WITH_PROBABILITY_SCORE
+official_three_tier_risk_bands: false
+locked_threshold: 0.1547673640213468
+alert_rule: int(probability_score >= locked_threshold)
 shared_offline_online_engine: src.inference.feature_builder.build_inference_features_from_payload
 historical_lookup_engine: src.inference.historical_lookup.lookup_order_historical_features
 supported_feature_sets:

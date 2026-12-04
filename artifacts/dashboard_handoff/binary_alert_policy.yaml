@@ -1,0 +1,12 @@
+dec_reference: DEC-047
+official_risk_policy: BINARY_ALERT_WITH_PROBABILITY_SCORE
+official_three_tier_risk_bands: false
+deprecated_policy: LOW_RISK / MEDIUM_RISK / HIGH_RISK (0.65 * threshold)
+threshold: 0.1547673640213468
+rule: alert = int(probability_score >= 0.1547673640213468)
+label_1: Có cảnh báo nguy cơ review thấp
+label_0: Không có cảnh báo nguy cơ review thấp
+mandatory_disclaimers:
+- alert = 0 không đồng nghĩa đơn hàng chắc chắn an toàn.
+- probability_score là điểm số cho proxy review_score <= 2, không phải xác suất hoàn
+  trả thực tế đã hiệu chuẩn.

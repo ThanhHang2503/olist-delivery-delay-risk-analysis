@@ -32,7 +32,10 @@ def test_group_ab_governance_locks_and_frozen_integrity():
     ps = pd.read_csv(resolve_project_path("doc/requirements/PROJECT_STATUS.csv")).set_index("Task_ID")
     assert ps.loc["TASK_08", "Status"] == "PASS"
     assert ps.loc["TASK_08", "Approval_Status"] == "APPROVED"
-    for tid in ["TASK_10", "TASK_11", "TASK_12", "TASK_13", "TASK_14"]:
+    from src.utils.config_loader import load_all_configs
+    proj_st = load_all_configs()["project"]["project"]["status"]
+    pending_list = ["TASK_11", "TASK_12", "TASK_13", "TASK_14"] if proj_st.startswith("TASK_1") else ["TASK_10", "TASK_11", "TASK_12", "TASK_13", "TASK_14"]
+    for tid in pending_list:
         assert ps.loc[tid, "Status"] == "PENDING"
 
     followup = pd.read_csv(resolve_project_path("artifacts/tables/advanced_analysis/task08_followup_register.csv"))

@@ -16,7 +16,7 @@ from src.utils.paths import resolve_project_path
 
 
 class PredictionService:
-    """Stateless inference wrapper around locked models/main_model package (66 Set A features)."""
+    """Stateless inference wrapper around locked models/main_model package (66 Set A features, DEC-047 binary policy)."""
 
     def __init__(self, package_dir: str = "models/main_model", verify_integrity: bool = True) -> None:
         pkg = load_main_model_package(package_dir=package_dir, verify_integrity=verify_integrity)
@@ -28,16 +28,8 @@ class PredictionService:
         self.default_threshold: float = float(self.threshold_config["deployed_threshold"])
         self.reference_threshold: float = float(self.threshold_config["reference_threshold"])
 
-    @staticmethod
-    def _assign_risk_band(prob: float, threshold: float) -> str:
-        if prob >= threshold:
-            return "HIGH_RISK"
-        if prob >= threshold * 0.65:
-            return "MEDIUM_RISK"
-        return "LOW_RISK"
-
     def predict_from_feature_frame(self, X_df: pd.DataFrame, threshold: float | None = None) -> pd.DataFrame:
-        """Predict negative-review risk scores and binary alerts from a feature DataFrame."""
+        """Predict negative-review risk scores and locked binary alerts from a feature DataFrame (DEC-047)."""
         missing_cols = [c for c in self.feature_cols if c not in X_df.columns]
         if missing_cols:
             raise ValueError(f"Missing required model feature columns ({len(missing_cols)}): {missing_cols[:8]}")
@@ -45,14 +37,16 @@ class PredictionService:
         X_clean = prepare_X_for_sklearn(X_df, self.feature_cols)
         probs = extract_positive_proba(self.pipeline, X_clean, positive_label=1)
         preds = (probs >= thr).astype("int64")
-        bands = [self._assign_risk_band(float(p), thr) for p in probs]
         return pd.DataFrame(
             {
+                "probability_score": probs.astype("float64"),
+                "alert": preds,
                 "risk_probability": probs.astype("float64"),
                 "risk_prediction": preds,
-                "risk_band": bands,
+                "threshold": thr,
                 "threshold_used": thr,
                 "model_id": self.lock_metadata["model_id"],
+                "official_risk_policy": "BINARY_ALERT_WITH_PROBABILITY_SCORE",
             }
         )
 
@@ -62,19 +56,23 @@ class PredictionService:
         feat_df = build_inference_features_from_payload(payload, event_store=None, feature_set="A")
         pred_df = self.predict_from_feature_frame(feat_df, threshold=threshold)
         row = pred_df.iloc[0]
+        alert_val = int(row["alert"])
         return {
             "order_id": payload.get("order_info", {}).get("order_id", "NEW_ORDER"),
             "model_id": str(row["model_id"]),
             "feature_set": "A",
             "n_input_features": len(self.feature_cols),
+            "probability_score": float(row["probability_score"]),
+            "alert": alert_val,
             "risk_probability": float(row["risk_probability"]),
-            "risk_prediction": int(row["risk_prediction"]),
-            "binary_decision_label": "HAS_LOW_REVIEW_ALERT" if int(row["risk_prediction"]) == 1 else "NO_LOW_REVIEW_ALERT",
-            "risk_band": str(row["risk_band"]),
-            "risk_band_governance_status": "PROVISIONAL_NOT_APPROVED_FOR_OFFICIAL_POLICY",
+            "risk_prediction": alert_val,
+            "binary_decision_label": "Có cảnh báo nguy cơ review thấp" if alert_val == 1 else "Không có cảnh báo nguy cơ review thấp",
+            "threshold": float(row["threshold"]),
             "threshold_used": float(row["threshold_used"]),
             "reference_threshold": self.reference_threshold,
-            "target_interpretation": "Tín hiệu trải nghiệm tiêu cực (review_score <= 2, proxy đại diện rủi ro trải nghiệm khách hàng; không phải xác suất hoàn trả thực tế)",
+            "official_risk_policy": "BINARY_ALERT_WITH_PROBABILITY_SCORE",
+            "safety_disclaimer": "Không có cảnh báo không đồng nghĩa đơn hàng chắc chắn an toàn; vẫn cần theo dõi vận hành hậu kiểm.",
+            "target_interpretation": "Tín hiệu trải nghiệm tiêu cực (review_score <= 2, proxy đại diện rủi ro trải nghiệm khách hàng; không phải xác suất hoàn trả thực tế đã hiệu chuẩn)",
         }
 
 
@@ -139,7 +137,7 @@ def run_inference_package_verification() -> dict[str, Any]:
                 "Batch_Prob": float(res_batch["risk_probability"]),
                 "Abs_Score_Diff": score_diff,
                 "Pred_Match": label_match,
-                "Risk_Band": res_payload["risk_band"],
+                "Binary_Decision_Label": res_payload["binary_decision_label"],
                 "Status": "PASS",
             }
         )
@@ -194,7 +192,7 @@ def run_inference_package_verification() -> dict[str, Any]:
                 "Batch_Prob": np.nan,
                 "Abs_Score_Diff": 0.0,
                 "Pred_Match": True,
-                "Risk_Band": "REJECTED_AS_EXPECTED",
+                "Binary_Decision_Label": "REJECTED_AS_EXPECTED",
                 "Status": "PASS",
             }
         )

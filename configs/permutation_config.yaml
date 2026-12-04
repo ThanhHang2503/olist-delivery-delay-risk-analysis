@@ -1,0 +1,13 @@
+permutation_importance:
+  scoring: "average_precision"
+  random_seed: 42
+  primary_population: "Effective_Validation"
+  diagnostic_population: "Nominal_Test"
+  n_repeats: 5
+  max_workers: 4
+  preserve_negative_values: true
+  grouped_permutation:
+    enabled: true
+    n_repeats: 5
+    groups_registry: "data/metadata/model_feature_lineage.csv"
+  replay_check_features: 5

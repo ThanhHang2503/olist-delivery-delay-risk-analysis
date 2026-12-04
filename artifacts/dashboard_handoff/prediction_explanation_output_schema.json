@@ -1,0 +1,19 @@
+{
+  "schema_version": "2.1",
+  "official_risk_policy": "BINARY_ALERT_WITH_PROBABILITY_SCORE",
+  "official_three_tier_risk_bands": false,
+  "locked_threshold": 0.1547673640213468,
+  "required_top_keys": [
+    "model_id",
+    "model_version",
+    "probability_score",
+    "alert",
+    "threshold",
+    "official_risk_policy",
+    "explanation",
+    "limitations"
+  ],
+  "forbidden_official_keys": [
+    "risk_band"
+  ]
+}

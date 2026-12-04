@@ -1,0 +1,23 @@
+shap:
+  algorithm: "TreeExplainer"
+  model_output: "native_rf_class1_probability"
+  feature_perturbation: "tree_path_dependent"
+  positive_class_label: 1
+  positive_class_index: 1
+  background_policy:
+    mode: "tree_path_dependent_no_external_background"
+    expected_value_source: "fitted_rf_tree_path_statistics (Effective_Train=62,654)"
+    validation_baseline_check_split: "Effective_Train"
+    random_seed: 42
+  benchmark_sizes: [32, 128, 512]
+  global_sampling_plan:
+    validation_sample_size: 1000
+    test_sample_size: 1000
+    train_diagnostic_sample_size: 300
+    sensitivity_alt_seed: 123
+    sensitivity_sample_size: 500
+    batch_size: 100
+  additivity_tolerance: 1.0e-6
+  aggregation_primary_method: "net_raw_mean_abs_shap"
+  top_k_dependence_features: 8
+  top_n_waterfall_features: 12

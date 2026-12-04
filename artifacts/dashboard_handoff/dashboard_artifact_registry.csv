@@ -1,0 +1,11 @@
+Page_Or_Tab,Primary_Artifact,Purpose
+Page 1 — Tổng quan nghiên cứu,artifacts/tables/eda/monthly_kpis.csv; artifacts/business/advanced_insights/business_question_coverage.csv,"Dataset summary, target proxy, methodology & KPI"
+Page 2 — So sánh mô hình,artifacts/metrics/model_comparison_registry.csv; artifacts/metrics/final_evaluation/test_official_17_states_metrics.csv,Dummy + 16 candidates before/after tuning + Main Model rationale
+Page 3 / Tab 1 — Model Performance,artifacts/metrics/final_evaluation/test_official_17_states_metrics.csv; artifacts/tables/advanced_analysis/task08_classification_reports_complete.csv,"PR/ROC, confusion matrices, CV, calibration & locked threshold"
+Page 3 / Tab 2 — Temporal Analysis,artifacts/drift/monthly_performance_diagnostics.csv; artifacts/tables/eda/monthly_kpis.csv,26-month EDA & Test monthly stability/2018-07
+Page 3 / Tab 3 — Geographic Analysis,artifacts/tables/eda/customer_state_analysis.csv; artifacts/error_analysis/advanced/segment_error_metrics.csv,"Customer/seller states, routes, distance bands & low-sample warnings"
+Page 3 / Tab 4 — Business Factor Analysis,artifacts/tables/eda/product_characteristic_analysis.csv; artifacts/tables/eda/seller_performance.csv,"Volume, product mix, processing/transit times & Kitagawa contributions"
+Page 3 / Tab 5 — Error & Research Experiments,artifacts/error_analysis/advanced/error_population_summary.csv; artifacts/experiments/exp_prop_02/bootstrap_ci_summary.csv; artifacts/business/cost_analysis/business_cost_break_even.csv,"FP/FN, threshold/capacity/cost, Ablation & EXP-PROP-02 Bootstrap"
+Page 3 / Tab 6 — Model Explainability,artifacts/explainability/global/global_shap_raw_importance.csv; artifacts/explainability/comparison/importance_method_comparison.csv; artifacts/explainability/local/local_case_summary.csv,"Global/Local SHAP, Permutation AP, RF Native & Dependence"
+Page 3 / Tab 7 — Business Insights,artifacts/business/advanced_insights/business_insight_registry.csv; artifacts/business/advanced_insights/business_recommendation_registry.csv,"Evidence-based insights, playbook, KPIs & future research"
+Page 4 — Dự báo đơn hàng,src/inference/explanation_service.py; artifacts/explainability/feature_mapping/vietnamese_feature_display_registry.csv,"Single/batch T1 inference, DEC-047 binary alert, local SHAP & What-if simulation"

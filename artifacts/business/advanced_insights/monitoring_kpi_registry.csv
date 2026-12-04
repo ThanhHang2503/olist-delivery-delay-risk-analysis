@@ -1,0 +1,6 @@
+KPI_ID,KPI_Name,Formula,Baseline_Test,Team,Usage_Rule
+KPI-MON-01,Binary Alert Rate,Mean(score >= 0.15476736),14.80%,CSKH / ML,Giám sát tải cảnh báo; KHÔNG tự sửa threshold
+KPI-MON-02,Score PSI vs Validation,"PSI(Val_Scores, New_Scores)",0.0203,Data Science,Cờ heuristic cảnh báo dịch chuyển phân phối điểm số
+KPI-MON-03,Observed Low-Review Rate (Delayed Label),Mean(review_score <= 2),9.58% (Test),CSKH / Analytics,Theo dõi Target Prevalence Shift sau khi review đáo hạn
+KPI-MON-04,Calibration Gap & ECE,|Mean(score) - Mean(y_true)|,0.0277 (ECE 0.0297),Data Science,Kiểm tra độ lệch xác suất chưa hiệu chuẩn (DEC-041)
+KPI-MON-05,Post-T1 Seller Handoff Lead Time,Median(carrier_date - T1),Theo dõi hậu kiểm,Operations,Bổ sung theo dõi FN phát sinh sau T1

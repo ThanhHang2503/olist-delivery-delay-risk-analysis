@@ -190,7 +190,12 @@ def test_group_ijkl_generalization_figures_inference_and_scope():
     from src.utils.config_loader import load_all_configs
     status = load_all_configs()["project"]["project"]["status"]
     ps = pd.read_csv(resolve_project_path("doc/requirements/PROJECT_STATUS.csv")).set_index("Task_ID")
-    pending_tasks = ["TASK_09", "TASK_10", "TASK_11", "TASK_12", "TASK_13", "TASK_14"] if status.startswith("TASK_08") else ["TASK_10", "TASK_11", "TASK_12", "TASK_13", "TASK_14"]
+    if status.startswith("TASK_08"):
+        pending_tasks = ["TASK_09", "TASK_10", "TASK_11", "TASK_12", "TASK_13", "TASK_14"]
+    elif status.startswith("TASK_09"):
+        pending_tasks = ["TASK_10", "TASK_11", "TASK_12", "TASK_13", "TASK_14"]
+    else:
+        pending_tasks = ["TASK_11", "TASK_12", "TASK_13", "TASK_14"]
     for tid in pending_tasks:
         assert ps.loc[tid, "Status"] == "PENDING"
 

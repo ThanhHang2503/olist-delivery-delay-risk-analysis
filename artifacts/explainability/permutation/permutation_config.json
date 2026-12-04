@@ -1,0 +1,14 @@
+{
+  "scoring": "average_precision",
+  "random_seed": 42,
+  "n_repeats": 5,
+  "negative_importance_preserved": true,
+  "validation_n": 11560,
+  "validation_order_hash": "d1b0bd678263166ea11ca2ce44cd2aae1fdce00abae0fae5899badf2e479c185",
+  "validation_baseline_ap": 0.2160085351015884,
+  "test_n": 14171,
+  "test_order_hash": "2ddd73943b20ba22c4295dd5bb3a05b8a91f8bbf1e0a58db9ce7c6aad69cf5a2",
+  "test_baseline_ap": 0.17155357296926382,
+  "feature_count_raw": 66,
+  "group_count": 8
+}

@@ -1,0 +1,34 @@
+explainability:
+  task_id: "TASK_10"
+  version: "2.1"
+  random_seed: 42
+  max_parallel_workers: 4
+  main_model:
+    model_id: "random_forest_a_after_tuning"
+    feature_set: "A"
+    n_input_features: 66
+    n_transformed_features: 563
+    locked_threshold: 0.1547673640213468
+    expected_sha256: "8130bbb59c1e856ed11362e2e469301ddf7a312647f0f8adbc803c812e6cdf0c"
+    expected_bytes: 21739115
+    pipeline_path: "models/main_model/main_model.joblib"
+  epistemic_classification:
+    global_shap_validation: "PRE_REGISTERED_DESCRIPTIVE"
+    global_shap_test: "POST_HOC_EXPLORATORY"
+    permutation_validation: "PRE_REGISTERED_DESCRIPTIVE"
+    permutation_test: "POST_HOC_EXPLORATORY"
+    local_shap_cases: "POST_HOC_EXPLORATORY"
+    stability_and_whatif: "POST_HOC_EXPLORATORY"
+    technical_verification: "TECHNICAL_VERIFICATION"
+  output_dirs:
+    config_dir: "artifacts/explainability/config"
+    feature_mapping_dir: "artifacts/explainability/feature_mapping"
+    sampling_dir: "artifacts/explainability/sampling"
+    global_dir: "artifacts/explainability/global"
+    permutation_dir: "artifacts/explainability/permutation"
+    comparison_dir: "artifacts/explainability/comparison"
+    local_dir: "artifacts/explainability/local"
+    stability_dir: "artifacts/explainability/stability"
+    whatif_dir: "artifacts/explainability/whatif"
+    figures_dir: "artifacts/figures/explainability"
+    followup_tables_dir: "artifacts/tables/explainability"

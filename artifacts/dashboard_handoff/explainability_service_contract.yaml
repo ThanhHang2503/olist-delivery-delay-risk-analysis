@@ -1,0 +1,11 @@
+service_class: src.inference.explanation_service.ExplanationService
+prediction_class: src.inference.prediction_service.PredictionService
+single_api: predict_and_explain(payload, threshold=None, top_n=12)
+batch_api: explain_batch(feature_frame, selected_ids=None)
+max_batch_explain_rows: 50
+shap_method: TreeExplainer(tree_path_dependent)
+output_space: native_rf_class1_probability
+cache_key_components:
+- main_model_joblib_sha256
+- shap_config_hash
+display_registry: artifacts/explainability/feature_mapping/vietnamese_feature_display_registry.csv

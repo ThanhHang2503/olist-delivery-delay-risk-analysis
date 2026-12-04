@@ -1,0 +1,7 @@
+Operation,N_Rows,Duration_Sec,Details
+Cold_Service_Load_And_Explainer_Init,1,1.1170157000015024,Explainer init alone=0.1033s
+Feature_Builder_Single_Payload,1,0.0840510000125505,66 Set A features at T1
+Warm_Single_Prediction,1,0.3107311999774538,"Score=0.100814, Alert=0"
+Warm_Single_Predict_And_Explain_TreeSHAP,1,0.8306381999864243,"Additivity_Err=2.78e-17, Parity_Diff=0.00e+00"
+Batch_Prediction_10_Orders,10,0.17788719999953173,predict_from_feature_frame
+Batch_Prediction_10_Plus_Explain_5_Orders,5,2.9968600000138395,Explanations returned=5

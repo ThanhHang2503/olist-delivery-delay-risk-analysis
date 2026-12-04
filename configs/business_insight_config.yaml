@@ -1,0 +1,17 @@
+business_insights:
+  task_id: "TASK_10"
+  evidence_sources:
+    - "artifacts/tables/eda/"
+    - "artifacts/business_insights/business_insight_registry.csv"
+    - "artifacts/error_analysis/advanced/"
+    - "artifacts/sensitivity/"
+    - "artifacts/drift/"
+    - "artifacts/experiments/exp_prop_02/"
+    - "artifacts/explainability/"
+  strict_non_causal_language: true
+  binary_alert_only: true
+  cost_simulation_assumption: "relative_assumed_units_only_no_currency"
+  cost_break_even_interval:
+    lower_bound_ratio: 4.609625668449198
+    upper_bound_ratio: 11.269308943089431
+  output_dir: "artifacts/business/advanced_insights"

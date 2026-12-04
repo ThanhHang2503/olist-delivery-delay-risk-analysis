@@ -1,0 +1,23 @@
+contract_version: '2.1'
+language: Vietnamese
+num_main_pages: 4
+num_dashboard_tabs: 7
+main_model_id: random_forest_a_after_tuning
+main_model_sha256: 8130bbb59c1e856ed11362e2e469301ddf7a312647f0f8adbc803c812e6cdf0c
+locked_threshold: 0.1547673640213468
+official_risk_policy: BINARY_ALERT_WITH_PROBABILITY_SCORE
+official_three_tier_risk_bands: false
+prohibit_calibration_or_threshold_override_in_ui: true
+pages:
+- Trang 1 — Tổng quan nghiên cứu
+- Trang 2 — So sánh mô hình
+- Trang 3 — Dashboard mô hình chính (7 tab)
+- Trang 4 — Dự báo đơn hàng
+page3_tabs:
+- Tab 1 — Model Performance
+- Tab 2 — Temporal Analysis
+- Tab 3 — Geographic Analysis
+- Tab 4 — Business Factor Analysis
+- Tab 5 — Error Analysis & Research Experiments
+- Tab 6 — Model Explainability
+- Tab 7 — Business Insights & Recommendations

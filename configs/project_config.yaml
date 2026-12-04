@@ -2,8 +2,8 @@ project:
   name: "olist-delivery-delay-risk-analysis"
   title_vi: "PHÂN TÍCH ẢNH HƯỞNG CỦA ĐỘ TRỄ GIAO HÀNG ĐẾN RỦI RO HOÀN TRẢ ĐƠN HÀNG TRONG THƯƠNG MẠI ĐIỆN TỬ"
   title_en: "Delivery Delay & Return Risk Analysis"
-  version: "2.0"
-  status: "TASK_09_APPROVED"
+  version: "2.1"
+  status: "TASK_10_COMPLETED_WAITING_APPROVAL"
   student:
     name: "Bùi Thị Thanh Hằng"
     student_id: "3123410100"

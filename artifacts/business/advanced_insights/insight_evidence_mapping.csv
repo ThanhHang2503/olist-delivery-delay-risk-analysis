@@ -1,0 +1,7 @@
+Insight_ID,Epistemic_Category,Primary_Artifact,Causal_Claim_Permitted,Target_Proxy_Caveat
+INS-10-01,Predictive_Model_Attribution (PRE_REGISTERED_DESCRIPTIVE),artifacts/explainability/global/global_shap_raw_importance.csv,False,review_score <= 2 proxy only; no actual return labels
+INS-10-02,Post_Hoc_Model_Diagnostic,artifacts/explainability/comparison/importance_rank_agreement.csv,False,review_score <= 2 proxy only; no actual return labels
+INS-10-03,Post_Hoc_Model_Diagnostic,artifacts/error_analysis/advanced/error_delay_relationship.csv; artifacts/explainability/local/local_error_group_comparison.csv,False,review_score <= 2 proxy only; no actual return labels
+INS-10-04,Statistical_Evidence (PRE_REGISTERED_CONFIRMATORY),artifacts/experiments/exp_prop_02/bootstrap_ci_summary.csv,False,review_score <= 2 proxy only; no actual return labels
+INS-10-05,Hypothetical_Cost_Simulation,artifacts/sensitivity/capacity_sensitivity.csv; artifacts/business/cost_analysis/business_cost_break_even.csv,False,review_score <= 2 proxy only; no actual return labels
+INS-10-06,What_If_Model_Sensitivity,artifacts/explainability/whatif/original_scenario_shap_comparison.csv,False,review_score <= 2 proxy only; no actual return labels

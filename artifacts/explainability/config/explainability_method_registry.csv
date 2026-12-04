@@ -1,0 +1,4 @@
+Method_ID,Method,Scope,Output_Space,Epistemic_Status,Notes
+M01_TREESHAP,TreeExplainer (tree_path_dependent),"Global (1,000 Val + 1,000 Test + 500 Train diag) & Local Cases",Native RF Class-1 Probability (leaf proportions; exact sum = P(y=1)),PRE_REGISTERED_DESCRIPTIVE (Val) / POST_HOC_EXPLORATORY (Test),No background sample required; zero surrogate approximation
+M02_PERMUTATION_AP,Raw-Feature & Grouped Permutation Importance (scoring=average_precision),"66 raw features (5 repeats, Effective Val) + 8 groups (5 repeats)",Delta AP = Baseline_AP - Permuted_AP,PRE_REGISTERED_DESCRIPTIVE (Val) / POST_HOC_EXPLORATORY (Test diag),Preserves negative values; permutes raw columns pre-preprocessor
+M03_RF_NATIVE,RandomForestClassifier.feature_importances_ (MDI),563 transformed -> aggregated to 66 raw & 8 groups,Normalized Mean Decrease Impurity (sum=1.0),POST_HOC_EXPLORATORY,Reference baseline only; biased toward high cardinality/continuous splits

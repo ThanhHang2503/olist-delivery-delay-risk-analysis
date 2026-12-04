@@ -1,0 +1,7 @@
+Feature_Or_Lever,Group,Actionability_Class,Intervention_Allowed
+is_multi_seller / n_items,Order Basket Complexity,Có thể giám sát ở T1,Kiểm tra & tách luồng theo dõi đơn đa seller; KHÔNG hủy đơn
+total_freight / freight_ratio,Price & Freight Features,Không thể can thiệp trực tiếp,Không tự ý giảm cước hay sửa giá dựa vào SHAP
+primary_seller_distance_km / route_pair,Geography & Route,Không thể can thiệp trực tiếp,Không thể đổi vị trí khách hàng; dùng để điều phối theo dõi tuyến dài
+estimated_delivery_window_days,Promised Delivery Window,Cần kiểm chứng bằng thí nghiệm can thiệp,Hiệu chuẩn lại SLA hứa giao cần đánh giá nghiệp vụ riêng
+Post-T1 processing & transit delays,Post-T1 Stage (Future Work),Chỉ khả dụng ở các giai đoạn sau T1,Cần hệ thống multi-stage monitoring ở tương lai
+Historical Seller/Route Features (Set B),Excluded from Main Model,Cần dữ liệu bổ sung,Không đưa vào Main Model T1 theo EXP-PROP-02 (DEC-046)

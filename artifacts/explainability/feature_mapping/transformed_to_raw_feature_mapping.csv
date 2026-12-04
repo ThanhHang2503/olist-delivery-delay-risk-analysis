@@ -1,0 +1,564 @@
+Transformed_Feature_Index,Transformed_Feature_Name,Raw_Feature_Name,Feature_Group_ID,Feature_Group,Transformer_Name,Transformation_Type,Category_Value,Input_Feature_Order
+0,num_scale__purchase_month,purchase_month,GRP_TIME_T0_T1,Time Features (T0 & T1),num_scale,Numeric_MedianImpute_Tree,NA,0
+1,num_scale__purchase_day_of_week,purchase_day_of_week,GRP_TIME_T0_T1,Time Features (T0 & T1),num_scale,Numeric_MedianImpute_Tree,NA,1
+2,num_scale__purchase_hour,purchase_hour,GRP_TIME_T0_T1,Time Features (T0 & T1),num_scale,Numeric_MedianImpute_Tree,NA,2
+3,num_scale__approved_hour,approved_hour,GRP_TIME_T0_T1,Time Features (T0 & T1),num_scale,Numeric_MedianImpute_Tree,NA,4
+4,num_scale__approved_day_of_week,approved_day_of_week,GRP_TIME_T0_T1,Time Features (T0 & T1),num_scale,Numeric_MedianImpute_Tree,NA,5
+5,num_scale__approval_time_hours,approval_time_hours,GRP_TIME_T0_T1,Time Features (T0 & T1),num_scale,Numeric_MedianImpute_Tree,NA,6
+6,num_scale__estimated_delivery_window_days,estimated_delivery_window_days,GRP_PROMISED_SLA,Promised Delivery Window,num_scale,Numeric_MedianImpute_Tree,NA,13
+7,num_scale__remaining_promised_delivery_time_at_t1_days,remaining_promised_delivery_time_at_t1_days,GRP_PROMISED_SLA,Promised Delivery Window,num_scale,Numeric_MedianImpute_Tree,NA,14
+8,num_scale__estimated_delivery_day_of_week,estimated_delivery_day_of_week,GRP_PROMISED_SLA,Promised Delivery Window,num_scale,Numeric_MedianImpute_Tree,NA,15
+9,num_scale__n_items,n_items,GRP_COMPLEXITY,Order Basket Complexity,num_scale,Numeric_MedianImpute_Tree,NA,16
+10,num_scale__n_distinct_products,n_distinct_products,GRP_COMPLEXITY,Order Basket Complexity,num_scale,Numeric_MedianImpute_Tree,NA,17
+11,num_scale__n_distinct_sellers,n_distinct_sellers,GRP_COMPLEXITY,Order Basket Complexity,num_scale,Numeric_MedianImpute_Tree,NA,18
+12,num_scale__n_distinct_categories,n_distinct_categories,GRP_COMPLEXITY,Order Basket Complexity,num_scale,Numeric_MedianImpute_Tree,NA,19
+13,num_scale__total_price,total_price,GRP_VALUE_FREIGHT,Price & Freight Features,num_scale,Numeric_MedianImpute_Tree,NA,22
+14,num_scale__total_freight,total_freight,GRP_VALUE_FREIGHT,Price & Freight Features,num_scale,Numeric_MedianImpute_Tree,NA,23
+15,num_scale__mean_item_price,mean_item_price,GRP_VALUE_FREIGHT,Price & Freight Features,num_scale,Numeric_MedianImpute_Tree,NA,24
+16,num_scale__min_item_price,min_item_price,GRP_VALUE_FREIGHT,Price & Freight Features,num_scale,Numeric_MedianImpute_Tree,NA,25
+17,num_scale__max_item_price,max_item_price,GRP_VALUE_FREIGHT,Price & Freight Features,num_scale,Numeric_MedianImpute_Tree,NA,26
+18,num_scale__primary_item_price,primary_item_price,GRP_VALUE_FREIGHT,Price & Freight Features,num_scale,Numeric_MedianImpute_Tree,NA,27
+19,num_scale__freight_ratio,freight_ratio,GRP_VALUE_FREIGHT,Price & Freight Features,num_scale,Numeric_MedianImpute_Tree,NA,28
+20,num_scale__freight_per_item,freight_per_item,GRP_VALUE_FREIGHT,Price & Freight Features,num_scale,Numeric_MedianImpute_Tree,NA,29
+21,num_scale__value_per_item,value_per_item,GRP_VALUE_FREIGHT,Price & Freight Features,num_scale,Numeric_MedianImpute_Tree,NA,30
+22,num_scale__total_payment_value,total_payment_value,GRP_PAYMENT_T1,Payment Features (T1),num_scale,Numeric_MedianImpute_Tree,NA,31
+23,num_scale__payment_count,payment_count,GRP_PAYMENT_T1,Payment Features (T1),num_scale,Numeric_MedianImpute_Tree,NA,32
+24,num_scale__n_distinct_payment_types,n_distinct_payment_types,GRP_PAYMENT_T1,Payment Features (T1),num_scale,Numeric_MedianImpute_Tree,NA,33
+25,num_scale__max_payment_installments,max_payment_installments,GRP_PAYMENT_T1,Payment Features (T1),num_scale,Numeric_MedianImpute_Tree,NA,34
+26,num_scale__total_product_weight_g,total_product_weight_g,GRP_PRODUCT_PHYS,Product Physical & Category,num_scale,Numeric_MedianImpute_Tree,NA,38
+27,num_scale__max_product_weight_g,max_product_weight_g,GRP_PRODUCT_PHYS,Product Physical & Category,num_scale,Numeric_MedianImpute_Tree,NA,39
+28,num_scale__total_product_volume_cm3,total_product_volume_cm3,GRP_PRODUCT_PHYS,Product Physical & Category,num_scale,Numeric_MedianImpute_Tree,NA,40
+29,num_scale__max_product_volume_cm3,max_product_volume_cm3,GRP_PRODUCT_PHYS,Product Physical & Category,num_scale,Numeric_MedianImpute_Tree,NA,41
+30,num_scale__weight_coverage_rate,weight_coverage_rate,GRP_PRODUCT_PHYS,Product Physical & Category,num_scale,Numeric_MedianImpute_Tree,NA,43
+31,num_scale__volume_coverage_rate,volume_coverage_rate,GRP_PRODUCT_PHYS,Product Physical & Category,num_scale,Numeric_MedianImpute_Tree,NA,44
+32,num_scale__primary_seller_distance_km,primary_seller_distance_km,GRP_GEO_ROUTE,Geography & Haversine Distance,num_scale,Numeric_MedianImpute_Tree,NA,53
+33,num_scale__min_seller_customer_distance_km,min_seller_customer_distance_km,GRP_GEO_ROUTE,Geography & Haversine Distance,num_scale,Numeric_MedianImpute_Tree,NA,54
+34,num_scale__max_seller_customer_distance_km,max_seller_customer_distance_km,GRP_GEO_ROUTE,Geography & Haversine Distance,num_scale,Numeric_MedianImpute_Tree,NA,55
+35,num_scale__mean_seller_customer_distance_km,mean_seller_customer_distance_km,GRP_GEO_ROUTE,Geography & Haversine Distance,num_scale,Numeric_MedianImpute_Tree,NA,56
+36,num_scale__freight_per_kg,freight_per_kg,GRP_INTERACTIONS,Domain Interactions,num_scale,Numeric_MedianImpute_Tree,NA,60
+37,num_scale__weight_per_item,weight_per_item,GRP_PRODUCT_PHYS,Product Physical & Category,num_scale,Numeric_MedianImpute_Tree,NA,61
+38,num_scale__volume_per_item,volume_per_item,GRP_PRODUCT_PHYS,Product Physical & Category,num_scale,Numeric_MedianImpute_Tree,NA,62
+39,num_scale__distance_x_weight_kg,distance_x_weight_kg,GRP_PRODUCT_PHYS,Product Physical & Category,num_scale,Numeric_MedianImpute_Tree,NA,63
+40,num_scale__distance_x_freight,distance_x_freight,GRP_GEO_ROUTE,Geography & Haversine Distance,num_scale,Numeric_MedianImpute_Tree,NA,64
+41,num_scale__promised_days_per_100km,promised_days_per_100km,GRP_INTERACTIONS,Domain Interactions,num_scale,Numeric_MedianImpute_Tree,NA,65
+42,num_pass__is_purchase_weekend,is_purchase_weekend,GRP_TIME_T0_T1,Time Features (T0 & T1),num_pass,Numeric_MedianImpute_Tree,NA,3
+43,num_pass__purchase_month_sin,purchase_month_sin,GRP_TIME_T0_T1,Time Features (T0 & T1),num_pass,Numeric_MedianImpute_Tree,NA,7
+44,num_pass__purchase_month_cos,purchase_month_cos,GRP_TIME_T0_T1,Time Features (T0 & T1),num_pass,Numeric_MedianImpute_Tree,NA,8
+45,num_pass__purchase_dow_sin,purchase_dow_sin,GRP_TIME_T0_T1,Time Features (T0 & T1),num_pass,Numeric_MedianImpute_Tree,NA,9
+46,num_pass__purchase_dow_cos,purchase_dow_cos,GRP_TIME_T0_T1,Time Features (T0 & T1),num_pass,Numeric_MedianImpute_Tree,NA,10
+47,num_pass__purchase_hour_sin,purchase_hour_sin,GRP_TIME_T0_T1,Time Features (T0 & T1),num_pass,Numeric_MedianImpute_Tree,NA,11
+48,num_pass__purchase_hour_cos,purchase_hour_cos,GRP_TIME_T0_T1,Time Features (T0 & T1),num_pass,Numeric_MedianImpute_Tree,NA,12
+49,num_pass__is_multi_seller,is_multi_seller,GRP_COMPLEXITY,Order Basket Complexity,num_pass,Numeric_MedianImpute_Tree,NA,20
+50,num_pass__is_multi_category,is_multi_category,GRP_COMPLEXITY,Order Basket Complexity,num_pass,Numeric_MedianImpute_Tree,NA,21
+51,num_pass__has_voucher,has_voucher,GRP_PAYMENT_T1,Payment Features (T1),num_pass,Numeric_MedianImpute_Tree,NA,35
+52,num_pass__is_multi_payment_type,is_multi_payment_type,GRP_PAYMENT_T1,Payment Features (T1),num_pass,Numeric_MedianImpute_Tree,NA,36
+53,num_pass__has_complete_weight,has_complete_weight,GRP_PRODUCT_PHYS,Product Physical & Category,num_pass,Numeric_MedianImpute_Tree,NA,45
+54,num_pass__has_complete_volume,has_complete_volume,GRP_PRODUCT_PHYS,Product Physical & Category,num_pass,Numeric_MedianImpute_Tree,NA,46
+55,num_pass__missing_weight_flag,missing_weight_flag,GRP_PRODUCT_PHYS,Product Physical & Category,num_pass,Numeric_MedianImpute_Tree,NA,47
+56,num_pass__missing_volume_flag,missing_volume_flag,GRP_PRODUCT_PHYS,Product Physical & Category,num_pass,Numeric_MedianImpute_Tree,NA,48
+57,num_pass__is_interstate_route,is_interstate_route,GRP_GEO_ROUTE,Geography & Haversine Distance,num_pass,Numeric_MedianImpute_Tree,NA,52
+58,num_pass__missing_distance_flag,missing_distance_flag,GRP_GEO_ROUTE,Geography & Haversine Distance,num_pass,Numeric_MedianImpute_Tree,NA,57
+59,num_pass__customer_has_valid_geo,customer_has_valid_geo,GRP_GEO_ROUTE,Geography & Haversine Distance,num_pass,Numeric_MedianImpute_Tree,NA,58
+60,num_pass__customer_geo_high_dispersion,customer_geo_high_dispersion,GRP_GEO_ROUTE,Geography & Haversine Distance,num_pass,Numeric_MedianImpute_Tree,NA,59
+61,cat__primary_payment_type_MISSING,primary_payment_type,GRP_PAYMENT_T1,Payment Features (T1),cat,OneHotEncoded_Category,MISSING,37
+62,cat__primary_payment_type_boleto,primary_payment_type,GRP_PAYMENT_T1,Payment Features (T1),cat,OneHotEncoded_Category,boleto,37
+63,cat__primary_payment_type_credit_card,primary_payment_type,GRP_PAYMENT_T1,Payment Features (T1),cat,OneHotEncoded_Category,credit_card,37
+64,cat__primary_payment_type_debit_card,primary_payment_type,GRP_PAYMENT_T1,Payment Features (T1),cat,OneHotEncoded_Category,debit_card,37
+65,cat__primary_payment_type_voucher,primary_payment_type,GRP_PAYMENT_T1,Payment Features (T1),cat,OneHotEncoded_Category,voucher,37
+66,cat__primary_category_english_agro_industry_and_commerce,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,agro_industry_and_commerce,42
+67,cat__primary_category_english_air_conditioning,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,air_conditioning,42
+68,cat__primary_category_english_art,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,art,42
+69,cat__primary_category_english_arts_and_craftmanship,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,arts_and_craftmanship,42
+70,cat__primary_category_english_audio,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,audio,42
+71,cat__primary_category_english_auto,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,auto,42
+72,cat__primary_category_english_baby,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,baby,42
+73,cat__primary_category_english_bed_bath_table,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,bed_bath_table,42
+74,cat__primary_category_english_books_general_interest,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,books_general_interest,42
+75,cat__primary_category_english_books_imported,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,books_imported,42
+76,cat__primary_category_english_books_technical,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,books_technical,42
+77,cat__primary_category_english_cds_dvds_musicals,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,cds_dvds_musicals,42
+78,cat__primary_category_english_christmas_supplies,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,christmas_supplies,42
+79,cat__primary_category_english_cine_photo,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,cine_photo,42
+80,cat__primary_category_english_computers,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,computers,42
+81,cat__primary_category_english_computers_accessories,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,computers_accessories,42
+82,cat__primary_category_english_consoles_games,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,consoles_games,42
+83,cat__primary_category_english_construction_tools_construction,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,construction_tools_construction,42
+84,cat__primary_category_english_construction_tools_lights,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,construction_tools_lights,42
+85,cat__primary_category_english_construction_tools_safety,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,construction_tools_safety,42
+86,cat__primary_category_english_cool_stuff,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,cool_stuff,42
+87,cat__primary_category_english_costruction_tools_garden,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,costruction_tools_garden,42
+88,cat__primary_category_english_costruction_tools_tools,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,costruction_tools_tools,42
+89,cat__primary_category_english_diapers_and_hygiene,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,diapers_and_hygiene,42
+90,cat__primary_category_english_drinks,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,drinks,42
+91,cat__primary_category_english_dvds_blu_ray,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,dvds_blu_ray,42
+92,cat__primary_category_english_electronics,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,electronics,42
+93,cat__primary_category_english_fashio_female_clothing,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,fashio_female_clothing,42
+94,cat__primary_category_english_fashion_bags_accessories,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,fashion_bags_accessories,42
+95,cat__primary_category_english_fashion_childrens_clothes,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,fashion_childrens_clothes,42
+96,cat__primary_category_english_fashion_male_clothing,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,fashion_male_clothing,42
+97,cat__primary_category_english_fashion_shoes,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,fashion_shoes,42
+98,cat__primary_category_english_fashion_sport,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,fashion_sport,42
+99,cat__primary_category_english_fashion_underwear_beach,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,fashion_underwear_beach,42
+100,cat__primary_category_english_fixed_telephony,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,fixed_telephony,42
+101,cat__primary_category_english_flowers,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,flowers,42
+102,cat__primary_category_english_food,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,food,42
+103,cat__primary_category_english_food_drink,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,food_drink,42
+104,cat__primary_category_english_furniture_bedroom,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,furniture_bedroom,42
+105,cat__primary_category_english_furniture_decor,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,furniture_decor,42
+106,cat__primary_category_english_furniture_living_room,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,furniture_living_room,42
+107,cat__primary_category_english_furniture_mattress_and_upholstery,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,furniture_mattress_and_upholstery,42
+108,cat__primary_category_english_garden_tools,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,garden_tools,42
+109,cat__primary_category_english_health_beauty,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,health_beauty,42
+110,cat__primary_category_english_home_appliances,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,home_appliances,42
+111,cat__primary_category_english_home_appliances_2,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,home_appliances_2,42
+112,cat__primary_category_english_home_comfort_2,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,home_comfort_2,42
+113,cat__primary_category_english_home_confort,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,home_confort,42
+114,cat__primary_category_english_home_construction,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,home_construction,42
+115,cat__primary_category_english_housewares,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,housewares,42
+116,cat__primary_category_english_industry_commerce_and_business,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,industry_commerce_and_business,42
+117,cat__primary_category_english_kitchen_dining_laundry_garden_furniture,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,kitchen_dining_laundry_garden_furniture,42
+118,cat__primary_category_english_la_cuisine,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,la_cuisine,42
+119,cat__primary_category_english_luggage_accessories,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,luggage_accessories,42
+120,cat__primary_category_english_market_place,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,market_place,42
+121,cat__primary_category_english_music,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,music,42
+122,cat__primary_category_english_musical_instruments,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,musical_instruments,42
+123,cat__primary_category_english_office_furniture,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,office_furniture,42
+124,cat__primary_category_english_party_supplies,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,party_supplies,42
+125,cat__primary_category_english_pc_gamer,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,pc_gamer,42
+126,cat__primary_category_english_perfumery,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,perfumery,42
+127,cat__primary_category_english_pet_shop,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,pet_shop,42
+128,cat__primary_category_english_security_and_services,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,security_and_services,42
+129,cat__primary_category_english_signaling_and_security,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,signaling_and_security,42
+130,cat__primary_category_english_small_appliances,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,small_appliances,42
+131,cat__primary_category_english_small_appliances_home_oven_and_coffee,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,small_appliances_home_oven_and_coffee,42
+132,cat__primary_category_english_sports_leisure,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,sports_leisure,42
+133,cat__primary_category_english_stationery,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,stationery,42
+134,cat__primary_category_english_tablets_printing_image,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,tablets_printing_image,42
+135,cat__primary_category_english_telephony,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,telephony,42
+136,cat__primary_category_english_toys,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,toys,42
+137,cat__primary_category_english_unknown,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,unknown,42
+138,cat__primary_category_english_watches_gifts,primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,cat,OneHotEncoded_Category,watches_gifts,42
+139,cat__customer_state_clean_AC,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,AC,49
+140,cat__customer_state_clean_AL,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,AL,49
+141,cat__customer_state_clean_AM,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,AM,49
+142,cat__customer_state_clean_AP,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,AP,49
+143,cat__customer_state_clean_BA,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA,49
+144,cat__customer_state_clean_CE,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE,49
+145,cat__customer_state_clean_DF,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF,49
+146,cat__customer_state_clean_ES,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES,49
+147,cat__customer_state_clean_GO,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO,49
+148,cat__customer_state_clean_MA,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA,49
+149,cat__customer_state_clean_MG,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG,49
+150,cat__customer_state_clean_MS,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MS,49
+151,cat__customer_state_clean_MT,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT,49
+152,cat__customer_state_clean_PA,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PA,49
+153,cat__customer_state_clean_PB,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PB,49
+154,cat__customer_state_clean_PE,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE,49
+155,cat__customer_state_clean_PI,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PI,49
+156,cat__customer_state_clean_PR,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR,49
+157,cat__customer_state_clean_RJ,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ,49
+158,cat__customer_state_clean_RN,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RN,49
+159,cat__customer_state_clean_RO,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RO,49
+160,cat__customer_state_clean_RR,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RR,49
+161,cat__customer_state_clean_RS,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS,49
+162,cat__customer_state_clean_SC,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC,49
+163,cat__customer_state_clean_SE,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SE,49
+164,cat__customer_state_clean_SP,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP,49
+165,cat__customer_state_clean_TO,customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,TO,49
+166,cat__primary_seller_state_AM,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,AM,50
+167,cat__primary_seller_state_BA,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA,50
+168,cat__primary_seller_state_CE,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE,50
+169,cat__primary_seller_state_DF,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF,50
+170,cat__primary_seller_state_ES,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES,50
+171,cat__primary_seller_state_GO,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO,50
+172,cat__primary_seller_state_MA,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA,50
+173,cat__primary_seller_state_MG,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG,50
+174,cat__primary_seller_state_MS,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MS,50
+175,cat__primary_seller_state_MT,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT,50
+176,cat__primary_seller_state_PA,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PA,50
+177,cat__primary_seller_state_PB,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PB,50
+178,cat__primary_seller_state_PE,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE,50
+179,cat__primary_seller_state_PI,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PI,50
+180,cat__primary_seller_state_PR,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR,50
+181,cat__primary_seller_state_RJ,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ,50
+182,cat__primary_seller_state_RN,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RN,50
+183,cat__primary_seller_state_RO,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RO,50
+184,cat__primary_seller_state_RS,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS,50
+185,cat__primary_seller_state_SC,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC,50
+186,cat__primary_seller_state_SE,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SE,50
+187,cat__primary_seller_state_SP,primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP,50
+188,cat__route_pair_AM -> AL,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,AM -> AL,51
+189,cat__route_pair_AM -> MA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,AM -> MA,51
+190,cat__route_pair_AM -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,AM -> MG,51
+191,cat__route_pair_BA -> AC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> AC,51
+192,cat__route_pair_BA -> AL,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> AL,51
+193,cat__route_pair_BA -> AM,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> AM,51
+194,cat__route_pair_BA -> AP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> AP,51
+195,cat__route_pair_BA -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> BA,51
+196,cat__route_pair_BA -> CE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> CE,51
+197,cat__route_pair_BA -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> DF,51
+198,cat__route_pair_BA -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> ES,51
+199,cat__route_pair_BA -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> GO,51
+200,cat__route_pair_BA -> MA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> MA,51
+201,cat__route_pair_BA -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> MG,51
+202,cat__route_pair_BA -> MS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> MS,51
+203,cat__route_pair_BA -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> MT,51
+204,cat__route_pair_BA -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> PA,51
+205,cat__route_pair_BA -> PB,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> PB,51
+206,cat__route_pair_BA -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> PE,51
+207,cat__route_pair_BA -> PI,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> PI,51
+208,cat__route_pair_BA -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> PR,51
+209,cat__route_pair_BA -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> RJ,51
+210,cat__route_pair_BA -> RN,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> RN,51
+211,cat__route_pair_BA -> RO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> RO,51
+212,cat__route_pair_BA -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> RS,51
+213,cat__route_pair_BA -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> SC,51
+214,cat__route_pair_BA -> SE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> SE,51
+215,cat__route_pair_BA -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> SP,51
+216,cat__route_pair_BA -> TO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,BA -> TO,51
+217,cat__route_pair_CE -> AM,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> AM,51
+218,cat__route_pair_CE -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> BA,51
+219,cat__route_pair_CE -> CE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> CE,51
+220,cat__route_pair_CE -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> ES,51
+221,cat__route_pair_CE -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> MG,51
+222,cat__route_pair_CE -> MS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> MS,51
+223,cat__route_pair_CE -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> MT,51
+224,cat__route_pair_CE -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> PA,51
+225,cat__route_pair_CE -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> PE,51
+226,cat__route_pair_CE -> PI,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> PI,51
+227,cat__route_pair_CE -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> PR,51
+228,cat__route_pair_CE -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> RJ,51
+229,cat__route_pair_CE -> RO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> RO,51
+230,cat__route_pair_CE -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> SC,51
+231,cat__route_pair_CE -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,CE -> SP,51
+232,cat__route_pair_DF -> AC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> AC,51
+233,cat__route_pair_DF -> AL,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> AL,51
+234,cat__route_pair_DF -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> BA,51
+235,cat__route_pair_DF -> CE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> CE,51
+236,cat__route_pair_DF -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> DF,51
+237,cat__route_pair_DF -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> ES,51
+238,cat__route_pair_DF -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> GO,51
+239,cat__route_pair_DF -> MA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> MA,51
+240,cat__route_pair_DF -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> MG,51
+241,cat__route_pair_DF -> MS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> MS,51
+242,cat__route_pair_DF -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> MT,51
+243,cat__route_pair_DF -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> PA,51
+244,cat__route_pair_DF -> PB,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> PB,51
+245,cat__route_pair_DF -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> PE,51
+246,cat__route_pair_DF -> PI,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> PI,51
+247,cat__route_pair_DF -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> PR,51
+248,cat__route_pair_DF -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> RJ,51
+249,cat__route_pair_DF -> RN,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> RN,51
+250,cat__route_pair_DF -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> RS,51
+251,cat__route_pair_DF -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> SC,51
+252,cat__route_pair_DF -> SE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> SE,51
+253,cat__route_pair_DF -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> SP,51
+254,cat__route_pair_DF -> TO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,DF -> TO,51
+255,cat__route_pair_ES -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> BA,51
+256,cat__route_pair_ES -> CE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> CE,51
+257,cat__route_pair_ES -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> DF,51
+258,cat__route_pair_ES -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> ES,51
+259,cat__route_pair_ES -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> GO,51
+260,cat__route_pair_ES -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> MG,51
+261,cat__route_pair_ES -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> MT,51
+262,cat__route_pair_ES -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> PA,51
+263,cat__route_pair_ES -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> PE,51
+264,cat__route_pair_ES -> PI,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> PI,51
+265,cat__route_pair_ES -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> PR,51
+266,cat__route_pair_ES -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> RJ,51
+267,cat__route_pair_ES -> RN,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> RN,51
+268,cat__route_pair_ES -> RO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> RO,51
+269,cat__route_pair_ES -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> RS,51
+270,cat__route_pair_ES -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> SC,51
+271,cat__route_pair_ES -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> SP,51
+272,cat__route_pair_ES -> TO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,ES -> TO,51
+273,cat__route_pair_GO -> AL,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> AL,51
+274,cat__route_pair_GO -> AM,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> AM,51
+275,cat__route_pair_GO -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> BA,51
+276,cat__route_pair_GO -> CE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> CE,51
+277,cat__route_pair_GO -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> DF,51
+278,cat__route_pair_GO -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> ES,51
+279,cat__route_pair_GO -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> GO,51
+280,cat__route_pair_GO -> MA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> MA,51
+281,cat__route_pair_GO -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> MG,51
+282,cat__route_pair_GO -> MS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> MS,51
+283,cat__route_pair_GO -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> MT,51
+284,cat__route_pair_GO -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> PA,51
+285,cat__route_pair_GO -> PB,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> PB,51
+286,cat__route_pair_GO -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> PE,51
+287,cat__route_pair_GO -> PI,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> PI,51
+288,cat__route_pair_GO -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> PR,51
+289,cat__route_pair_GO -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> RJ,51
+290,cat__route_pair_GO -> RN,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> RN,51
+291,cat__route_pair_GO -> RO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> RO,51
+292,cat__route_pair_GO -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> RS,51
+293,cat__route_pair_GO -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> SC,51
+294,cat__route_pair_GO -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> SP,51
+295,cat__route_pair_GO -> TO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,GO -> TO,51
+296,cat__route_pair_MA -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> BA,51
+297,cat__route_pair_MA -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> DF,51
+298,cat__route_pair_MA -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> ES,51
+299,cat__route_pair_MA -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> GO,51
+300,cat__route_pair_MA -> MA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> MA,51
+301,cat__route_pair_MA -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> MG,51
+302,cat__route_pair_MA -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> MT,51
+303,cat__route_pair_MA -> PB,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> PB,51
+304,cat__route_pair_MA -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> PE,51
+305,cat__route_pair_MA -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> PR,51
+306,cat__route_pair_MA -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> RJ,51
+307,cat__route_pair_MA -> RN,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> RN,51
+308,cat__route_pair_MA -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> RS,51
+309,cat__route_pair_MA -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> SC,51
+310,cat__route_pair_MA -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MA -> SP,51
+311,cat__route_pair_MG -> AC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> AC,51
+312,cat__route_pair_MG -> AL,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> AL,51
+313,cat__route_pair_MG -> AM,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> AM,51
+314,cat__route_pair_MG -> AP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> AP,51
+315,cat__route_pair_MG -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> BA,51
+316,cat__route_pair_MG -> CE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> CE,51
+317,cat__route_pair_MG -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> DF,51
+318,cat__route_pair_MG -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> ES,51
+319,cat__route_pair_MG -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> GO,51
+320,cat__route_pair_MG -> MA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> MA,51
+321,cat__route_pair_MG -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> MG,51
+322,cat__route_pair_MG -> MS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> MS,51
+323,cat__route_pair_MG -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> MT,51
+324,cat__route_pair_MG -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> PA,51
+325,cat__route_pair_MG -> PB,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> PB,51
+326,cat__route_pair_MG -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> PE,51
+327,cat__route_pair_MG -> PI,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> PI,51
+328,cat__route_pair_MG -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> PR,51
+329,cat__route_pair_MG -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> RJ,51
+330,cat__route_pair_MG -> RN,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> RN,51
+331,cat__route_pair_MG -> RO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> RO,51
+332,cat__route_pair_MG -> RR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> RR,51
+333,cat__route_pair_MG -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> RS,51
+334,cat__route_pair_MG -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> SC,51
+335,cat__route_pair_MG -> SE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> SE,51
+336,cat__route_pair_MG -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> SP,51
+337,cat__route_pair_MG -> TO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MG -> TO,51
+338,cat__route_pair_MS -> AC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MS -> AC,51
+339,cat__route_pair_MS -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MS -> BA,51
+340,cat__route_pair_MS -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MS -> DF,51
+341,cat__route_pair_MS -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MS -> GO,51
+342,cat__route_pair_MS -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MS -> MG,51
+343,cat__route_pair_MS -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MS -> MT,51
+344,cat__route_pair_MS -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MS -> PR,51
+345,cat__route_pair_MS -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MS -> RJ,51
+346,cat__route_pair_MS -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MS -> RS,51
+347,cat__route_pair_MS -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MS -> SC,51
+348,cat__route_pair_MS -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MS -> SP,51
+349,cat__route_pair_MT -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> BA,51
+350,cat__route_pair_MT -> CE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> CE,51
+351,cat__route_pair_MT -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> DF,51
+352,cat__route_pair_MT -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> ES,51
+353,cat__route_pair_MT -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> GO,51
+354,cat__route_pair_MT -> MA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> MA,51
+355,cat__route_pair_MT -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> MG,51
+356,cat__route_pair_MT -> MS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> MS,51
+357,cat__route_pair_MT -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> MT,51
+358,cat__route_pair_MT -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> PA,51
+359,cat__route_pair_MT -> PB,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> PB,51
+360,cat__route_pair_MT -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> PE,51
+361,cat__route_pair_MT -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> PR,51
+362,cat__route_pair_MT -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> RJ,51
+363,cat__route_pair_MT -> RN,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> RN,51
+364,cat__route_pair_MT -> RO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> RO,51
+365,cat__route_pair_MT -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> RS,51
+366,cat__route_pair_MT -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> SC,51
+367,cat__route_pair_MT -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,MT -> SP,51
+368,cat__route_pair_PA -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PA -> MG,51
+369,cat__route_pair_PA -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PA -> PR,51
+370,cat__route_pair_PA -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PA -> SP,51
+371,cat__route_pair_PB -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PB -> BA,51
+372,cat__route_pair_PB -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PB -> DF,51
+373,cat__route_pair_PB -> MA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PB -> MA,51
+374,cat__route_pair_PB -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PB -> MG,51
+375,cat__route_pair_PB -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PB -> MT,51
+376,cat__route_pair_PB -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PB -> PA,51
+377,cat__route_pair_PB -> PB,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PB -> PB,51
+378,cat__route_pair_PB -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PB -> PE,51
+379,cat__route_pair_PB -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PB -> RJ,51
+380,cat__route_pair_PB -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PB -> SP,51
+381,cat__route_pair_PE -> AL,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> AL,51
+382,cat__route_pair_PE -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> BA,51
+383,cat__route_pair_PE -> CE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> CE,51
+384,cat__route_pair_PE -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> DF,51
+385,cat__route_pair_PE -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> ES,51
+386,cat__route_pair_PE -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> GO,51
+387,cat__route_pair_PE -> MA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> MA,51
+388,cat__route_pair_PE -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> MG,51
+389,cat__route_pair_PE -> MS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> MS,51
+390,cat__route_pair_PE -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> PA,51
+391,cat__route_pair_PE -> PB,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> PB,51
+392,cat__route_pair_PE -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> PE,51
+393,cat__route_pair_PE -> PI,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> PI,51
+394,cat__route_pair_PE -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> PR,51
+395,cat__route_pair_PE -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> RJ,51
+396,cat__route_pair_PE -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> RS,51
+397,cat__route_pair_PE -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> SC,51
+398,cat__route_pair_PE -> SE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> SE,51
+399,cat__route_pair_PE -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> SP,51
+400,cat__route_pair_PE -> TO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PE -> TO,51
+401,cat__route_pair_PI -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PI -> MG,51
+402,cat__route_pair_PI -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PI -> PE,51
+403,cat__route_pair_PI -> PI,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PI -> PI,51
+404,cat__route_pair_PI -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PI -> PR,51
+405,cat__route_pair_PI -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PI -> SC,51
+406,cat__route_pair_PI -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PI -> SP,51
+407,cat__route_pair_PR -> AC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> AC,51
+408,cat__route_pair_PR -> AL,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> AL,51
+409,cat__route_pair_PR -> AM,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> AM,51
+410,cat__route_pair_PR -> AP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> AP,51
+411,cat__route_pair_PR -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> BA,51
+412,cat__route_pair_PR -> CE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> CE,51
+413,cat__route_pair_PR -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> DF,51
+414,cat__route_pair_PR -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> ES,51
+415,cat__route_pair_PR -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> GO,51
+416,cat__route_pair_PR -> MA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> MA,51
+417,cat__route_pair_PR -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> MG,51
+418,cat__route_pair_PR -> MS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> MS,51
+419,cat__route_pair_PR -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> MT,51
+420,cat__route_pair_PR -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> PA,51
+421,cat__route_pair_PR -> PB,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> PB,51
+422,cat__route_pair_PR -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> PE,51
+423,cat__route_pair_PR -> PI,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> PI,51
+424,cat__route_pair_PR -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> PR,51
+425,cat__route_pair_PR -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> RJ,51
+426,cat__route_pair_PR -> RN,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> RN,51
+427,cat__route_pair_PR -> RO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> RO,51
+428,cat__route_pair_PR -> RR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> RR,51
+429,cat__route_pair_PR -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> RS,51
+430,cat__route_pair_PR -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> SC,51
+431,cat__route_pair_PR -> SE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> SE,51
+432,cat__route_pair_PR -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> SP,51
+433,cat__route_pair_PR -> TO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,PR -> TO,51
+434,cat__route_pair_RJ -> AC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> AC,51
+435,cat__route_pair_RJ -> AL,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> AL,51
+436,cat__route_pair_RJ -> AM,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> AM,51
+437,cat__route_pair_RJ -> AP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> AP,51
+438,cat__route_pair_RJ -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> BA,51
+439,cat__route_pair_RJ -> CE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> CE,51
+440,cat__route_pair_RJ -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> DF,51
+441,cat__route_pair_RJ -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> ES,51
+442,cat__route_pair_RJ -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> GO,51
+443,cat__route_pair_RJ -> MA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> MA,51
+444,cat__route_pair_RJ -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> MG,51
+445,cat__route_pair_RJ -> MS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> MS,51
+446,cat__route_pair_RJ -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> MT,51
+447,cat__route_pair_RJ -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> PA,51
+448,cat__route_pair_RJ -> PB,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> PB,51
+449,cat__route_pair_RJ -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> PE,51
+450,cat__route_pair_RJ -> PI,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> PI,51
+451,cat__route_pair_RJ -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> PR,51
+452,cat__route_pair_RJ -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> RJ,51
+453,cat__route_pair_RJ -> RN,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> RN,51
+454,cat__route_pair_RJ -> RO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> RO,51
+455,cat__route_pair_RJ -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> RS,51
+456,cat__route_pair_RJ -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> SC,51
+457,cat__route_pair_RJ -> SE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> SE,51
+458,cat__route_pair_RJ -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> SP,51
+459,cat__route_pair_RJ -> TO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RJ -> TO,51
+460,cat__route_pair_RN -> AL,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RN -> AL,51
+461,cat__route_pair_RN -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RN -> BA,51
+462,cat__route_pair_RN -> CE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RN -> CE,51
+463,cat__route_pair_RN -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RN -> PA,51
+464,cat__route_pair_RN -> PB,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RN -> PB,51
+465,cat__route_pair_RN -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RN -> PR,51
+466,cat__route_pair_RN -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RN -> RJ,51
+467,cat__route_pair_RN -> RN,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RN -> RN,51
+468,cat__route_pair_RN -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RN -> RS,51
+469,cat__route_pair_RN -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RN -> SC,51
+470,cat__route_pair_RN -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RN -> SP,51
+471,cat__route_pair_RO -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RO -> BA,51
+472,cat__route_pair_RO -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RO -> ES,51
+473,cat__route_pair_RO -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RO -> PR,51
+474,cat__route_pair_RO -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RO -> RJ,51
+475,cat__route_pair_RO -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RO -> RS,51
+476,cat__route_pair_RO -> SE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RO -> SE,51
+477,cat__route_pair_RO -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RO -> SP,51
+478,cat__route_pair_RS -> AC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> AC,51
+479,cat__route_pair_RS -> AL,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> AL,51
+480,cat__route_pair_RS -> AM,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> AM,51
+481,cat__route_pair_RS -> AP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> AP,51
+482,cat__route_pair_RS -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> BA,51
+483,cat__route_pair_RS -> CE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> CE,51
+484,cat__route_pair_RS -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> DF,51
+485,cat__route_pair_RS -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> ES,51
+486,cat__route_pair_RS -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> GO,51
+487,cat__route_pair_RS -> MA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> MA,51
+488,cat__route_pair_RS -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> MG,51
+489,cat__route_pair_RS -> MS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> MS,51
+490,cat__route_pair_RS -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> MT,51
+491,cat__route_pair_RS -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> PA,51
+492,cat__route_pair_RS -> PB,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> PB,51
+493,cat__route_pair_RS -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> PE,51
+494,cat__route_pair_RS -> PI,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> PI,51
+495,cat__route_pair_RS -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> PR,51
+496,cat__route_pair_RS -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> RJ,51
+497,cat__route_pair_RS -> RN,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> RN,51
+498,cat__route_pair_RS -> RO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> RO,51
+499,cat__route_pair_RS -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> RS,51
+500,cat__route_pair_RS -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> SC,51
+501,cat__route_pair_RS -> SE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> SE,51
+502,cat__route_pair_RS -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> SP,51
+503,cat__route_pair_RS -> TO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,RS -> TO,51
+504,cat__route_pair_SC -> AC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> AC,51
+505,cat__route_pair_SC -> AL,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> AL,51
+506,cat__route_pair_SC -> AM,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> AM,51
+507,cat__route_pair_SC -> AP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> AP,51
+508,cat__route_pair_SC -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> BA,51
+509,cat__route_pair_SC -> CE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> CE,51
+510,cat__route_pair_SC -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> DF,51
+511,cat__route_pair_SC -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> ES,51
+512,cat__route_pair_SC -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> GO,51
+513,cat__route_pair_SC -> MA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> MA,51
+514,cat__route_pair_SC -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> MG,51
+515,cat__route_pair_SC -> MS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> MS,51
+516,cat__route_pair_SC -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> MT,51
+517,cat__route_pair_SC -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> PA,51
+518,cat__route_pair_SC -> PB,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> PB,51
+519,cat__route_pair_SC -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> PE,51
+520,cat__route_pair_SC -> PI,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> PI,51
+521,cat__route_pair_SC -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> PR,51
+522,cat__route_pair_SC -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> RJ,51
+523,cat__route_pair_SC -> RN,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> RN,51
+524,cat__route_pair_SC -> RO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> RO,51
+525,cat__route_pair_SC -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> RS,51
+526,cat__route_pair_SC -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> SC,51
+527,cat__route_pair_SC -> SE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> SE,51
+528,cat__route_pair_SC -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> SP,51
+529,cat__route_pair_SC -> TO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SC -> TO,51
+530,cat__route_pair_SE -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SE -> GO,51
+531,cat__route_pair_SE -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SE -> PA,51
+532,cat__route_pair_SE -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SE -> PE,51
+533,cat__route_pair_SE -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SE -> PR,51
+534,cat__route_pair_SE -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SE -> RJ,51
+535,cat__route_pair_SE -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SE -> SP,51
+536,cat__route_pair_SP -> AC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> AC,51
+537,cat__route_pair_SP -> AL,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> AL,51
+538,cat__route_pair_SP -> AM,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> AM,51
+539,cat__route_pair_SP -> AP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> AP,51
+540,cat__route_pair_SP -> BA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> BA,51
+541,cat__route_pair_SP -> CE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> CE,51
+542,cat__route_pair_SP -> DF,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> DF,51
+543,cat__route_pair_SP -> ES,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> ES,51
+544,cat__route_pair_SP -> GO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> GO,51
+545,cat__route_pair_SP -> MA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> MA,51
+546,cat__route_pair_SP -> MG,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> MG,51
+547,cat__route_pair_SP -> MS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> MS,51
+548,cat__route_pair_SP -> MT,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> MT,51
+549,cat__route_pair_SP -> PA,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> PA,51
+550,cat__route_pair_SP -> PB,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> PB,51
+551,cat__route_pair_SP -> PE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> PE,51
+552,cat__route_pair_SP -> PI,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> PI,51
+553,cat__route_pair_SP -> PR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> PR,51
+554,cat__route_pair_SP -> RJ,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> RJ,51
+555,cat__route_pair_SP -> RN,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> RN,51
+556,cat__route_pair_SP -> RO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> RO,51
+557,cat__route_pair_SP -> RR,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> RR,51
+558,cat__route_pair_SP -> RS,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> RS,51
+559,cat__route_pair_SP -> SC,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> SC,51
+560,cat__route_pair_SP -> SE,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> SE,51
+561,cat__route_pair_SP -> SP,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> SP,51
+562,cat__route_pair_SP -> TO,route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,cat,OneHotEncoded_Category,SP -> TO,51

@@ -37,15 +37,15 @@ Dự án nhằm phân tích ảnh hưởng của độ trễ giao hàng cùng c�
 
 ```text
 olist-delivery-delay-risk-analysis/
-├── data/               # raw_data/ (9 CSV gốc), interim/ (Pending), processed/ (Pending), metadata/
-├── src/                # utils/ (TASK 00), data_ingestion/ (TASK 01), các module sau (Pending)
+├── data/               # raw_data/ (9 CSV gốc - loại trừ Git), interim/, processed/ (loại trừ Git), metadata/
+├── src/                # utils/, data_ingestion/, preprocessing/, business_analysis/, eda/, feature_engineering/, training/, evaluation/, analysis/, experiments/, explainability/, business/, inference/
 ├── app/                # Ứng dụng Streamlit 4 trang (Pending - TASK 11)
-├── models/             # baseline/, trained/, main_model/ (Pending)
-├── artifacts/          # tables/data_audit/, figures/data_audit/ (TASK 01); metrics/tuning/... (Pending)
-├── configs/            # Cấu hình YAML trung tâm (project, experiment, model)
-├── notebooks/          # Notebook khám phá dữ liệu (Pending)
-├── tests/              # Bộ kiểm thử pytest (TASK 00 + TASK 01)
-├── doc/                # requirements/ (V1.1, V1.2), task_reports/, references/, logs/
+├── models/             # baseline/, trained/, main_model/, experiments/ (file .joblib loại trừ khỏi Git)
+├── artifacts/          # tables/, figures/, metrics/, predictions/, tuning/, preprocessing/, error_analysis/, sensitivity/, drift/, business/, whatif/, explainability/, dashboard_handoff/
+├── configs/            # Cấu hình YAML trung tâm (V2.1)
+├── notebooks/          # Notebook khám phá dữ liệu (nếu cần)
+├── tests/              # Bộ kiểm thử pytest (TASK 00–10)
+├── doc/                # requirements/ (V1.1..V2.1), task_reports/ (TASK_00..10), references/, logs/, experiments/
 ├── submission/         # Đóng gói sản phẩm nộp bài (Pending - TASK 14)
 ├── .venv/              # Môi trường ảo Python riêng cho dự án
 ├── .gitignore
@@ -67,6 +67,12 @@ python -m venv .venv
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
+
+### 5.3 Tài nguyên & artifacts loại trừ khỏi GitHub (Git Baseline `20bbe40`)
+Để giữ repository Public gọn nhẹ, tuân thủ giấy phép dữ liệu Olist (`CC BY-NC-SA 4.0`) và tránh vượt giới hạn tệp lớn trên GitHub, các nhóm tệp sau bị loại trừ qua `.gitignore` (nhưng được lưu đầy đủ trên máy local và có thể tái tạo bằng CLI):
+- **Môi trường & cache:** `.venv/`, `__pycache__/`, `.pytest_cache/` (tái tạo bằng `python -m venv .venv` và `pip install -r requirements.txt`).
+- **Dữ liệu thô & trung gian/model-ready:** `data/raw_data/*.csv`, `data/interim/*.parquet|*.csv`, `data/processed/*.parquet`, `data/processed/splits/*.parquet` (tái tải và tái tạo từ Kaggle qua `src.data_ingestion.run_audit` -> `src.preprocessing.run_integration` -> `src.feature_engineering.run_feature_engineering` -> `src.training.run_experimental_setup`).
+- **Mô hình nhị phân & preprocessor lớn:** `models/**/*.joblib`, `artifacts/preprocessing/*.joblib`, cùng các bảng dự đoán/CV cache `.parquet` có dung lượng lớn (tái tạo qua `run_baseline`, `run_model_training`, `run_final_evaluation`, trong đó Main Model gói 14 tệp tại `models/main_model/main_model.joblib` có SHA-256 bất biến `8130bbb59c1e856ed11362e2e469301ddf7a312647f0f8adbc803c812e6cdf0c` và `threshold = 0.1547673640213468`).
 
 ### Chạy kiểm tra nền tảng (TASK 00)
 ```powershell
@@ -133,6 +139,12 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m src.evaluation.run_advanced_analysis --stage all --resume
 ```
 
+### Chạy Giải thích Mô hình SHAP, Permutation Importance & Business Insights (TASK 10)
+```powershell
+.\.venv\Scripts\python.exe -m src.evaluation.run_explainability --stage all --resume
+```
+> **Lưu ý chính sách đầu ra chính thức (`DEC-047`):** Backend `PredictionService` & `ExplanationService` xuất `probability_score`, `threshold` (`0.1547673640213468`) và `alert` nhị phân (`int(score >= threshold)`), không sử dụng cột `risk_band` 3 tầng trong sản phẩm chính thức.
+
 ### Chạy toàn bộ bộ kiểm thử pytest
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -v tests
@@ -152,9 +164,9 @@ python -m venv .venv
 - `TASK 07`: Hoàn thiện Preflight Gate (`W36–W42` Case A), Fold 3 CPU/RAM Benchmark (`Peak RSS 733.75 MB`), khóa `176` ứng viên (`16/24/24/24 × A/B`), huấn luyện `8` cặp `before-tuning` (`1,132s`), thực thi **`880/880` CV tuning fits** hỗ trợ atomic resume (`0` lỗi), huấn luyện `8` cấu hình tốt nhất theo Option A (`62,654`), đánh giá `Effective Validation` (`11,560` đơn; Top Provisional `Val AP`: `Random Forest A = 0.216009`, `Random Forest B = 0.207890`, `LightGBM A = 0.207837`, `LightGBM B = 0.203308`, `LogReg A = 0.200259`), `16/16` reload parity & smoke tests, `9` cụm biểu đồ `300 DPI`, đề xuất `EXP_02_PRE_TEST_LOCK_PROPOSAL.md`, tái lập tập con `12/12`, và `pytest 83/83 passed` (`PASS — APPROVED`).
 - `TASK 08`: Hoàn thiện chuyển tiếp `W43–W49` (gồm bổ sung `fig05_groupC_confusion_matrices_setA.png`), lựa chọn và khóa bất biến **Main Model** (`random_forest_a_after_tuning`, `66` Base Features, Option A, `threshold=0.1547673640213468`, gói 14 tệp tại `models/main_model/`), huấn luyện/khóa Controlled Ablation `A/B1/B2/B3` trước Test (`controlled_ablation_lock.json`), niêm phong `PRE_TEST_LOCK_MANIFEST.sha256`, mở Test 2 pha có kiểm soát (`14,171` đơn), đánh giá `17` trạng thái + `B1/B2` (`Main Model Test AP = 0.171554` #1/17 vs Dummy `0.095830`; `ROC-AUC = 0.585716`; `Brier = 0.085264`; `Opt F1+ = 0.216435`), kiểm chứng toán học (`max_diff = 5.55e-17`), `PSI = 0.0203`, `12` biểu đồ `300 DPI`, kiểm thử `PredictionService` (`max_diff = 1.39e-17`), tái lập không refit `6/6` và `26` báo cáo TASK 08 (`PASS — APPROVED`).
 - `TASK 09`: Hoàn thành `W50–W57` Preflight & Frozen Integrity (`replay max_diff = 1.11e-16`), Error & Segment Analysis (`TP=374, FP=1,724, FN=984, TN=11,089`; `120` lát cắt; Holm-Bonferroni), Threshold & Top-K Capacity (`1–30%`), Business Cost & Break-even (`4.6096 < Cost_FN/Cost_FP < 11.2693`), Temporal/Feature/Score/Calibration Drift (`Val→Test Score PSI = 0.0203`, giải trình dip `2018-07 AP = 0.1461`), **`EXP-PROP-02`** Controlled Ablation `A/B1/B2/B3` + `2,000`-rep Paired Day-Cluster Bootstrap (`B3 - A = -0.012163`, `95% CI [-0.018716, -0.005795]`, `H1` không được ủng hộ; giữ nguyên Main Model), Cold-start/Thin-history, Snapshot Sensitivity, Rolling vs Frozen History, What-if `T1` (`8` cases), `8` biểu đồ `300 DPI`, tái lập Bootstrap `seed=42` và `26` báo cáo TASK 09 (`PASS — APPROVED`).
+- `TASK 10`: Hoàn tất commit & push Git Baseline `TASK 00–09` (`20bbe40`), hoàn thành `W58–W64` (niêm phong 26 báo cáo TASK 09, Holm secondary contrasts, chuẩn hóa phi nhân quả, replay `19/19` pipelines `<= 2.22e-16`, Binary Alert Policy `DEC-047`), benchmark TreeSHAP (`max_err <= 7.77e-16`), ánh xạ `563 -> 66 -> 8` (`5/5 PASS`), Global TreeSHAP (`Val n=1,000`, `Test n=1,000`, `max_err <= 1.50e-15`), AP Permutation Importance & RF Native comparison (`SHAP-Perm Val rho = 0.3164`; `SHAP-Native rho = 0.9260`), Local TreeSHAP (`20` cases TP/TN/FP/FN + error groups), Stability (`Val-Test rho = 0.9946`), What-If SHAP (`6` kịch bản, `5/6` lật alert, `reconciliation < 1e-15`), `ExplanationService` (`Warm Predict+Explain = 0.8306s`), Advanced Business Insights & Playbook, Dashboard Handoff, `8` biểu đồ `300 DPI` và `26` báo cáo TASK 10 (`PASS — APPROVED`).
 
 ### Chưa triển khai (Planned / Pending)
-- `TASK 10`: Explainability (SHAP) và Business Insights (`Pending`).
 - `TASK 11`: Ứng dụng Streamlit 4 trang tiếng Việt (`Pending`).
 - `TASK 12`: Kiểm thử toàn diện và tái lập (`Pending`).
 - `TASK 13`: Báo cáo DOCX, Slide PPTX và Video demo (`Pending`).

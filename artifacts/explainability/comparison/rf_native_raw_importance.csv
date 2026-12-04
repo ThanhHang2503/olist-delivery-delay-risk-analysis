@@ -1,0 +1,67 @@
+Raw_Feature_Name,Feature_Group_ID,Feature_Group,RF_Native_MDI_Importance,Transformed_Column_Count,Vietnamese_Label,Rank_Native_Raw,Epistemic_Status
+n_items,GRP_COMPLEXITY,Order Basket Complexity,0.05364316272845717,1,Tổng số mặt hàng,1,POST_HOC_EXPLORATORY
+total_freight,GRP_VALUE_FREIGHT,Price & Freight Features,0.046865253794840314,1,Tổng phí vận chuyển,2,POST_HOC_EXPLORATORY
+route_pair,GRP_GEO_ROUTE,Geography & Haversine Distance,0.036991345779026005,375,Tuyến vận chuyển theo bang,3,POST_HOC_EXPLORATORY
+customer_state_clean,GRP_GEO_ROUTE,Geography & Haversine Distance,0.03451978062378744,27,Bang khách hàng,4,POST_HOC_EXPLORATORY
+distance_x_freight,GRP_GEO_ROUTE,Geography & Haversine Distance,0.029677907246246193,1,Tương tác Khoảng cách × Phí ship,5,POST_HOC_EXPLORATORY
+is_multi_seller,GRP_COMPLEXITY,Order Basket Complexity,0.027450490893922704,1,Cờ đơn đa người bán,6,POST_HOC_EXPLORATORY
+remaining_promised_delivery_time_at_t1_days,GRP_PROMISED_SLA,Promised Delivery Window,0.025587736382805357,1,Thời hạn cam kết còn lại tại T1,7,POST_HOC_EXPLORATORY
+n_distinct_sellers,GRP_COMPLEXITY,Order Basket Complexity,0.025436509633055663,1,Số người bán khác nhau,8,POST_HOC_EXPLORATORY
+purchase_month_cos,GRP_TIME_T0_T1,Time Features (T0 & T1),0.024418661281696695,1,Chu kỳ tháng (cos),9,POST_HOC_EXPLORATORY
+n_distinct_products,GRP_COMPLEXITY,Order Basket Complexity,0.024374358186764544,1,Số sản phẩm khác nhau,10,POST_HOC_EXPLORATORY
+promised_days_per_100km,GRP_INTERACTIONS,Domain Interactions,0.024017441238077936,1,Số ngày hứa giao trên 100 km,11,POST_HOC_EXPLORATORY
+total_payment_value,GRP_PAYMENT_T1,Payment Features (T1),0.023922778377481965,1,Tổng giá trị thanh toán,12,POST_HOC_EXPLORATORY
+total_product_volume_cm3,GRP_PRODUCT_PHYS,Product Physical & Category,0.023857872292336265,1,Tổng thể tích sản phẩm,13,POST_HOC_EXPLORATORY
+mean_seller_customer_distance_km,GRP_GEO_ROUTE,Geography & Haversine Distance,0.023587060806824812,1,Khoảng cách trung bình,14,POST_HOC_EXPLORATORY
+max_seller_customer_distance_km,GRP_GEO_ROUTE,Geography & Haversine Distance,0.023264137561471377,1,Khoảng cách tối đa,15,POST_HOC_EXPLORATORY
+primary_seller_distance_km,GRP_GEO_ROUTE,Geography & Haversine Distance,0.022867772460424537,1,Khoảng cách người bán chính,16,POST_HOC_EXPLORATORY
+purchase_month,GRP_TIME_T0_T1,Time Features (T0 & T1),0.022755605201770945,1,Tháng đặt hàng,17,POST_HOC_EXPLORATORY
+purchase_month_sin,GRP_TIME_T0_T1,Time Features (T0 & T1),0.022668662417797848,1,Chu kỳ tháng (sin),18,POST_HOC_EXPLORATORY
+min_seller_customer_distance_km,GRP_GEO_ROUTE,Geography & Haversine Distance,0.022618365075239056,1,Khoảng cách tối thiểu,19,POST_HOC_EXPLORATORY
+freight_per_item,GRP_VALUE_FREIGHT,Price & Freight Features,0.021674268489690788,1,Phí ship trên mỗi item,20,POST_HOC_EXPLORATORY
+primary_category_english,GRP_PRODUCT_PHYS,Product Physical & Category,0.02095293941003413,73,Danh mục sản phẩm chính,21,POST_HOC_EXPLORATORY
+max_product_volume_cm3,GRP_PRODUCT_PHYS,Product Physical & Category,0.02082091366165966,1,Thể tích sản phẩm lớn nhất,22,POST_HOC_EXPLORATORY
+distance_x_weight_kg,GRP_PRODUCT_PHYS,Product Physical & Category,0.020797816998304103,1,Tương tác Khoảng cách × Khối lượng,23,POST_HOC_EXPLORATORY
+volume_per_item,GRP_PRODUCT_PHYS,Product Physical & Category,0.020424013133313382,1,Thể tích trung bình mỗi item,24,POST_HOC_EXPLORATORY
+min_item_price,GRP_VALUE_FREIGHT,Price & Freight Features,0.01979627438682279,1,Giá item thấp nhất,25,POST_HOC_EXPLORATORY
+total_price,GRP_VALUE_FREIGHT,Price & Freight Features,0.019715961766467626,1,Tổng tiền hàng,26,POST_HOC_EXPLORATORY
+total_product_weight_g,GRP_PRODUCT_PHYS,Product Physical & Category,0.019705507650653584,1,Tổng khối lượng sản phẩm,27,POST_HOC_EXPLORATORY
+approval_time_hours,GRP_TIME_T0_T1,Time Features (T0 & T1),0.01939464624265434,1,Thời gian duyệt đơn,28,POST_HOC_EXPLORATORY
+freight_ratio,GRP_VALUE_FREIGHT,Price & Freight Features,0.019094989044627083,1,Tỷ lệ phí ship / giá hàng,29,POST_HOC_EXPLORATORY
+mean_item_price,GRP_VALUE_FREIGHT,Price & Freight Features,0.019014049006701464,1,Giá trung bình mỗi item,30,POST_HOC_EXPLORATORY
+freight_per_kg,GRP_INTERACTIONS,Domain Interactions,0.018991121942350475,1,Phí ship trên mỗi kg,31,POST_HOC_EXPLORATORY
+weight_per_item,GRP_PRODUCT_PHYS,Product Physical & Category,0.018233648021842963,1,Khối lượng trung bình mỗi item,32,POST_HOC_EXPLORATORY
+max_item_price,GRP_VALUE_FREIGHT,Price & Freight Features,0.018215221233337235,1,Giá item cao nhất,33,POST_HOC_EXPLORATORY
+max_product_weight_g,GRP_PRODUCT_PHYS,Product Physical & Category,0.018158392775930468,1,Khối lượng sản phẩm lớn nhất,34,POST_HOC_EXPLORATORY
+value_per_item,GRP_VALUE_FREIGHT,Price & Freight Features,0.017980981063916313,1,Giá trị bình quân mỗi item,35,POST_HOC_EXPLORATORY
+primary_item_price,GRP_VALUE_FREIGHT,Price & Freight Features,0.017915905942888936,1,Giá item đại diện,36,POST_HOC_EXPLORATORY
+estimated_delivery_window_days,GRP_PROMISED_SLA,Promised Delivery Window,0.016512638353271162,1,Thời hạn giao dự kiến (từ T0),37,POST_HOC_EXPLORATORY
+primary_seller_state,GRP_GEO_ROUTE,Geography & Haversine Distance,0.012295156921705994,22,Bang người bán chính,38,POST_HOC_EXPLORATORY
+approved_hour,GRP_TIME_T0_T1,Time Features (T0 & T1),0.010914201406620543,1,Giờ duyệt đơn (T1),39,POST_HOC_EXPLORATORY
+purchase_hour,GRP_TIME_T0_T1,Time Features (T0 & T1),0.009997767850102203,1,Giờ đặt hàng,40,POST_HOC_EXPLORATORY
+purchase_hour_cos,GRP_TIME_T0_T1,Time Features (T0 & T1),0.008903180545154703,1,Chu kỳ giờ (cos),41,POST_HOC_EXPLORATORY
+purchase_hour_sin,GRP_TIME_T0_T1,Time Features (T0 & T1),0.008222118860606574,1,Chu kỳ giờ (sin),42,POST_HOC_EXPLORATORY
+max_payment_installments,GRP_PAYMENT_T1,Payment Features (T1),0.00802336111679824,1,Số kỳ trả góp tối đa,43,POST_HOC_EXPLORATORY
+is_multi_category,GRP_COMPLEXITY,Order Basket Complexity,0.00693643953120449,1,Cờ đơn đa danh mục,44,POST_HOC_EXPLORATORY
+purchase_day_of_week,GRP_TIME_T0_T1,Time Features (T0 & T1),0.006930449949261315,1,Thứ đặt hàng,45,POST_HOC_EXPLORATORY
+approved_day_of_week,GRP_TIME_T0_T1,Time Features (T0 & T1),0.006803196428394236,1,Thứ duyệt đơn (T1),46,POST_HOC_EXPLORATORY
+purchase_dow_sin,GRP_TIME_T0_T1,Time Features (T0 & T1),0.0063963269241073106,1,Chu kỳ thứ (sin),47,POST_HOC_EXPLORATORY
+estimated_delivery_day_of_week,GRP_PROMISED_SLA,Promised Delivery Window,0.0062558073486310845,1,Thứ giao dự kiến,48,POST_HOC_EXPLORATORY
+n_distinct_categories,GRP_COMPLEXITY,Order Basket Complexity,0.005932482584593363,1,Số danh mục khác nhau,49,POST_HOC_EXPLORATORY
+purchase_dow_cos,GRP_TIME_T0_T1,Time Features (T0 & T1),0.005106128456428119,1,Chu kỳ thứ (cos),50,POST_HOC_EXPLORATORY
+is_interstate_route,GRP_GEO_ROUTE,Geography & Haversine Distance,0.004133483430253013,1,Cờ tuyến liên bang,51,POST_HOC_EXPLORATORY
+primary_payment_type,GRP_PAYMENT_T1,Payment Features (T1),0.004125168221584032,5,Phương thức thanh toán chính,52,POST_HOC_EXPLORATORY
+is_purchase_weekend,GRP_TIME_T0_T1,Time Features (T0 & T1),0.001442644226928505,1,Cờ đặt cuối tuần,53,POST_HOC_EXPLORATORY
+payment_count,GRP_PAYMENT_T1,Payment Features (T1),0.0006108917785269032,1,Số bút toán thanh toán,54,POST_HOC_EXPLORATORY
+has_voucher,GRP_PAYMENT_T1,Payment Features (T1),0.0005519989396946076,1,Cờ dùng voucher,55,POST_HOC_EXPLORATORY
+is_multi_payment_type,GRP_PAYMENT_T1,Payment Features (T1),0.00021686229891111476,1,Cờ đa phương thức thanh toán,56,POST_HOC_EXPLORATORY
+n_distinct_payment_types,GRP_PAYMENT_T1,Payment Features (T1),0.00020765475544945816,1,Số phương thức thanh toán,57,POST_HOC_EXPLORATORY
+missing_distance_flag,GRP_GEO_ROUTE,Geography & Haversine Distance,4.566894165549565e-05,1,Cờ thiếu tọa độ khoảng cách,58,POST_HOC_EXPLORATORY
+customer_geo_high_dispersion,GRP_GEO_ROUTE,Geography & Haversine Distance,1.3253713071328084e-05,1,Cờ ZIP khách hàng phân tán cao,59,POST_HOC_EXPLORATORY
+customer_has_valid_geo,GRP_GEO_ROUTE,Geography & Haversine Distance,1.1564663823963575e-05,1,Cờ khách hàng có tọa độ hợp lệ,60,POST_HOC_EXPLORATORY
+missing_volume_flag,GRP_PRODUCT_PHYS,Product Physical & Category,0.0,1,Cờ thiếu thể tích,61,POST_HOC_EXPLORATORY
+has_complete_weight,GRP_PRODUCT_PHYS,Product Physical & Category,0.0,1,Cờ đủ 100% khối lượng,61,POST_HOC_EXPLORATORY
+missing_weight_flag,GRP_PRODUCT_PHYS,Product Physical & Category,0.0,1,Cờ thiếu khối lượng,61,POST_HOC_EXPLORATORY
+has_complete_volume,GRP_PRODUCT_PHYS,Product Physical & Category,0.0,1,Cờ đủ 100% thể tích,61,POST_HOC_EXPLORATORY
+volume_coverage_rate,GRP_PRODUCT_PHYS,Product Physical & Category,0.0,1,Tỷ lệ đủ thông tin thể tích,61,POST_HOC_EXPLORATORY
+weight_coverage_rate,GRP_PRODUCT_PHYS,Product Physical & Category,0.0,1,Tỷ lệ đủ thông tin khối lượng,61,POST_HOC_EXPLORATORY

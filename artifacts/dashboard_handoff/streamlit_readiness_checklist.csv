@@ -1,0 +1,8 @@
+Item,Status,Evidence
+Main Model Package Immutable,READY,models/main_model/main_model.joblib
+DEC-047 Binary Alert Policy,READY,artifacts/dashboard_handoff/binary_alert_policy.yaml
+ExplanationService + Vietnamese Registry,READY,src/inference/explanation_service.py
+Global/Local SHAP + Permutation + Native,READY,artifacts/explainability/
+Advanced Business Insights & Playbook,READY,artifacts/business/advanced_insights/
+Streamlit 4-Page App UI,PENDING_TASK_11,app/ remains empty by TASK 10 scope
+End-to-End System Parity & Seed=42 Audit,PENDING_TASK_12,Deferred full UI E2E to TASK 12 (W64)

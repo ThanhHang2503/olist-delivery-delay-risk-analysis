@@ -1,0 +1,22 @@
+dashboard_handoff:
+  app_language: "Vietnamese"
+  num_main_pages: 4
+  num_dashboard_tabs: 7
+  official_risk_policy: "BINARY_ALERT_WITH_PROBABILITY_SCORE"
+  official_three_tier_risk_bands: false
+  locked_threshold: 0.1547673640213468
+  model_id: "random_forest_a_after_tuning"
+  output_dir: "artifacts/dashboard_handoff"
+  required_pages:
+    - "Trang 1 — Tổng quan nghiên cứu"
+    - "Trang 2 — So sánh mô hình"
+    - "Trang 3 — Dashboard mô hình chính (7 tab)"
+    - "Trang 4 — Dự báo đơn hàng"
+  required_tabs_page3:
+    - "Tab 1 — Model Performance"
+    - "Tab 2 — Temporal Analysis"
+    - "Tab 3 — Geographic Analysis"
+    - "Tab 4 — Business Factor Analysis"
+    - "Tab 5 — Error Analysis & Research Experiments"
+    - "Tab 6 — Model Explainability"
+    - "Tab 7 — Business Insights & Recommendations"
